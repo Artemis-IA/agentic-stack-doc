@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
-- **arXiv** : 2611.34920v1
-- **Date** : 2026-11-25
-- **Auteurs** : Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, Jingyi Yang
-- **Score** : 8
-- **Résumé** : Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in ...
-- **Lien** : https://arxiv.org/abs/2611.34920v1
+### COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+- **arXiv** : 2611.37941v1
+- **Date** : 2026-11-27
+- **Auteurs** : Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai
+- **Score** : 9
+- **Résumé** : Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle t...
+- **Lien** : https://arxiv.org/abs/2611.37941v1
 
-### Put the World Back: Timestamps Matter in Time Series Reasoning
-- **arXiv** : 2611.34848v1
-- **Date** : 2026-11-25
-- **Auteurs** : Tingrui Huang, Yuanyuan Deng, Qingren Yao, Joaquin Vanschoren, Mykola Pechenizkiy
+### Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models
+- **arXiv** : 2611.37772v1
+- **Date** : 2026-11-27
+- **Auteurs** : Rushitha Satla, Nithin Nagaraj
+- **Score** : 9
+- **Résumé** : A hallmark of intelligence is the ability to make reliable decisions even when the same evidence takes a different form. Can language-model agents do this consistently? Across 59 model versions, we collected 381,258 responses and navigation episodes to study ten operational biases, namely structural...
+- **Lien** : https://arxiv.org/abs/2611.37772v1
+
+### MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+- **arXiv** : 2611.37957v1
+- **Date** : 2026-11-27
+- **Auteurs** : Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang
 - **Score** : 7
-- **Résumé** : Large language models (LLMs) are increasingly applied to time series reasoning. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear whether models use timestamps to connect events with observations or simply take ...
-- **Lien** : https://arxiv.org/abs/2611.34848v1
+- **Résumé** : As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor...
+- **Lien** : https://arxiv.org/abs/2611.37957v1
 
-### Diverse Alternative Reasoning Traces for Hard Math Problems
-- **arXiv** : 2611.34928v1
-- **Date** : 2026-11-25
-- **Auteurs** : Lukas Aichberger, Adam Golinski, Arno Blaas, Arwen Bradley, Jacob Springer
+### Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
+- **arXiv** : 2611.37917v1
+- **Date** : 2026-11-27
+- **Auteurs** : Samuel Simko, Punya Syon Pandey, Zhijing Jin, Bernhard Schölkopf
+- **Score** : 7
+- **Résumé** : Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria ...
+- **Lien** : https://arxiv.org/abs/2611.37917v1
+
+### Monitoring Activations for Real-Time Detection of Cyber Misuse
+- **arXiv** : 2611.37857v1
+- **Date** : 2026-11-27
+- **Auteurs** : Carlo Alfano, Adam Stein, Neil Gollapudi, David Renardy, Nick Fram
 - **Score** : 6
-- **Résumé** : Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning T...
-- **Lien** : https://arxiv.org/abs/2611.34928v1
+- **Résumé** : A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LL...
+- **Lien** : https://arxiv.org/abs/2611.37857v1
 
-### A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom
-- **arXiv** : 2611.34868v1
-- **Date** : 2026-11-25
-- **Auteurs** : Joy Bose, Srinivas Adyapak
+### Generalization, Explainability and Limitation of Weight-Space Programming
+- **arXiv** : 2611.37841v1
+- **Date** : 2026-11-27
+- **Auteurs** : Ali Sharifi-Zarchi, Amir Bahmani
 - **Score** : 6
-- **Résumé** : Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support. While offering efficiency and innovation, their deployment raises critical privacy, security, and ethical challenges due to the uniquely sensitive and lo...
-- **Lien** : https://arxiv.org/abs/2611.34868v1
+- **Résumé** : The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from fe...
+- **Lien** : https://arxiv.org/abs/2611.37841v1
 
-### Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense
-- **arXiv** : 2611.34770v1
-- **Date** : 2026-11-25
-- **Auteurs** : Alessandro Cantelli-Forti, Isabella Marasco, Hosam Alamleh, Giada Boschi, Michele Colajanni
+### A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation
+- **arXiv** : 2611.37839v1
+- **Date** : 2026-11-27
+- **Auteurs** : Jungseob Lee, Sugyeong Eo, Chanjun Park, Hyeonseok Moon, Jaehyung Seo
 - **Score** : 6
-- **Résumé** : Large language models (LLMs) are transforming the economics of intrusion by reducing the attacker's cost to scan and adapt, while tempting defenders into unbounded compute. We argue that cyber deception should be judged by the cost exchange it imposes, not by realism or detection, and that the primi...
-- **Lien** : https://arxiv.org/abs/2611.34770v1
+- **Résumé** : Retrieval-augmented generation gives a large language model (LLM) only a few retrieved documents, so outdated or misleading passages can displace useful evidence. Document assessment scores the candidates before generation, and recent systems spend extra LLM calls on repeated judgments or specialize...
+- **Lien** : https://arxiv.org/abs/2611.37839v1
 
-### DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents
-- **arXiv** : 2611.34852v1
-- **Date** : 2026-11-25
-- **Auteurs** : Han Huang, Yuchen Yan, Xingyu Wu, Yijun Li, Chao Deng
-- **Score** : 5
-- **Résumé** : Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how de...
-- **Lien** : https://arxiv.org/abs/2611.34852v1
+### GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression
+- **arXiv** : 2611.37838v1
+- **Date** : 2026-11-27
+- **Auteurs** : Nikolai Kaliazin, Magauiya Zhussip, Baher Mohammad, Ammar Ali, Stamatios Lefkimmiatis
+- **Score** : 6
+- **Résumé** : Cross-layer redundancy offers a powerful opportunity to compress large language models, but sharing a representation across projections must account for the different inputs they receive. Existing approaches either fit all members using pooled input statistics, obscuring these differences, or retain...
+- **Lien** : https://arxiv.org/abs/2611.37838v1
 
-### Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation
-- **arXiv** : 2611.34870v1
-- **Date** : 2026-11-25
-- **Auteurs** : Steve Brown
+### Explanation-Guided Distillation for Human-Aligned LLM-Judges
+- **arXiv** : 2611.37828v1
+- **Date** : 2026-11-27
+- **Auteurs** : Pouya M. Ghari, Heinrich Peters, Jialu Wang, Navid Hashemi, Alireza Hashemi
+- **Score** : 6
+- **Résumé** : Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human ratings remains a challenge. Prompted LLM judges often lack task-specific supervision, while specialized reward models are prone to overfitting. We propose Exp-E...
+- **Lien** : https://arxiv.org/abs/2611.37828v1
+
+### Bench the Weights: Can AI Agents Debug Neural Networks?
+- **arXiv** : 2611.37936v1
+- **Date** : 2026-11-27
+- **Auteurs** : Robin Faro, Antonio Lopardo, Andrea Miele, Aurelien Lucchi, Ilija Bogunovic
 - **Score** : 4
-- **Résumé** : Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and both sides' changes c...
-- **Lien** : https://arxiv.org/abs/2611.34870v1
+- **Résumé** : Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a pub...
+- **Lien** : https://arxiv.org/abs/2611.37936v1
 
-### Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection
-- **arXiv** : 2611.34825v1
-- **Date** : 2026-11-25
-- **Auteurs** : Yihang Lu, Denica Kjorvezir, Ana Gjorgjevikj, Carola Doerr, Tome Eftimov
+### Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation
+- **arXiv** : 2611.37881v1
+- **Date** : 2026-11-27
+- **Auteurs** : Liana Ermakova, Igor Kuzmin, Jaap Kamps
 - **Score** : 4
-- **Résumé** : LLM routing aims to choose, for each prompt, which model in a portfolio is most likely to answer correctly. This only makes sense when the benchmark contains enough prompt-specific variation for different models to be best on different inputs. On coarse-scored LLM benchmarks, however, many models of...
-- **Lien** : https://arxiv.org/abs/2611.34825v1
+- **Résumé** : Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, ...
+- **Lien** : https://arxiv.org/abs/2611.37881v1
 
-### The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?
-- **arXiv** : 2611.34823v1
-- **Date** : 2026-11-25
-- **Auteurs** : Maxime Lelièvre, Alasdair Mackintosh, Dominic Andrews, Tobias Murray, Moritz Boos
-- **Score** : 4
-- **Résumé** : Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models. Before these models can support early-grade literacy in such languages, we need to know whether they hold the linguistic knowledge of each language that literac...
-- **Lien** : https://arxiv.org/abs/2611.34823v1
-
-### VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models
-- **arXiv** : 2611.34819v1
-- **Date** : 2026-11-25
-- **Auteurs** : Jiaming Luo, Jiacheng Ji, Haoan Jin, Xiaoning Sun, Qiuzhi Xiong
-- **Score** : 4
-- **Résumé** : Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmarks often measure iso...
-- **Lien** : https://arxiv.org/abs/2611.34819v1
-
-### PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank
-- **arXiv** : 2611.34785v1
-- **Date** : 2026-11-25
-- **Auteurs** : Bich Ngoc Doan, Hanna Yukhymenko, Imanol Schlag
-- **Score** : 4
-- **Résumé** : Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to...
-- **Lien** : https://arxiv.org/abs/2611.34785v1
-
-### Can image generation help visual reasoning? An empirical study
-- **arXiv** : 2611.34935v1
-- **Date** : 2026-11-25
-- **Auteurs** : Xueyang Yu, Yifan Jing, Taiming Lu, Linrong Cai, Zhipeng Cai
+### PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+- **arXiv** : 2611.37942v1
+- **Date** : 2026-11-27
+- **Auteurs** : Stephen Chung, Wenyu Du
 - **Score** : 3
-- **Résumé** : Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and gene...
-- **Lien** : https://arxiv.org/abs/2611.34935v1
+- **Résumé** : It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-effi...
+- **Lien** : https://arxiv.org/abs/2611.37942v1
 
-### Attack Policy Selection can Mislead Monitor Evaluators
-- **arXiv** : 2611.34934v1
-- **Date** : 2026-11-25
-- **Auteurs** : Charlie Griffin, Oliver Makins, Asa Cooper Stickland, Alessandro Abate, Yarin Gal
+### A Proactive Longitudinal Clinical Agent for ICU Monitoring
+- **arXiv** : 2611.37906v1
+- **Date** : 2026-11-27
+- **Auteurs** : Qian Yang, Pengcheng Qiu, Qiaoyu Zheng, Kai Wang, Shanhua Tang
 - **Score** : 3
-- **Résumé** : AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is...
-- **Lien** : https://arxiv.org/abs/2611.34934v1
+- **Résumé** : Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed...
+- **Lien** : https://arxiv.org/abs/2611.37906v1
 
-### Sliding-Window Detection of Hidden Regimes under Stochastic Switching
-- **arXiv** : 2611.34905v1
-- **Date** : 2026-11-25
-- **Auteurs** : Arina Pambukyan, Hayk Nersisyan
+### ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision
+- **arXiv** : 2611.37849v1
+- **Date** : 2026-11-27
+- **Auteurs** : Zhuotong Zhou, Qian Zeng, Zijun Liu, Wentao Liu, Biao Yuan
 - **Score** : 3
-- **Résumé** : A sliding-window average is a simple estimator of the current state of a hidden regime-switching process, such as a hidden Markov model. A longer window averages out more noise but is more likely to contain a switch, and the question is what such a switch costs. We analyse the decoder that assigns t...
-- **Lien** : https://arxiv.org/abs/2611.34905v1
+- **Résumé** : Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with...
+- **Lien** : https://arxiv.org/abs/2611.37849v1
 
-### How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches
-- **arXiv** : 2611.34875v1
-- **Date** : 2026-11-25
-- **Auteurs** : Aakash Goel, Benjamin Steenhoek, Yu Hu
+### RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures
+- **arXiv** : 2611.37751v1
+- **Date** : 2026-11-27
+- **Auteurs** : Minjae Choi, Seung-gyeom Kim, Sukmin Yun, Insu Han
 - **Score** : 3
-- **Résumé** : Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribution (DRA), which replays agent trajectories, traces every block (unit) of the fi...
-- **Lien** : https://arxiv.org/abs/2611.34875v1
+- **Résumé** : Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure t...
+- **Lien** : https://arxiv.org/abs/2611.37751v1
 
-### Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines
-- **arXiv** : 2611.34859v1
-- **Date** : 2026-11-25
-- **Auteurs** : Rickard Brännvall, Henrik Forsgren, Erik Ylipää, Aslak Felin, Michael Popoff
-- **Score** : 3
-- **Résumé** : The Guidelines 02/2026 on anonymisation of the European Data Protection Board (EDPB), published for consultation in July 2026, assess anonymity relative to the entities that may access data. They bring AI models into scope and call for testing, but do not say how a re-identification test should be d...
-- **Lien** : https://arxiv.org/abs/2611.34859v1
+### Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image
+- **arXiv** : 2611.37929v1
+- **Date** : 2026-11-27
+- **Auteurs** : Congyi Fan, Dezhi Zhu, Youtian Lin, Xuanjia Zhao, Pengming Feng
+- **Score** : 2
+- **Résumé** : Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references...
+- **Lien** : https://arxiv.org/abs/2611.37929v1
 
-### Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering
-- **arXiv** : 2611.34841v1
-- **Date** : 2026-11-25
-- **Auteurs** : Masahiro Kato
-- **Score** : 3
-- **Résumé** : We consider the problem of constructing knowledge bases for applications based on large language models, in which the structure of a knowledge base determines how an application can retrieve and connect the information needed to answer a question. We study Self-Structuring Learning, a setting in whi...
-- **Lien** : https://arxiv.org/abs/2611.34841v1
+### CiPAL: Scaling Probabilistic Learning Under Algebraic Constraints
+- **arXiv** : 2611.37861v1
+- **Date** : 2026-11-27
+- **Auteurs** : Leander Kurscheidt, Antonio Vergari
+- **Score** : 1
+- **Résumé** : Machine learning models often treat predictions as unconstrained points, although real outputs must satisfy semantic constraints: trajectories should avoid obstacles, physical quantities obey laws, and engineering designs must be feasible. To represent predictive uncertainty while respecting constra...
+- **Lien** : https://arxiv.org/abs/2611.37861v1
 
-### Proverbs As A Window On Collective Prescriptions
-- **arXiv** : 2611.34832v1
-- **Date** : 2026-11-25
-- **Auteurs** : Tomás Lejarraga, Dirk U. Wulff, Ralph Hertwig
-- **Score** : 3
-- **Résumé** : Proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. Yet the collective prescriptions they encode have remained largely unquantified. We introduce a computational framework to analyze nearly 50,000 English-language proverbs. Using large language models, valid...
-- **Lien** : https://arxiv.org/abs/2611.34832v1
+### Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign
+- **arXiv** : 2611.37759v1
+- **Date** : 2026-11-27
+- **Auteurs** : Zhiyu Wang, Jinling Yuan, Bingxin Zhou, Jin Li
+- **Score** : 1
+- **Résumé** : Autoresearch systems, which run experiments and improve their own results, have advanced mostly where every attempt can be scored quickly and cheaply, in runs of days and with no people after launch. Real research differs on all three counts, since it runs for months, its true evaluation is expensiv...
+- **Lien** : https://arxiv.org/abs/2611.37759v1
 
-### Repairing the Trustworthiness of Distilled Language Models
-- **arXiv** : 2611.34831v1
-- **Date** : 2026-11-25
-- **Auteurs** : Kumar Shubham, Devendra Vyas, Vidushi Agarwal, Jayin Khanna, Prathosh AP
-- **Score** : 3
-- **Résumé** : Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corp...
-- **Lien** : https://arxiv.org/abs/2611.34831v1
+### Generative Energy-Based Modeling of Binary Data with Hypernetworks
+- **arXiv** : 2611.37755v1
+- **Date** : 2026-11-27
+- **Auteurs** : Nicolas Armando Cabrera Carpio, Antonio Paes, Gabriel Pedro Lima Moyses Fernandes, Celso Jorge Villas-Boas, Tiago de Souza Farias
+- **Score** : 1
+- **Résumé** : Binary image codes provide a common space in which to learn an energy for generation and inference. We introduce HyperIsing, a model in which a hypernetwork computes spin fields and couplings from the configuration being scored. This dependence allows for effective interactions beyond fixed pairs. W...
+- **Lien** : https://arxiv.org/abs/2611.37755v1
 
-### Gradient TD($λ$) for Non-Linear Function Approximation
-- **arXiv** : 2611.34826v1
-- **Date** : 2026-11-25
-- **Auteurs** : Sujeet Lahane
-- **Score** : 3
-- **Résumé** : Temporal difference (TD) learning is central to reinforcement learning. Many methods use semi-gradient TD, which may diverge, or develop algorithms with mean-squared Bellman or TD-error objectives that are difficult to analyze. Gradient TD algorithms overcome these challenges by using projection of ...
-- **Lien** : https://arxiv.org/abs/2611.34826v1
+### SeenRef: How Reference Choice Distorts Few-Shot Style-Adaptation Scores
+- **arXiv** : 2611.37741v1
+- **Date** : 2026-11-27
+- **Auteurs** : Jiwoo Jung, Daecheol An
+- **Score** : 1
+- **Résumé** : Few-shot style adaptation is evaluated by asking an authorship verifier how close a system's output is to reference texts by the target author, and the score is read as closeness to that author. We show that the score depends on which texts serve as the reference: when they are the system's own exam...
+- **Lien** : https://arxiv.org/abs/2611.37741v1
 
 <!-- ARXIV_FEED_END -->
