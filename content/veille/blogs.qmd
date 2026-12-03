@@ -76,26 +76,12 @@ graph LR
 - **Résumé** : GPT-6 Astra Is Here, Discovery of a new OpenAI agent message board, Anthropic launches Claude Fable 5.1 and says it&#8217;s up to 45 percent cheaper for agentic work, and more!...
 - **Lien** : https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais
 
-### [AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab
-- **Source** : latent.space
-- **Date** : Wed, 25 Nov 2026
-- **Score** : 2
-- **Résumé** : November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%....
-- **Lien** : https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/
-
-### Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
-- **Source** : Hugging Face Blog
-- **Date** : Thu, 26 Nov 2026
-- **Score** : 2
-- **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
-
-### Netomi unlocks the agentic web for the enterprise
+### Momentic builds software tests that adapt as products change
 - **Source** : OpenAI Blog
-- **Date** : Mon, 30 Nov 2026
+- **Date** : Wed, 02 Dec 2026
 - **Score** : 2
-- **Résumé** : Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it....
-- **Lien** : https://openai.com/business/customer-stories/netomi-2026
+- **Résumé** : Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build....
+- **Lien** : https://openai.com/business/customer-stories/momentic
 
 ### Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate
 - **Source** : Last Week in AI
@@ -118,12 +104,19 @@ graph LR
 - **Résumé** : Anthropic launches Claude Fable 5.1, OpenAI Is About (already has) to Release Its First AI Model With &#8216;Critical&#8217; Cyber Abilities, OpenAI&#8217;s rogue AI model incident was worse than we t...
 - **Lien** : https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra
 
-### LWiAI Podcast #255 - Gemini 3.7, Jalapeño, Qwen 3.8, Drones
-- **Source** : Last Week in AI
-- **Date** : Mon, 31 Aug 2026
-- **Score** : 2
-- **Résumé** : Google announces Gemini 3.7 Flash, Jalape&#241;o&#8217;s first results show industry-leading speed, A Drone Killed Three Ukrainians. It Was Guided Entirely by A.I....
-- **Lien** : https://lastweekin.ai/p/lwiai-podcast-255-gemini-37-jalapeno
+### 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant
+- **Source** : latent.space
+- **Date** : Thu, 03 Dec 2026
+- **Score** : 1
+- **Résumé** : Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks ...
+- **Lien** : https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/
+
+### How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero
+- **Source** : latent.space
+- **Date** : Tue, 01 Dec 2026
+- **Score** : 1
+- **Résumé** : Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( http...
+- **Lien** : https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/
 
 ### How Canva Competes in the AI Era: Models, Evals & MCP
 - **Source** : latent.space
@@ -147,72 +140,33 @@ graph LR
         Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% o...
 - **Lien** : https://simonwillison.net/2026/Nov/30/week-progress/
 
-### Code-driven AI illustrations are more useful than images from dedicated image models
-- **Source** : Simon Willison
-- **Date** : 2026-11-28T17:45
-- **Score** : 1
-- **Résumé** : An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-o...
-- **Lien** : https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
-
-### datasette-mcp 0.4
-- **Source** : Simon Willison
-- **Date** : 2026-11-27T00:26
-- **Score** : 1
-- **Résumé** : Release: datasette-mcp 0.4
-        Fixed for compatibility with Datasette 1.0a44.
-    
-    
-        Tags: <a hre...
-- **Lien** : https://simonwillison.net/2026/Nov/27/datasette-mcp/
-
-### Quoting Jack Despain Zhou
-- **Source** : Simon Willison
-- **Date** : 2026-11-26T15:09
-- **Score** : 1
-- **Résumé** : Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email i...
-- **Lien** : https://simonwillison.net/2026/Nov/26/jack-despain-zhou/
-
-### Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems
+### Evaluating agents entirely on the Hub
 - **Source** : Hugging Face Blog
-- **Date** : Thu, 26 Nov 2026
+- **Date** : Sat, 28 Nov 2026
 - **Score** : 1
 - **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/training-swarms
+- **Lien** : https://huggingface.co/blog/agent-evals-on-the-hub
 
-### An Indic Voice Agent with CUGA
-- **Source** : Hugging Face Blog
-- **Date** : Wed, 25 Nov 2026
-- **Score** : 1
-- **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga
-
-### Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000
-- **Source** : Hugging Face Blog
-- **Date** : Wed, 25 Nov 2026
-- **Score** : 1
-- **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
-
-### GPT-6 models demonstrate intrinsic protein-design capabilities
+### OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
 - **Source** : OpenAI Blog
-- **Date** : Tue, 24 Nov 2026
+- **Date** : Wed, 02 Dec 2026
 - **Score** : 1
-- **Résumé** : GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets....
-- **Lien** : https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+- **Résumé** : OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin....
+- **Lien** : https://openai.com/index/expanding-our-salesforce-partnership
 
-### Clay helps sales teams win with Codex and ChatGPT
+### Bringing dots to more people in ChatGPT
 - **Source** : OpenAI Blog
-- **Date** : Tue, 24 Nov 2026
+- **Date** : Wed, 02 Dec 2026
 - **Score** : 1
-- **Résumé** : ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning....
-- **Lien** : https://openai.com/business/customer-stories/clay-plugins-openai
+- **Résumé** : Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work....
+- **Lien** : https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
 
-### How iFood scales coding agents across 15,000 repositories
-- **Source** : OpenAI Blog
-- **Date** : Tue, 24 Nov 2026
+### Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings
+- **Source** : Last Week in AI
+- **Date** : Tue, 01 Dec 2026
 - **Score** : 1
-- **Résumé** : ...
-- **Lien** : https://openai.com/business/customer-stories/ifood
+- **Résumé** : Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic&#8217;s record IPO swings as N...
+- **Lien** : https://lastweekin.ai/p/last-week-in-ai-349-jensens-back
 
 ### Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave
 - **Source** : Last Week in AI

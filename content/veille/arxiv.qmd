@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support
-- **arXiv** : 2611.41691v1
-- **Date** : 2026-11-30
-- **Auteurs** : Olabode Ajenifujah, Zhiqiao Dong, Baris Erol, Hassan Ghassemi-Armaki, Alp Ozdemir
+### Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface
+- **arXiv** : 2612.04309v1
+- **Date** : 2026-12-02
+- **Auteurs** : Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon, Alaena Jayden Flores, Mark Tehranipoor
 - **Score** : 10
-- **Résumé** : Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that w...
-- **Lien** : https://arxiv.org/abs/2611.41691v1
+- **Résumé** : Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind e...
+- **Lien** : https://arxiv.org/abs/2612.04309v1
 
-### OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory
-- **arXiv** : 2611.41580v1
-- **Date** : 2026-11-30
-- **Auteurs** : Junhan Shi, Qiyi Wang, Zhenning Shi, Xiongwei Wu, Ming Ma
-- **Score** : 8
-- **Résumé** : Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We intro...
-- **Lien** : https://arxiv.org/abs/2611.41580v1
-
-### FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work
-- **arXiv** : 2611.41685v1
-- **Date** : 2026-11-30
-- **Auteurs** : Zheng Jiang, Fang Niu, Yong Yan, Fangzhou Xiong, Xinjie Lin
-- **Score** : 7
-- **Résumé** : LLM agents are increasingly asked to carry out professional work rather than answer questions about it. Real assignments often require agents to continue existing work under evolving requirements and coordinate information across heterogeneous resources. Existing benchmarks capture these demands onl...
-- **Lien** : https://arxiv.org/abs/2611.41685v1
-
-### Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory
-- **arXiv** : 2611.41619v1
-- **Date** : 2026-11-30
-- **Auteurs** : Okan Bulut
-- **Score** : 7
-- **Résumé** : A coding agent is a language model inside a scaffold, the program that gives the model its tools, prompts and retries. Leaderboards report one resolve rate per agent and cannot say how much belongs to the model and how much to the scaffold. We frame the question as a cross-classified explanatory ite...
-- **Lien** : https://arxiv.org/abs/2611.41619v1
-
-### Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions
-- **arXiv** : 2611.41712v1
-- **Date** : 2026-11-30
-- **Auteurs** : Oguzhan Katar
+### Grounded Policy Learning for Computer Use Agents
+- **arXiv** : 2612.04357v1
+- **Date** : 2026-12-02
+- **Auteurs** : Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
 - **Score** : 6
-- **Résumé** : Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$...
-- **Lien** : https://arxiv.org/abs/2611.41712v1
+- **Résumé** : Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...
+- **Lien** : https://arxiv.org/abs/2612.04357v1
 
-### From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons
-- **arXiv** : 2611.41711v1
-- **Date** : 2026-11-30
-- **Auteurs** : Jiho Choi, Inha Kang, Seojeong Park, Seungjun Yu, Hyunjung Shim
-- **Score** : 6
-- **Résumé** : Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative questi...
-- **Lien** : https://arxiv.org/abs/2611.41711v1
-
-### From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation
-- **arXiv** : 2611.41578v1
-- **Date** : 2026-11-30
-- **Auteurs** : Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao, Shuo Shang
-- **Score** : 6
-- **Résumé** : Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and...
-- **Lien** : https://arxiv.org/abs/2611.41578v1
-
-### Explanation-Guided Evolution of LLM-driven Feature Engineering
-- **arXiv** : 2611.41572v1
-- **Date** : 2026-11-30
-- **Auteurs** : Jiahuizi Luo, Thomas Bäck, Niki van Stein
-- **Score** : 6
-- **Résumé** : Large language models are increasingly used as evolutionary variation operators to write feature-engineering programs for tabular data. The state-of-the-art method, LLM-FE, shows the LLM only the code and score of earlier programs, so the search never learns which of the generated features the downs...
-- **Lien** : https://arxiv.org/abs/2611.41572v1
-
-### Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers
-- **arXiv** : 2611.41556v1
-- **Date** : 2026-11-30
-- **Auteurs** : Matthew Ritch
+### Unwrite: Deleting Records from Linear Attention Memory without Replay
+- **arXiv** : 2612.04321v1
+- **Date** : 2026-12-02
+- **Auteurs** : Yihao Qiao, Sihao Hu
 - **Score** : 4
-- **Résumé** : Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from disti...
-- **Lien** : https://arxiv.org/abs/2611.41556v1
+- **Résumé** : Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries....
+- **Lien** : https://arxiv.org/abs/2612.04321v1
 
-### Time to Ground: Can GUI Grounding Match Human Efficiency?
-- **arXiv** : 2611.41659v1
-- **Date** : 2026-11-30
-- **Auteurs** : Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng
+### ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions
+- **arXiv** : 2612.04314v1
+- **Date** : 2026-12-02
+- **Auteurs** : Cedric Richter, Joshana Shakya, Amal Akli, Jie JW Wu, Mike Papadakis
+- **Score** : 4
+- **Résumé** : We present ClarifySDK, a benchmark and development kit for developing and evaluating coding assistants that detect and clarify defective task description by asking questions. ClarifySDK extends popular coding benchmarks such as HumanEval and MBPP with task description variants that omit critical req...
+- **Lien** : https://arxiv.org/abs/2612.04314v1
+
+### AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics
+- **arXiv** : 2612.04313v1
+- **Date** : 2026-12-02
+- **Auteurs** : Peiyu Zang, Chenheng Xu, Yixin Zhu
+- **Score** : 4
+- **Résumé** : Neural aerodynamic predictors are ranked by whole-surface error. Surface averaging gives small components little weight (error dilution), and force integration cancels opposing local errors (error cancellation). A low global error can therefore conceal poor local predictions. We evaluate nine predic...
+- **Lien** : https://arxiv.org/abs/2612.04313v1
+
+### Cadence: Regulating the Speculation Externality in LLM Serving
+- **arXiv** : 2612.04294v1
+- **Date** : 2026-12-02
+- **Auteurs** : Swapnil Gandhi, Christos Kozyrakis
+- **Score** : 4
+- **Résumé** : Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all,...
+- **Lien** : https://arxiv.org/abs/2612.04294v1
+
+### Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU
+- **arXiv** : 2612.04258v1
+- **Date** : 2026-12-02
+- **Auteurs** : Arseniy Shishaev, Nicolò Magnante
+- **Score** : 4
+- **Résumé** : As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existi...
+- **Lien** : https://arxiv.org/abs/2612.04258v1
+
+### Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use
+- **arXiv** : 2612.04217v1
+- **Date** : 2026-12-02
+- **Auteurs** : Kangjia Zhao, Chenglong Li, Xingwei Qu, Wei Chow, Haozhan Shen
+- **Score** : 4
+- **Résumé** : We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The a...
+- **Lien** : https://arxiv.org/abs/2612.04217v1
+
+### SpatialDarwin: Harness Evolution for Spatial Reasoning
+- **arXiv** : 2612.04338v1
+- **Date** : 2026-12-02
+- **Auteurs** : Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani
 - **Score** : 3
-- **Résumé** : GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet th...
-- **Lien** : https://arxiv.org/abs/2611.41659v1
+- **Résumé** : Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether a...
+- **Lien** : https://arxiv.org/abs/2612.04338v1
 
-### HoloMotion-2 Technical Report
-- **arXiv** : 2611.41643v1
-- **Date** : 2026-11-30
-- **Auteurs** : Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao, Bo Zhang
+### Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching
+- **arXiv** : 2612.04324v1
+- **Date** : 2026-12-02
+- **Auteurs** : Guangyuan Dong, Xuanbo Su, Yufei Luo, Haodong Jing, Jiaye Lin
 - **Score** : 3
-- **Résumé** : Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spannin...
-- **Lien** : https://arxiv.org/abs/2611.41643v1
+- **Résumé** : Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurab...
+- **Lien** : https://arxiv.org/abs/2612.04324v1
 
-### Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA
-- **arXiv** : 2611.41640v1
-- **Date** : 2026-11-30
-- **Auteurs** : Aadi Palnitkar, Dmytro Kurdydyk
+### What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA
+- **arXiv** : 2612.04322v1
+- **Date** : 2026-12-02
+- **Auteurs** : Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh, Jack Ji, Jithin Pradeep
 - **Score** : 3
-- **Résumé** : Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unclear. If a robot policy shares a workspa...
-- **Lien** : https://arxiv.org/abs/2611.41640v1
+- **Résumé** : LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with ...
+- **Lien** : https://arxiv.org/abs/2612.04322v1
 
-### An alternative to origin-destination matrix adjustment: Calibrating mode choice from traffic counts in MATSim
-- **arXiv** : 2611.41632v1
-- **Date** : 2026-11-30
-- **Auteurs** : Abdelkader Dib, Milos Balac
+### Generative Curriculum Learning
+- **arXiv** : 2612.04319v1
+- **Date** : 2026-12-02
+- **Auteurs** : Animesh Jha, Karthik Mohan, Haakon Mongstad, Maximilian Böther, Ties Robroek
 - **Score** : 3
-- **Résumé** : Traffic counts are often used to calibrate transport models by adjusting origin-destination demand. We present an alternative for activity-based models that adjusts agent-specific car alternative-specific constants while retaining activity locations. Differences between observed and simulated counts...
-- **Lien** : https://arxiv.org/abs/2611.41632v1
+- **Résumé** : Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative cur...
+- **Lien** : https://arxiv.org/abs/2612.04319v1
 
-### What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities
-- **arXiv** : 2611.41631v1
-- **Date** : 2026-11-30
-- **Auteurs** : Daniel J. Noh, Luis Morales-Navarro, Yasmin B. Kafai
+### Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction
+- **arXiv** : 2612.04304v1
+- **Date** : 2026-12-02
+- **Auteurs** : Saar Shoer, Etowah Adams, Robert Steele, Mohammed AlQuraishi
 - **Score** : 3
-- **Résumé** : A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic modeling, now particularly relevant given the heightened attention towards generative language models, fe...
-- **Lien** : https://arxiv.org/abs/2611.41631v1
+- **Résumé** : Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein...
+- **Lien** : https://arxiv.org/abs/2612.04304v1
 
-### PG-MCPM: Physics-Guided Multi-Carrier Phase Matching with Learned Depth for Single-Shot 3D Profilometry
-- **arXiv** : 2611.41609v1
-- **Date** : 2026-11-30
-- **Auteurs** : Rhys G. Evans, Siddhartha Mishra, Sam Van der Jeught
+### What Survives Preregistered Testing in Multi-Agent Handoffs?
+- **arXiv** : 2612.04274v1
+- **Date** : 2026-12-02
+- **Auteurs** : Xiaobo Chen, Genliang Zhu, Ziyuan Wang, Chu Wang
 - **Score** : 3
-- **Résumé** : Single-shot fringe projection profilometry (SS-FPP) must recover depth from a single image, despite fringe ambiguity and the limited accuracy of depth networks. These limitations are addressed by combining multi-frequency, multi-orientation fringe encoding with a fine-tuned Depth Anything V2 network...
-- **Lien** : https://arxiv.org/abs/2611.41609v1
+- **Résumé** : A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs...
+- **Lien** : https://arxiv.org/abs/2612.04274v1
 
-### RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage
-- **arXiv** : 2611.41599v1
-- **Date** : 2026-11-30
-- **Auteurs** : Hanbo Yu, Xinyu Hu, Zhiwei Fu, Steven H. H. Ding, Philippe Charland
+### When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization
+- **arXiv** : 2612.04270v1
+- **Date** : 2026-12-02
+- **Auteurs** : Ayesha Shahzad
 - **Score** : 3
-- **Résumé** : Regulations increasingly require Software Bills of Materials (SBOMs), but SBOM generators read manifests and package databases that deployed binaries rarely retain. Tools that identify components in binaries instead match them against a reference, such as features compiled from known libraries or a ...
-- **Lien** : https://arxiv.org/abs/2611.41599v1
+- **Résumé** : The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agent tools built on them. We ask: do these structures help find the functions a fix has to edit? On the 129 public tasks (117 with function-level labels), we compare ni...
+- **Lien** : https://arxiv.org/abs/2612.04270v1
 
-### Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries
-- **arXiv** : 2611.41565v1
-- **Date** : 2026-11-30
-- **Auteurs** : Owais Aijaz, Nikhil Ranjan, Maaz Maqsood, Ahmer Tabassum, Haonan Li
+### Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
+- **arXiv** : 2612.04234v1
+- **Date** : 2026-12-02
+- **Auteurs** : Ding Lin Lee, Jiaxin Dai, Ivonne Wijaya, Fang Li
 - **Score** : 3
-- **Résumé** : Large language models hallucinate most on facts that are weakly represented in their training data, and standard remedies (sampling more answers, or generating longer reasoning traces) spend compute without first asking whether the model knows the answer at all. We study this question on 791,060 evi...
-- **Lien** : https://arxiv.org/abs/2611.41565v1
+- **Résumé** : AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57...
+- **Lien** : https://arxiv.org/abs/2612.04234v1
 
-### LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics
-- **arXiv** : 2611.41539v1
-- **Date** : 2026-11-30
-- **Auteurs** : Tatsuki Okada, Yusuke Sakai, Taro Watanabe
+### Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations
+- **arXiv** : 2612.04222v1
+- **Date** : 2026-12-02
+- **Auteurs** : Jaya Adithya Pavuluri, Ming Shen, Ben Zhou
 - **Score** : 3
-- **Résumé** : The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history. In this study, we introduce LensLap...
-- **Lien** : https://arxiv.org/abs/2611.41539v1
+- **Résumé** : Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phas...
+- **Lien** : https://arxiv.org/abs/2612.04222v1
 
-### jVMC 2.0: A modular and scalable library for neural quantum states
-- **arXiv** : 2611.41541v1
-- **Date** : 2026-11-30
-- **Auteurs** : Massimo Solinas, Sven Benjamin Kožić, Wladislaw Krinitsin, Jonas B. Rigo, Noe Salmeron
-- **Score** : 2
-- **Résumé** : We present jVMC 2.0, the second generation of the JAX-based jVMC library for variational Monte Carlo with neural quantum states. This new version was rebuilt from the ground up for large-scale simulations: samples, network evaluations and Jacobian products are sharded across multiple GPUs and nodes,...
-- **Lien** : https://arxiv.org/abs/2611.41541v1
-
-### When Should Self-Training Be Reversed? Geometry, Entropy, and Sampler Compensation in Generative Models
-- **arXiv** : 2611.41683v1
-- **Date** : 2026-11-30
-- **Auteurs** : Keshav Goyal, Suraj Yadav
+### PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks
+- **arXiv** : 2612.04273v1
+- **Date** : 2026-12-02
+- **Auteurs** : Shourya Bose, Tomas Kaljevic, Yu Zhang
 - **Score** : 1
-- **Résumé** : Negative extrapolation from self-training, introduced by NEON (arXiv:2510.03597), can improve generated samples without additional real data: one briefly fine-tunes a model on samples from its own inference pipeline and then moves its parameters in the opposite direction. The motivating explanation ...
-- **Lien** : https://arxiv.org/abs/2611.41683v1
+- **Résumé** : We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated ...
+- **Lien** : https://arxiv.org/abs/2612.04273v1
+
+### An Empirical Comparison of Pretraining Objectives for EEG Foundation Models
+- **arXiv** : 2612.04233v1
+- **Date** : 2026-12-02
+- **Auteurs** : Jiansheng Niu, Maurice Abou Jaoude, Aravind Ravi, Taha Morshedzadeh, Nicolas Florez Torres
+- **Score** : 1
+- **Résumé** : Pretraining objectives are a central design choice for EEG foundation models, yet their effects are difficult to isolate because existing models also differ in data, architecture, and evaluation. We compare masked autoencoding (MAE), autoregressive prediction (AR), and subject-level contrastive lear...
+- **Lien** : https://arxiv.org/abs/2612.04233v1
+
+### DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?
+- **arXiv** : 2612.04225v1
+- **Date** : 2026-12-02
+- **Auteurs** : Rohan Nagabhirava, Keerthana Chirumamilla, Changliu Liu
+- **Score** : 1
+- **Résumé** : World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and...
+- **Lien** : https://arxiv.org/abs/2612.04225v1
 
 <!-- ARXIV_FEED_END -->
