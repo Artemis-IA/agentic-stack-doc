@@ -139,11 +139,35 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ⭐ 31.1k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-05
 **Tags** : `agent`, `ai`, `automation`, `deepresearch`, `llms`, `mcp`, `mcp-server`, `python`
 
+### [fastmcp](https://github.com/PrefectHQ/fastmcp)
+🚀 The fast, Pythonic way to build MCP servers and clients.
+
+⭐ 28.9k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-05
+**Tags** : `agents`, `fastmcp`, `llms`, `mcp`, `mcp-clients`, `mcp-servers`, `mcp-tools`, `model-context-protocol`
+
 ### [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master)
 📇 ☁️ 🏠 - Task management for AI-driven development: PRD parsing, task expansion, multi-provider support and selective tool loading to save context.
 
 ⭐ 28.6k | `JavaScript` | Licence: NOASSERTION | MAJ: 2026-12-05
 **Tags** : `ai`, `cursor`, `cursor-ai`, `cursorai`, `lovable`, `lovable-dev`, `roocode`, `task-manager`
+
+### [Concat](https://github.com/jub0t/Concat)
+The open-source CapCut alternative.
+
+⭐ 24.9k | `Rust` | Licence: AGPL-3.0 | MAJ: 2026-12-05
+**Tags** : `ffmpeg`, `free-video-editor`, `model-context-protocol`, `non-linear-editor`, `offline-first`, `open-source-video-editor`, `self-hosted`, `video-editing`
+
+### [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)
+🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI an...
+
+⭐ 21.8k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-05
+**Tags** : `crawler`, `data-collection`, `douyin`, `douyin-api`, `downloader`, `fastapi`, `mcp-server`, `model-context-protocol`
+
+### [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)
+This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed ...
+
+⭐ 17.8k | `Python` | Licence: MIT | MAJ: 2026-12-05
+**Tags** : `csharp`, `java`, `javascript`, `javascript-applications`, `mcp`, `mcp-client`, `mcp-security`, `mcp-server`
 
 ### [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)
 📇 🏠 - Gives coding agents direct access to Figma data to implement designs in one shot.
@@ -156,6 +180,18 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 
 ⭐ 15.4k | `Python` | Licence: MIT | MAJ: 2026-12-05
 **Tags** : `ai-tools`, `ast-parser`, `automation`, `claude-ai`, `claude-skills`, `code-analysis`, `conflict-detection`, `documentation`
+
+### [omniget](https://github.com/tonhowtf/omniget)
+Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source down...
+
+⭐ 14.9k | `Rust` | Licence: GPL-3.0 | MAJ: 2026-12-05
+**Tags** : `ai-agents`, `claude-code`, `codex`, `course-downloader`, `cursor`, `download-manager`, `downloader`, `gemini-cli`
+
+### [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No c...
+
+⭐ 14.5k | `Python` | Licence: MIT | MAJ: 2026-12-05
+**Tags** : `agent-skills`, `ai-agents`, `audio-processing`, `captions`, `claude-code`, `codex`, `coding-agent`, `cursor`
 
 ### [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp)
 🐍 🏠 - IDA Pro plugin for binary analysis: decompilation, disassembly and automatic malware analysis reports.
@@ -191,6 +227,12 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 
 ⭐ 11.1k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-05
 **Tags** : `agent`, `android`, `android-automation`, `appium-alternative`, `claude-code`, `codex`, `cursor`, `emulator`
+
+### [mcp-use](https://github.com/mcp-use/mcp-use)
+The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.
+
+⭐ 11.1k | `TypeScript` | Licence: MIT | MAJ: 2026-12-05
+**Tags** : `agent-plugins`, `agentic-framework`, `ai`, `apps-sdk`, `chatgpt`, `claude-code`, `claude-connectors`, `llms`
 
 ### [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)
 📇 🏠 🍎 🪟 🐧 - Manage and execute programs, and read, write, search and edit code and text files.
@@ -257,46 +299,5 @@ Create UI components inspired by 21st.dev design engineers.
 
 ⭐ 6.8k | `TypeScript` | Licence: ISC | MAJ: 2026-12-05
 **Tags** : `21st`, `claude`, `cursor`, `mcp`, `model-context-protocol`, `react`, `tailwindcss`, `ui-components`
-
-### [kucherenko/jscpd](https://github.com/kucherenko/jscpd)
-!kucherenko/jscpd MCP server 🎖️ 🦀 🏠 🍎 🪟 🐧 - Duplicate code detection with jscpd: check snippets and files for copy/paste duplication against a scanned project before committing.
-
-⭐ 6.7k | `Rust` | Licence: MIT | MAJ: 2026-12-04
-**Tags** : `ai`, `cli`, `clones-detection`, `code-duplication`, `code-quality`, `coding-agents`, `copy-paste`, `copy-paste-detection`
-
-### [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)
-!wiltodelta/remove-ai-watermarks MCP server 🐍 🏠 🍎 🪟 🐧 - Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yours...
-
-⭐ 6.7k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-05
-**Tags** : `agent-skill`, `ai-watermark`, `audio-watermarking`, `c2pa`, `cli`, `comfyui`, `content-credentials`, `exif`
-
-### [bram2w/baserow](https://github.com/bram2w/baserow)
-Baserow database integration: search and list tables, and create, read, update and delete rows.
-
-⭐ 6.4k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-05
-**Tags** : `airtable`, `airtable-alternative`, `airtable-replacement`, `application-builder`, `automations`, `dashboards`, `database`, `low-code`
-
-### [OpenConnector](https://github.com/oomol-lab/open-connector)
-Open-source connector gateway for agents to discover and execute SaaS actions through MCP, HTTP, and OpenAPI, with OAuth/API-key credential management and scoped runtime tokens. !GitHub Repo stars
-
-⭐ 6.3k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-05
-**Tags** : `agent-tools`, `ai-agents`, `api-gateway`, `automation`, `cli`, `cloudflare-workers`, `connectors`, `integration-platform`
-
-### [awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers)
-Awesome MCP Servers - A curated list of Model Context Protocol servers
-
-⭐ 5.9k | MAJ: 2026-12-04
-**Tags** : `ai`, `anthropic-claude`, `awesome`, `context`, `mcp`, `model-context-protocol`, `servers`, `tool-use`
-
-### [executeautomation/playwright-mcp-server](https://github.com/executeautomation/mcp-playwright)
-📇 - Browser automation and web scraping using Playwright.
-
-⭐ 5.7k | `TypeScript` | Licence: MIT | MAJ: 2026-12-05
-
-### [callstackincubator/agent-device](https://github.com/callstackincubator/agent-device)
-!callstackincubator/agent-device MCP server 📇 🏠 🍎 🐧 - Discovery router for the agent-device CLI: status, install guidance, version-matched help and prompts for iOS, Android, tvOS, macOS and Linux a...
-
-⭐ 5.6k | `TypeScript` | Licence: MIT | MAJ: 2026-12-05
-**Tags** : `adb`, `agentic-ai`, `agents`, `ai-agents`, `android-emulator`, `automation`, `e2e-testing`, `expo`
 
 <!-- TOOLS_MCP_END -->
