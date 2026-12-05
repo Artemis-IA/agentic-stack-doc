@@ -121,6 +121,12 @@ MCP devient le **standard de facto** pour connecter les agents IA aux outils ext
 ## MCP Servers découverts automatiquement
 
 <!-- TOOLS_MCP_START -->
+### [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+🐍 ☁️ 🏠 - Hindsight: long-term memory for AI agents modeled on human memory.
+
+⭐ 65.0k | `Python` | Licence: MIT | MAJ: 2026-12-05
+**Tags** : `agentic-ai`, `agents`, `ai-memory`, `memory`
+
 ### [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
 🏠 🍎 🐧 - Headless browser for AI and web automation with a built-in MCP server.
 
@@ -154,7 +160,7 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ### [skill-seekers/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)
 !yusufkaraaslan/Skill_Seekers MCP server 🐍 🏠 🍎 🪟 🐧 - Turn docs, GitHub repos, PDFs, videos, Confluence, Notion and Slack/Discord into AI skills and RAG knowledge, exportable to vector databases lik...
 
-⭐ 15.4k | `Python` | Licence: MIT | MAJ: 2026-12-04
+⭐ 15.4k | `Python` | Licence: MIT | MAJ: 2026-12-05
 **Tags** : `ai-tools`, `ast-parser`, `automation`, `claude-ai`, `claude-skills`, `code-analysis`, `conflict-detection`, `documentation`
 
 ### [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp)
@@ -172,7 +178,7 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ### [elie222/inbox-zero](https://github.com/elie222/inbox-zero)
 📇 ☁️ - Inbox Zero features on top of Gmail, such as finding emails that need a reply or follow-up.
 
-⭐ 13.2k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-04
+⭐ 13.2k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-05
 **Tags** : `ai`, `email`, `gmail`, `loops`, `nextjs`, `openai`, `postgresql`, `posthog`
 
 ### [get-convex/convex-backend](https://github.com/get-convex/convex-backend)
@@ -201,7 +207,7 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ### [mutonby/openshorts](https://github.com/mutonby/openshorts)
 !mutonby/openshorts MCP server 🎖️ 🐍 ☁️ 🏠 🍎 🪟 🐧 - Turn long videos into vertical shorts: moment detection, face-tracked 9:16 reframing, captions, dubbing and publishing to TikTok, Instagram and YouT...
 
-⭐ 10.2k | `Python` | Licence: MIT | MAJ: 2026-12-04
+⭐ 10.3k | `Python` | Licence: MIT | MAJ: 2026-12-05
 **Tags** : `agent-skills`, `ai-clip-generator`, `ai-clipping`, `ai-video-editor`, `auto-reframe`, `clip-generator`, `mcp-server`, `open-source`
 
 ### [awslabs/mcp](https://github.com/awslabs/mcp)
@@ -225,7 +231,7 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ### [repowise-dev/repowise](https://github.com/repowise-dev/repowise)
 !repowise-dev/repowise MCP server 🐍 🏠 ☁️ - Codebase intelligence: indexes a repo into a dependency graph, git history, defect-risk code health, generated docs and architectural decisions. Runs loca...
 
-⭐ 8.5k | `Python` | Licence: AGPL-3.0 | MAJ: 2026-12-04
+⭐ 8.5k | `Python` | Licence: AGPL-3.0 | MAJ: 2026-12-05
 **Tags** : `ai`, `code-complexity`, `code-health`, `code-intelligence`, `code-quality`, `dead-code`, `developer-tools`, `documentation`
 
 ### [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)
@@ -249,7 +255,7 @@ GPT Researcher is an autonomous agent designed for comprehensive online research
 ### [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp)
 📇 🏠 - Interact with the Godot game engine: edit, run and debug projects and manage scenes.
 
-⭐ 6.9k | `JavaScript` | Licence: MIT | MAJ: 2026-12-04
+⭐ 6.9k | `JavaScript` | Licence: MIT | MAJ: 2026-12-05
 **Tags** : `ai`, `godot`, `mcp`
 
 ### [21st-dev/Magic-MCP](https://github.com/21st-dev/magic-mcp)
@@ -267,7 +273,7 @@ Create UI components inspired by 21st.dev design engineers.
 ### [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)
 !wiltodelta/remove-ai-watermarks MCP server 🐍 🏠 🍎 🪟 🐧 - Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yours...
 
-⭐ 6.6k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-04
+⭐ 6.7k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-04
 **Tags** : `agent-skill`, `ai-watermark`, `audio-watermarking`, `c2pa`, `cli`, `comfyui`, `content-credentials`, `exif`
 
 ### [bram2w/baserow](https://github.com/bram2w/baserow)
@@ -292,11 +298,5 @@ Open-source connector gateway for agents to discover and execute SaaS actions th
 
 ⭐ 5.6k | `TypeScript` | Licence: MIT | MAJ: 2026-12-04
 **Tags** : `adb`, `agentic-ai`, `agents`, `ai-agents`, `android-emulator`, `automation`, `e2e-testing`, `expo`
-
-### [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp)
-!atilaahmettaner/tradingview-mcp MCP server 🐍 ☁️ 🍎 🪟 🐧 - Screeners, multi-timeframe technical analysis, smart-money and volume scans, and walk-forward backtests for crypto, stocks, FX and futures.
-
-⭐ 5.4k | `Python` | Licence: MIT | MAJ: 2026-12-04
-**Tags** : `claude-desktop`, `cryptocurrency`, `market-data`, `mcp-server`, `mcp-tools`, `model-context-protocol`, `openclaw`, `stock-market`
 
 <!-- TOOLS_MCP_END -->

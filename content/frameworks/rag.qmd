@@ -134,13 +134,13 @@ Build AI Agents, Visually
 ### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
 !DeusData/codebase-memory-mcp MCP server 🌊 🏠 🍎 🪟 🐧 - Indexes a repo into a persistent local knowledge graph of functions, classes, call chains, HTTP routes and cross-service links, using tree-sitte...
 
-⭐ 49.6k | `C` | Licence: MIT | MAJ: 2026-12-04
+⭐ 49.6k | `C` | Licence: MIT | MAJ: 2026-12-05
 **Tags** : `aider`, `ast`, `claude-code`, `code-analysis`, `code-intelligence`, `codex`, `cursor`, `cypher`
 
 ### [XERJ](https://github.com/xerj-org/xerj)
 Search engine for AI agents in one Rust binary. Indexes local code, docs, specs and logs, returns cited passages via BM25, vector and hybrid search, and keeps agent memory; local stdio MCP server i...
 
-⭐ 23.7k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-04
+⭐ 23.0k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-05
 **Tags** : `agent-memory`, `ai-agents`, `bm25`, `claude-code`, `cli`, `code-search`, `cursor`, `database`
 
 ### [EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)
@@ -212,19 +212,19 @@ an open source RAG evaluation framework that does not require golden answers, an
 ### [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag)
 !lyonzin/knowledge-rag MCP server 🐍 🏠 🍎 🪟 🐧 - Offline RAG for Claude Code with hybrid BM25 and semantic search, cross-encoder reranking, Markdown-aware chunking and query expansion.
 
-⭐ 313 | `Python` | Licence: MIT | MAJ: 2026-12-03
+⭐ 314 | `Python` | Licence: MIT | MAJ: 2026-12-04
 **Tags** : `antigravity`, `bm25`, `chromadb`, `claude-code`, `codex`, `cross-encoder`, `cursor`, `fastembed`
 
 ### [sachitrafa/YourMemory](https://github.com/sachitrafa/YourMemory)
 !sachitrafa/YourMemory MCP server 🐍 🏠 🍎 🪟 🐧 - Persistent agent memory with Ebbinghaus-style decay, hybrid BM25/vector retrieval, entity graph for multi-hop reasoning, auto-pruning and a browser das...
 
-⭐ 275 | `Python` | Licence: NOASSERTION | MAJ: 2026-11-24
+⭐ 276 | `Python` | Licence: NOASSERTION | MAJ: 2026-12-04
 **Tags** : `agent-memory`, `ai-agents`, `claude`, `devtools`, `ebbinghaus`, `llm-memory`, `mcp`, `mcp-server`
 
 ### [VictoriaMetrics-Community/mcp-victoriametrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics)
 🎖️ 🏎️ 🏠 - Integration with VictoriaMetrics instance APIs and documentation for monitoring, observability and debugging tasks.
 
-⭐ 249 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-04
+⭐ 250 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-04
 **Tags** : `ai`, `mcp`, `mcp-server`, `monitoring`, `observability`, `rag`, `victoriametrics`
 
 ### [Longado/ontopoc](https://github.com/Longado/ontopoc)
@@ -233,16 +233,16 @@ an open source RAG evaluation framework that does not require golden answers, an
 ⭐ 214 | `Python` | Licence: AGPL-3.0 | MAJ: 2026-11-28
 **Tags** : `data-quality`, `evidence`, `human-in-the-loop`, `knowledge-graph`, `llm-agents`, `mcp`, `nhtsa`, `ontology`
 
+### [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp)
+!nikolai-vysotskyi/trace-mcp MCP server 📇 🏠 🍎 🪟 🐧 - Framework-aware code intelligence via a cross-language dependency graph: routes, ORM relations, DI trees, impact analysis, call graphs and refact...
+
+⭐ 207 | `TypeScript` | Licence: MIT | MAJ: 2026-12-04
+**Tags** : `ai-agents`, `claude`, `claude-ai`, `claude-code`, `claude-code-plugin`, `claude-code-skill`, `claude-desktop`, `claude-skills`
+
 ### [alibaizhanov/mengram](https://github.com/alibaizhanov/mengram)
 !mengram MCP server 🐍 ☁️ 🏠 🍎 🪟 🐧 - Agent memory with semantic, episodic and procedural types, a knowledge graph, Claude Code auto-save/recall hooks, smart triggers and multi-user isolation.
 
 ⭐ 207 | `Python` | Licence: Apache-2.0 | MAJ: 2026-11-17
 **Tags** : `agent-memory`, `ai-agents`, `ai-memory`, `claude-desktop`, `cognitive-architecture`, `cohere`, `cursor-ai`, `episodic-memory`
-
-### [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp)
-!nikolai-vysotskyi/trace-mcp MCP server 📇 🏠 🍎 🪟 🐧 - Framework-aware code intelligence via a cross-language dependency graph: routes, ORM relations, DI trees, impact analysis, call graphs and refact...
-
-⭐ 206 | `TypeScript` | Licence: MIT | MAJ: 2026-12-04
-**Tags** : `ai-agents`, `claude`, `claude-ai`, `claude-code`, `claude-code-plugin`, `claude-code-skill`, `claude-desktop`, `claude-skills`
 
 <!-- TOOLS_RAG_END -->
