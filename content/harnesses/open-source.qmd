@@ -131,8 +131,14 @@ export GOOSE_TELEMETRY_ENABLED=false
 ### [gpt-engineer](https://github.com/AntonOsika/gpt-engineer)
 CLI platform to experiment with codegen. Precursor to: https://lovable.dev
 
-⭐ 54.9k | `Python` | Licence: MIT | MAJ: 2026-12-07
+⭐ 54.9k | `Python` | Licence: MIT | MAJ: 2026-12-08
 **Tags** : `ai`, `autonomous-agent`, `code-generation`, `codebase-generation`, `codegen`, `coding-assistant`, `gpt-4`, `gpt-engineer`
+
+### [Codewhale](https://github.com/codewhale-hq/Codewhale)
+Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+
+⭐ 41.2k | `Rust` | Licence: MIT | MAJ: 2026-12-08
+**Tags** : `agent-client-protocol`, `agent-orchestration`, `ai-agent`, `ai-coding`, `cli`, `coding-agent`, `deepseek`, `developer-tools`
 
 ### [DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 A reliable coding agent for complex software engineering tasks.
@@ -146,11 +152,23 @@ The first real AI developer
 ⭐ 33.6k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-08
 **Tags** : `ai`, `codegen`, `coding-assistant`, `developer-tools`, `gpt-4`, `research-project`
 
-### [oraios/serena](https://github.com/oraios/serena)
-🐍 🏠 - Coding agent that uses language servers for symbolic code operations.
+### [code-review-graph](https://github.com/tirth8205/code-review-graph)
+Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-rep...
 
-⭐ 32.0k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-08
+⭐ 33.1k | `Python` | Licence: MIT | MAJ: 2026-12-08
+**Tags** : `ai-coding`, `claude`, `claude-code`, `code-review`, `graphrag`, `incremental`, `knowledge-graph`, `llm`
+
+### [serena](https://github.com/oraios/serena)
+A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent
+
+⭐ 32.1k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-08
 **Tags** : `agent`, `ai`, `ai-coding`, `claude`, `claude-code`, `codex`, `ide`, `jetbrains`
+
+### [qwen-code](https://github.com/QwenLM/qwen-code)
+An open-source AI coding agent that lives in your terminal.
+
+⭐ 31.2k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-08
+**Tags** : `agentic`, `ai`, `ai-agent`, `ai-coding`, `cli`, `coding-agent`, `developer-tools`, `llm`
 
 ### [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
 Open-source (Apache-2.0) desktop app for macOS, Windows and Linux where an orchestrator agent splits work across 38 coding-agent harnesses (Claude Code, Codex, Cursor and more), each in its own git...
@@ -185,20 +203,14 @@ Local-first CLI coding agent built with React and Ink. !GitHub Repo stars
 ### [CodeAF](https://github.com/Agent-Field/CodeAF)
 Open-source software factory for coding with open models, written in Go. Work is split into tasks that run in parallel in separate copies of the repo, get checked, and merge when they pass; one win...
 
-⭐ 907 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-08
+⭐ 909 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-08
 **Tags** : `agent-fleet`, `agent-harness`, `agentfield`, `agentic-coding`, `ai`, `ai-coding`, `ai-coding-agents`, `cli-agent`
 
 ### [riponcm/projectmem](https://github.com/riponcm/projectmem)
 !projectmem MCP server 🐍 🏠 🍎 🪟 🐧 - Local-first memory for coding agents: records issues, failed attempts, fixes and decisions, re-injects them and warns at git commit before a repeated mistake.
 
-⭐ 890 | `Python` | Licence: MIT | MAJ: 2026-12-08
+⭐ 891 | `Python` | Licence: MIT | MAJ: 2026-12-08
 **Tags** : `agent-memory`, `agentic-ai`, `agenticmemory`, `ai-agents`, `ai-memory`, `ai-tools`, `claude-code`, `coding-agents-memory`
-
-### [coi](https://github.com/coipond/coi)
-Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense detects and stops threats automatically.
-
-⭐ 811 | `Go` | Licence: MIT | MAJ: 2026-12-08
-**Tags** : `agentic-ai`, `ai-tools`, `anthropic`, `claude`, `claude-code`, `code-sandbox`, `codex`, `coding-assistant`
 
 ### [mu](https://github.com/qybaihe/mu)
 Coding agent built on Pi, with a CLI and a desktop app, where a small, fast judge model (Jev, a local judge or any LLM) makes the routine calls at more than 30 decision points, such as which chunks...
@@ -209,7 +221,7 @@ Coding agent built on Pi, with a CLI and a desktop app, where a small, fast judg
 ### [MemoSync](https://github.com/SLEEPYBQ/MemoSync)
 Local workbench for Claude Code, Codex, Pi and OpenCode that puts agent memory under user review: memory changes wait for approval, you pick what each turn uses, replies cite the memories they use,...
 
-⭐ 450 | `TypeScript` | Licence: MIT | MAJ: 2026-12-08
+⭐ 447 | `TypeScript` | Licence: MIT | MAJ: 2026-12-08
 **Tags** : `agent-memory`, `agentic-coding`, `ai-agents`, `ai-coding`, `claude`, `claude-code`, `codex`, `coding-agents`
 
 ### [ohad6k/emulo](https://github.com/ohad6k/emulo)
@@ -235,17 +247,5 @@ Open-source multi-agent coding CLI for the terminal (TypeScript, MIT). Switch mo
 
 ⭐ 156 | `TypeScript` | Licence: MIT | MAJ: 2026-12-07
 **Tags** : `agentic-coding`, `ai-agents`, `ai-coding`, `ai-coding-agent`, `claude-code-alternative`, `cli`, `coding-agent`, `coding-assistant`
-
-### [Erodenn/godot-mcp-runtime](https://github.com/Erodenn/godot-mcp-runtime)
-!godot-runtime-mcp MCP server 📇 🏠 🍎 🪟 🐧 - Control running Godot 4 games via an injected bridge: input simulation, screenshots, UI discovery and live GDScript execution.
-
-⭐ 109 | `TypeScript` | Licence: MIT | MAJ: 2026-12-08
-**Tags** : `ai-coding`, `ai-tools`, `game-development`, `godot`, `godot-engine`, `mcp-server`, `model-context-protocol`
-
-### [Rikinshah787/dotpals](https://github.com/Rikinshah787/dotpals)
-!Rikinshah787/dotpals MCP server 📇 🏠 🍎 🪟 🐧 - Checks what local coding agents such as Claude Code, Codex and Cursor really did: files changed, commands run and test results read from test output, no...
-
-⭐ 99 | `JavaScript` | Licence: MIT | MAJ: 2026-12-07
-**Tags** : `agent-observability`, `ai-agents`, `ai-coding`, `anthropic`, `claude-code`, `codex`, `coding-agent`, `cursor`
 
 <!-- TOOLS_HARNESS_OSS_END -->

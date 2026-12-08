@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants
-- **arXiv** : 2612.10245v1
+### Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026
+- **arXiv** : 2612.11607v1
 - **Date** : 2026-12-07
-- **Auteurs** : Ziheng Zou, Yijian Zhang, Li Yiyuan, Bingwei Chen, Haohuan Fu
-- **Score** : 11
-- **Résumé** : Coding assistants increasingly route requests among large language models (LLMs) with different capabilities and inference costs, but existing code benchmarks primarily evaluate models rather than the per-request routing decisions required in deployment. We introduce CodeRouteBench, a benchmark for ...
-- **Lien** : https://arxiv.org/abs/2612.10245v1
+- **Auteurs** : Xavier Bellekens
+- **Score** : 9
+- **Résumé** : The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors al...
+- **Lien** : https://arxiv.org/abs/2612.11607v1
 
-### OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data
-- **arXiv** : 2612.10226v1
+### LLM agents refine a single-site water model
+- **arXiv** : 2612.11592v1
 - **Date** : 2026-12-07
-- **Auteurs** : Yisen Gao, Boyi Zhang, Hong Ting Tsang, Runyu Zhou, Qiqi Wu
-- **Score** : 10
-- **Résumé** : Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark e...
-- **Lien** : https://arxiv.org/abs/2612.10226v1
+- **Auteurs** : Alexander Zhao, Achuth Chandrasekhar, Dariush M. Heiranian, Amir Barati Farimani
+- **Score** : 9
+- **Résumé** : Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecu...
+- **Lien** : https://arxiv.org/abs/2612.11592v1
 
-### A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference
-- **arXiv** : 2612.10360v1
+### HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models
+- **arXiv** : 2612.11675v1
 - **Date** : 2026-12-07
-- **Auteurs** : Liangzhao Chen, Hoang Anh Duy Le, Jianwen Xie, Zhuang Wang, Anshumali Shrivastava
-- **Score** : 7
-- **Résumé** : In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest befor...
-- **Lien** : https://arxiv.org/abs/2612.10360v1
-
-### LLM personas reverse where human political disagreement is greatest
-- **arXiv** : 2612.10342v1
-- **Date** : 2026-12-07
-- **Auteurs** : Guoer Liu, Naijia Liu, Henry H. Zhou
-- **Score** : 7
-- **Résumé** : Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted ru...
-- **Lien** : https://arxiv.org/abs/2612.10342v1
-
-### Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents
-- **arXiv** : 2612.10320v1
-- **Date** : 2026-12-07
-- **Auteurs** : Zhenyu Lei, Jundong Li
+- **Auteurs** : Omer Haq
 - **Score** : 6
-- **Résumé** : Long-term memory enables language agents to retain information beyond a bounded context window. Existing systems typically transform interaction histories through consolidation, augmentation, or relational structuring, applying a fixed transformation across queries. We show that these transformation...
-- **Lien** : https://arxiv.org/abs/2612.10320v1
+- **Résumé** : Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We ...
+- **Lien** : https://arxiv.org/abs/2612.11675v1
 
-### Every Token Counts: Mass-Preserving Visual Token Compression for Video LLMs
-- **arXiv** : 2612.10261v1
+### Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries
+- **arXiv** : 2612.11599v1
 - **Date** : 2026-12-07
-- **Auteurs** : Huacong Tang, Fang Sun, Zhou Ziheng, Ying Nian Wu, Demetri Terzopoulos
+- **Auteurs** : Wenrui Xu
 - **Score** : 6
-- **Résumé** : Video large language models (Video-LLMs) turn every sampled frame into hundreds of visual tokens, which the language model must prefill before it answers, with an attention cost that grows quadratically with their number. Training-free token compression reduces them to a fixed budget without touchin...
-- **Lien** : https://arxiv.org/abs/2612.10261v1
+- **Résumé** : LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention may be needed, not whether it will help: replacement may Repair an error, repeat the same failure, prese...
+- **Lien** : https://arxiv.org/abs/2612.11599v1
 
-### Wander, Don't Drift: Controlling Radial Excess in Latent Reasoning
-- **arXiv** : 2612.10208v1
+### SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi
+- **arXiv** : 2612.11651v1
 - **Date** : 2026-12-07
-- **Auteurs** : Yuwen Hao, Jindong Li, Peiyang Shi, Jinchang Zhu, Menglin Yang
-- **Score** : 6
-- **Résumé** : Large Language Model (LLM) implicit reasoning, which performs multi-step computation in continuous latent space, has emerged as a promising alternative to traditional language-based reasoning for its superior efficiency and potential for advanced planning. However, existing implicit reasoning paradi...
-- **Lien** : https://arxiv.org/abs/2612.10208v1
-
-### Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives
-- **arXiv** : 2612.10364v1
-- **Date** : 2026-12-07
-- **Auteurs** : Shugang Hao, Lingjie Duan
-- **Score** : 5
-- **Résumé** : To better serve users' demands, it is crucial to tightly align LLM-generated content with user preferences. Modern LLM systems (e.g., ChatGPT and Gemini) crowdsource preference feedback from massive users through unpaid channels, where hundreds of strategic votes suffice to shift model rankings. Exi...
-- **Lien** : https://arxiv.org/abs/2612.10364v1
-
-### Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment
-- **arXiv** : 2612.10286v1
-- **Date** : 2026-12-07
-- **Auteurs** : Rikhiya Ghosh, Himanshu Kumar, Sriram Venkatapathy, Thomas Paniagua, Alexandre G. R. Day
-- **Score** : 5
-- **Résumé** : Current LLM-as-a-judge systems often output a single safety verdict, which obscures separate decisions regarding policy applicability, violations, severity, and behavior. We study the effect of explicit modeling and inferencing of these decisions on judge model behavior. Across both inference-time p...
-- **Lien** : https://arxiv.org/abs/2612.10286v1
-
-### Relay-Router: A Model Routing System for Real-World Agents
-- **arXiv** : 2612.10269v1
-- **Date** : 2026-12-07
-- **Auteurs** : Pengfei Yao, Junhao Yu, Chuanrui Hu, Yunyun Han, Yafeng Deng
-- **Score** : 5
-- **Résumé** : Model routing aims to deliver frontier agent quality at lower inference cost, yet routers calibrated on list prices and static single-turn benchmarks falter in real-world workflows. In practice, task bottlenecks often surface only after environment interaction, making upfront dispatch unreliable; me...
-- **Lien** : https://arxiv.org/abs/2612.10269v1
-
-### Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas
-- **arXiv** : 2612.10211v1
-- **Date** : 2026-12-07
-- **Auteurs** : Prajjwal Bhattarai, Tuka Alhanai
+- **Auteurs** : Mubashir Ali Jamali, Danish Mahdi
 - **Score** : 4
-- **Résumé** : Rank-1 activation interventions based on steering or persona vectors are an efficient but unreliable way to control the outputs of language models. Their efficacy exhibits substantial variance across concepts and intervention sites, which has been hypothesized to depend on how cleanly the empiricall...
-- **Lien** : https://arxiv.org/abs/2612.10211v1
+- **Résumé** : SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to fr...
+- **Lien** : https://arxiv.org/abs/2612.11651v1
 
-### Towards Multidimensional Span-Level Summarization Evaluation
-- **arXiv** : 2612.10210v1
+### Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity
+- **arXiv** : 2612.11636v1
 - **Date** : 2026-12-07
-- **Auteurs** : Boxuan Lyu, Soichiro Murakami, Hidetaka Kamigaito, Peinan Zhang
+- **Auteurs** : Sanjana Ramprasad, Pranav Mani, Chenhao Tan, Byron C. Wallace, Elisa Ferracane
 - **Score** : 4
-- **Résumé** : Automatic summarization metrics typically return a single holistic score, which reveals little about where errors occur, what type they are, and how severe they are. We introduce AutoSumMQM, an LLM-based metric that adapts the Multidimensional Quality Metrics (MQM) framework to summarization: given ...
-- **Lien** : https://arxiv.org/abs/2612.10210v1
+- **Résumé** : Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures t...
+- **Lien** : https://arxiv.org/abs/2612.11636v1
 
-### How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning
-- **arXiv** : 2612.10361v1
+### When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift
+- **arXiv** : 2612.11614v1
 - **Date** : 2026-12-07
-- **Auteurs** : Jaehoon Lee, Mingi Jung, Eunji Kim, Sungroh Yoon
-- **Score** : 3
-- **Résumé** : As Vision-Language Models (VLMs) scale to handle higher resolutions and longer contexts, visual tokens increasingly dominate their prefill computational cost. Recent training-free pruning methods reduce this cost by selecting tokens according to their relevance to the input query, typically measured...
-- **Lien** : https://arxiv.org/abs/2612.10361v1
+- **Auteurs** : Jinmyeong An, Solee Im, Seonjeong Hwang
+- **Score** : 4
+- **Résumé** : Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading. We introduce WebArena-Drift, a controlled diagnostic benchmark that changes UI elements and workflow transitions while preserving task feasibility...
+- **Lien** : https://arxiv.org/abs/2612.11614v1
 
-### Nanolize Code with Agents
-- **arXiv** : 2612.10354v1
+### The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read?
+- **arXiv** : 2612.11601v1
 - **Date** : 2026-12-07
-- **Auteurs** : Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang
-- **Score** : 3
-- **Résumé** : Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c...
-- **Lien** : https://arxiv.org/abs/2612.10354v1
+- **Auteurs** : Moritz Boos, Elena Mwangi, Suzin You, Maxime Lelièvre, Justin Vasselli
+- **Score** : 4
+- **Résumé** : Early literacy depends on children reading text they can sound out using what they have been taught. Text like this is called decodable. It is abundant in English but scarce in Kiswahili and many other languages used in low- and middle-income countries. Generating decodable text with AI requires a m...
+- **Lien** : https://arxiv.org/abs/2612.11601v1
 
-### Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models
-- **arXiv** : 2612.10316v1
+### MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding
+- **arXiv** : 2612.11687v1
 - **Date** : 2026-12-07
-- **Auteurs** : Jia-Kai Dong, Zhao Xu, Tong Xie, Neiv Gupta, Cho-Jui Hsieh
+- **Auteurs** : Amir Aghdam, Shawn Bonk, Mahdi Alizadeh
 - **Score** : 3
-- **Résumé** : Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing ...
-- **Lien** : https://arxiv.org/abs/2612.10316v1
+- **Résumé** : Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL...
+- **Lien** : https://arxiv.org/abs/2612.11687v1
 
-### Vision-Language Model-Driven Methodology for Bridge Drawing Parsing and Construction Safety Risk Assessment
-- **arXiv** : 2612.10298v1
+### The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture
+- **arXiv** : 2612.11677v1
 - **Date** : 2026-12-07
-- **Auteurs** : Haoyang Zhang, Xiao Pan, Jian Gu, Boyong Huang
+- **Auteurs** : Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth
 - **Score** : 3
-- **Résumé** : Construction safety risk assessment for bridge projects often requires engineers to obtain safety-related information from complex engineering drawings before the assessment can be carried out. In current practice, this information is largely extracted manually, making the process time-consuming and...
-- **Lien** : https://arxiv.org/abs/2612.10298v1
+- **Résumé** : In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we ...
+- **Lien** : https://arxiv.org/abs/2612.11677v1
 
-### Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask
-- **arXiv** : 2612.10285v1
+### SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics
+- **arXiv** : 2612.11667v1
 - **Date** : 2026-12-07
-- **Auteurs** : Prabhav Singh, Elias Stengel-Eskin, Junyi Jessy Li
+- **Auteurs** : Olivier Gandouet, Paul Kelendji, Armelle Jezequel, Philip Gendreau, Yuriy Bodjov
 - **Score** : 3
-- **Résumé** : Agents acting on underspecified tasks must first gather the information they lack. Current agents often fail to gather information adequately, which we hypothesize can be attributed to agents lacking a model of how their current knowledge shapes what is worth learning next to achieve a task's goals....
-- **Lien** : https://arxiv.org/abs/2612.10285v1
+- **Résumé** : Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, ...
+- **Lien** : https://arxiv.org/abs/2612.11667v1
 
-### HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning
-- **arXiv** : 2612.10249v1
+### Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
+- **arXiv** : 2612.11660v1
 - **Date** : 2026-12-07
-- **Auteurs** : Changya Li, Xiaotong Zhang, Haotian Gao, Feng Zhang, Hongjian Gan
+- **Auteurs** : Ningzhi Tang, Runxiang Cheng, Alan Ross, Andrew Macvean, Tao Dong
 - **Score** : 3
-- **Résumé** : Parameter-Efficient Fine-Tuning (PEFT) methods adapt large language models to downstream tasks by updating only a small number of parameters. Although LoRA is widely adopted for its simplicity and efficiency, its low-rank constraint may limit the expressive capacity of updates, particularly for comp...
-- **Lien** : https://arxiv.org/abs/2612.10249v1
+- **Résumé** : Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examin...
+- **Lien** : https://arxiv.org/abs/2612.11660v1
 
-### Grounding Safety Principles in Task-Specific Constraints
-- **arXiv** : 2612.10243v1
+### Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders
+- **arXiv** : 2612.11630v1
 - **Date** : 2026-12-07
-- **Auteurs** : Xinpeng Shen
+- **Auteurs** : Kazi Mahathir Rahman, Kazi Yeasir Arafat
 - **Score** : 3
-- **Résumé** : A tool-using agent can follow every rule it writes for a task and still violate the safety principle those rules were meant to preserve. We trace a single requirement from the agent's identification of the object and operation a principle governs, through the constraint it writes, to the action it s...
-- **Lien** : https://arxiv.org/abs/2612.10243v1
+- **Résumé** : A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average error rates, which cannot show whether they keep this promise. We check it exactly: counting a fault as one mec...
+- **Lien** : https://arxiv.org/abs/2612.11630v1
 
-### Dynamic Consistent Proportionally Fair Clustering
-- **arXiv** : 2612.10239v1
+### Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining
+- **arXiv** : 2612.11626v1
 - **Date** : 2026-12-07
-- **Auteurs** : Evi Micha, Satish Panda, Vasilis Varsamis
+- **Auteurs** : Mohammad Jaminur Islam, Saminur Islam
 - **Score** : 3
-- **Résumé** : Proportional fairness has recently emerged as a compelling notion of fairness in centroid-based clustering, ensuring that every sufficiently large group of agents is adequately represented by the selected centers. While prior work has established strong guarantees in static settings, to the best of ...
-- **Lien** : https://arxiv.org/abs/2612.10239v1
+- **Résumé** : Offline reinforcement learning trains an agent from a fixed record of past experience. When part of that record must later be deleted, the target is the agent that retraining on the remaining data alone would produce. Retraining is expensive, so recent unlearning methods adjust the existing agent in...
+- **Lien** : https://arxiv.org/abs/2612.11626v1
+
+### Density speciation events in Diffusion Models: Hessian critical directions and modal leverage
+- **arXiv** : 2612.11618v1
+- **Date** : 2026-12-07
+- **Auteurs** : Alessio Marta, Paola Causin
+- **Score** : 3
+- **Résumé** : We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a mixture of class components and focus on the atomistic speciation event which involves two classes at a time (active pair). This situation may correspond eith...
+- **Lien** : https://arxiv.org/abs/2612.11618v1
+
+### MIRAGE: Unlocking Proactive Video Understanding from Image Streams
+- **arXiv** : 2612.11602v1
+- **Date** : 2026-12-07
+- **Auteurs** : Moritz Böhle, Hedi Ben Younes, Hala Chafik, Amélie Royer
+- **Score** : 3
+- **Résumé** : A streaming video assistant must decide when to speak proactively, and remember what it has seen in the past in a memory-efficient manner. Learning when to speak or remain silent requires dense and fine-grained temporal annotation. To this end, we propose two complementary synthetic data generation ...
+- **Lien** : https://arxiv.org/abs/2612.11602v1
+
+### The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays
+- **arXiv** : 2612.11587v1
+- **Date** : 2026-12-07
+- **Auteurs** : Kevin Vallier, Alejandro Bernardin, Kaveh Pourvand, Eduardo Fuentes, Tomas Perez-Acle
+- **Score** : 3
+- **Résumé** : Our hopes of aligning AI agents with human goals increasingly depend on how their interactions with one another are organized. Yet the organization of AI-to-AI networks will be too complex to design directly. Any viable solution to the alignment problem would have to rely to a very significant exten...
+- **Lien** : https://arxiv.org/abs/2612.11587v1
+
+### Armil: Verifiable Recursive Self-Improvement of AI Infrastructure
+- **arXiv** : 2612.11567v1
+- **Date** : 2026-12-07
+- **Auteurs** : Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo
+- **Score** : 3
+- **Résumé** : Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that ...
+- **Lien** : https://arxiv.org/abs/2612.11567v1
+
+### When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench
+- **arXiv** : 2612.11692v1
+- **Date** : 2026-12-07
+- **Auteurs** : Amin Rezaei, Pouya Parsa
+- **Score** : 1
+- **Résumé** : Microbenchmarks of individual operations often provide the only timings available to a library maintainer before release. A change elsewhere in the library can slow an application without affecting those measurements or drawing attention in the release notes. Even when a project benchmarks an entire...
+- **Lien** : https://arxiv.org/abs/2612.11692v1
+
+### Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
+- **arXiv** : 2612.11688v1
+- **Date** : 2026-12-07
+- **Auteurs** : Arjun Rao, Nishant Gopinath
+- **Score** : 1
+- **Résumé** : Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when r...
+- **Lien** : https://arxiv.org/abs/2612.11688v1
 
 <!-- ARXIV_FEED_END -->
