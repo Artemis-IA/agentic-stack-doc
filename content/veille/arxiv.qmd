@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization
-- **arXiv** : 2612.07926v1
-- **Date** : 2026-12-04
-- **Auteurs** : Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen
+### CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants
+- **arXiv** : 2612.10245v1
+- **Date** : 2026-12-07
+- **Auteurs** : Ziheng Zou, Yijian Zhang, Li Yiyuan, Bingwei Chen, Haohuan Fu
+- **Score** : 11
+- **Résumé** : Coding assistants increasingly route requests among large language models (LLMs) with different capabilities and inference costs, but existing code benchmarks primarily evaluate models rather than the per-request routing decisions required in deployment. We introduce CodeRouteBench, a benchmark for ...
+- **Lien** : https://arxiv.org/abs/2612.10245v1
+
+### OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data
+- **arXiv** : 2612.10226v1
+- **Date** : 2026-12-07
+- **Auteurs** : Yisen Gao, Boyi Zhang, Hong Ting Tsang, Runyu Zhou, Qiqi Wu
+- **Score** : 10
+- **Résumé** : Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark e...
+- **Lien** : https://arxiv.org/abs/2612.10226v1
+
+### A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference
+- **arXiv** : 2612.10360v1
+- **Date** : 2026-12-07
+- **Auteurs** : Liangzhao Chen, Hoang Anh Duy Le, Jianwen Xie, Zhuang Wang, Anshumali Shrivastava
 - **Score** : 7
-- **Résumé** : We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patche...
-- **Lien** : https://arxiv.org/abs/2612.07926v1
+- **Résumé** : In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest befor...
+- **Lien** : https://arxiv.org/abs/2612.10360v1
 
-### No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents
-- **arXiv** : 2612.07885v1
-- **Date** : 2026-12-04
-- **Auteurs** : Yi-Chia Chen, Simon Frieder
+### LLM personas reverse where human political disagreement is greatest
+- **arXiv** : 2612.10342v1
+- **Date** : 2026-12-07
+- **Auteurs** : Guoer Liu, Naijia Liu, Henry H. Zhou
 - **Score** : 7
-- **Résumé** : We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate wor...
-- **Lien** : https://arxiv.org/abs/2612.07885v1
+- **Résumé** : Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted ru...
+- **Lien** : https://arxiv.org/abs/2612.10342v1
 
-### gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries
-- **arXiv** : 2612.07866v1
-- **Date** : 2026-12-04
-- **Auteurs** : Guglielmo Pescatore, Greta Iapalucci
+### Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents
+- **arXiv** : 2612.10320v1
+- **Date** : 2026-12-07
+- **Auteurs** : Zhenyu Lei, Jundong Li
 - **Score** : 6
-- **Résumé** : Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and t...
-- **Lien** : https://arxiv.org/abs/2612.07866v1
+- **Résumé** : Long-term memory enables language agents to retain information beyond a bounded context window. Existing systems typically transform interaction histories through consolidation, augmentation, or relational structuring, applying a fixed transformation across queries. We show that these transformation...
+- **Lien** : https://arxiv.org/abs/2612.10320v1
 
-### LLMs for Reliable and Robust Emotion Annotations in Financial Corpora
-- **arXiv** : 2612.07863v1
-- **Date** : 2026-12-04
-- **Auteurs** : Jamshed Kaikaus, Robert J. Brunner
+### Every Token Counts: Mass-Preserving Visual Token Compression for Video LLMs
+- **arXiv** : 2612.10261v1
+- **Date** : 2026-12-07
+- **Auteurs** : Huacong Tang, Fang Sun, Zhou Ziheng, Ying Nian Wu, Demetri Terzopoulos
 - **Score** : 6
-- **Résumé** : Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-s...
-- **Lien** : https://arxiv.org/abs/2612.07863v1
+- **Résumé** : Video large language models (Video-LLMs) turn every sampled frame into hundreds of visual tokens, which the language model must prefill before it answers, with an attention cost that grows quadratically with their number. Training-free token compression reduces them to a fixed budget without touchin...
+- **Lien** : https://arxiv.org/abs/2612.10261v1
 
-### Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X
-- **arXiv** : 2612.07862v1
-- **Date** : 2026-12-04
-- **Auteurs** : José-María Gutiérrez-Martínez, Luis de-Marcos, Manuel Goyanes
+### Wander, Don't Drift: Controlling Radial Excess in Latent Reasoning
+- **arXiv** : 2612.10208v1
+- **Date** : 2026-12-07
+- **Auteurs** : Yuwen Hao, Jindong Li, Peiyang Shi, Jinchang Zhu, Menglin Yang
 - **Score** : 6
-- **Résumé** : The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach...
-- **Lien** : https://arxiv.org/abs/2612.07862v1
+- **Résumé** : Large Language Model (LLM) implicit reasoning, which performs multi-step computation in continuous latent space, has emerged as a promising alternative to traditional language-based reasoning for its superior efficiency and potential for advanced planning. However, existing implicit reasoning paradi...
+- **Lien** : https://arxiv.org/abs/2612.10208v1
 
-### Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
-- **arXiv** : 2612.07857v1
-- **Date** : 2026-12-04
-- **Auteurs** : Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah
-- **Score** : 6
-- **Résumé** : Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody ...
-- **Lien** : https://arxiv.org/abs/2612.07857v1
-
-### A Successor-Measure-Based Framework for Unsupervised RL
-- **arXiv** : 2612.07822v1
-- **Date** : 2026-12-04
-- **Auteurs** : Siddhant Agarwal, Caleb Chuck, Harshit Sikchi, Jiaheng Hu, Max Rudolph
-- **Score** : 6
-- **Résumé** : In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretrai...
-- **Lien** : https://arxiv.org/abs/2612.07822v1
-
-### Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks
-- **arXiv** : 2612.07814v1
-- **Date** : 2026-12-04
-- **Auteurs** : Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang
-- **Score** : 6
-- **Résumé** : Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science trans...
-- **Lien** : https://arxiv.org/abs/2612.07814v1
-
-### Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers
-- **arXiv** : 2612.07806v1
-- **Date** : 2026-12-04
-- **Auteurs** : Felix Härer
-- **Score** : 6
-- **Résumé** : Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable. This ...
-- **Lien** : https://arxiv.org/abs/2612.07806v1
-
-### Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning
-- **arXiv** : 2612.07766v1
-- **Date** : 2026-12-04
-- **Auteurs** : Nghia Quang Nguyen, Hoang-Loc Cao, Truong Thanh Hung Nguyen, Tai Le Quy, Duc-Lung Vu
-- **Score** : 6
-- **Résumé** : A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. I...
-- **Lien** : https://arxiv.org/abs/2612.07766v1
-
-### When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction
-- **arXiv** : 2612.07780v1
-- **Date** : 2026-12-04
-- **Auteurs** : Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou, IV Ramakrishnan
+### Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives
+- **arXiv** : 2612.10364v1
+- **Date** : 2026-12-07
+- **Auteurs** : Shugang Hao, Lingjie Duan
 - **Score** : 5
-- **Résumé** : Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually ...
-- **Lien** : https://arxiv.org/abs/2612.07780v1
+- **Résumé** : To better serve users' demands, it is crucial to tightly align LLM-generated content with user preferences. Modern LLM systems (e.g., ChatGPT and Gemini) crowdsource preference feedback from massive users through unpaid channels, where hundreds of strategic votes suffice to shift model rankings. Exi...
+- **Lien** : https://arxiv.org/abs/2612.10364v1
 
-### General-purpose language models predict variant effects across molecular systems
-- **arXiv** : 2612.07874v1
-- **Date** : 2026-12-04
-- **Auteurs** : Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu, Yueyang Tang
+### Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment
+- **arXiv** : 2612.10286v1
+- **Date** : 2026-12-07
+- **Auteurs** : Rikhiya Ghosh, Himanshu Kumar, Sriram Venkatapathy, Thomas Paniagua, Alexandre G. R. Day
+- **Score** : 5
+- **Résumé** : Current LLM-as-a-judge systems often output a single safety verdict, which obscures separate decisions regarding policy applicability, violations, severity, and behavior. We study the effect of explicit modeling and inferencing of these decisions on judge model behavior. Across both inference-time p...
+- **Lien** : https://arxiv.org/abs/2612.10286v1
+
+### Relay-Router: A Model Routing System for Real-World Agents
+- **arXiv** : 2612.10269v1
+- **Date** : 2026-12-07
+- **Auteurs** : Pengfei Yao, Junhao Yu, Chuanrui Hu, Yunyun Han, Yafeng Deng
+- **Score** : 5
+- **Résumé** : Model routing aims to deliver frontier agent quality at lower inference cost, yet routers calibrated on list prices and static single-turn benchmarks falter in real-world workflows. In practice, task bottlenecks often surface only after environment interaction, making upfront dispatch unreliable; me...
+- **Lien** : https://arxiv.org/abs/2612.10269v1
+
+### Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas
+- **arXiv** : 2612.10211v1
+- **Date** : 2026-12-07
+- **Auteurs** : Prajjwal Bhattarai, Tuka Alhanai
 - **Score** : 4
-- **Résumé** : General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outper...
-- **Lien** : https://arxiv.org/abs/2612.07874v1
+- **Résumé** : Rank-1 activation interventions based on steering or persona vectors are an efficient but unreliable way to control the outputs of language models. Their efficacy exhibits substantial variance across concepts and intervention sites, which has been hypothesized to depend on how cleanly the empiricall...
+- **Lien** : https://arxiv.org/abs/2612.10211v1
 
-### Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments
-- **arXiv** : 2612.07802v1
-- **Date** : 2026-12-04
-- **Auteurs** : Tengfei Shao
+### Towards Multidimensional Span-Level Summarization Evaluation
+- **arXiv** : 2612.10210v1
+- **Date** : 2026-12-07
+- **Auteurs** : Boxuan Lyu, Soichiro Murakami, Hidetaka Kamigaito, Peinan Zhang
 - **Score** : 4
-- **Résumé** : Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that ca...
-- **Lien** : https://arxiv.org/abs/2612.07802v1
+- **Résumé** : Automatic summarization metrics typically return a single holistic score, which reveals little about where errors occur, what type they are, and how severe they are. We introduce AutoSumMQM, an LLM-based metric that adapts the Multidimensional Quality Metrics (MQM) framework to summarization: given ...
+- **Lien** : https://arxiv.org/abs/2612.10210v1
 
-### Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts
-- **arXiv** : 2612.07748v1
-- **Date** : 2026-12-04
-- **Auteurs** : Yuyang Zhang, Yuxin Li
-- **Score** : 4
-- **Résumé** : On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rollout to finish befor...
-- **Lien** : https://arxiv.org/abs/2612.07748v1
-
-### The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation
-- **arXiv** : 2612.07937v1
-- **Date** : 2026-12-04
-- **Auteurs** : Julius Vetter
+### How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning
+- **arXiv** : 2612.10361v1
+- **Date** : 2026-12-07
+- **Auteurs** : Jaehoon Lee, Mingi Jung, Eunji Kim, Sungroh Yoon
 - **Score** : 3
-- **Résumé** : In large heterogeneous multi-agent systems, task allocation becomes a critical problem that involves agent--task fit and task interactions, but the orchestrator's internal representation may be different from the real allocation objective. We ask in which cases assignment-derived adaptation can impr...
-- **Lien** : https://arxiv.org/abs/2612.07937v1
+- **Résumé** : As Vision-Language Models (VLMs) scale to handle higher resolutions and longer contexts, visual tokens increasingly dominate their prefill computational cost. Recent training-free pruning methods reduce this cost by selecting tokens according to their relevance to the input query, typically measured...
+- **Lien** : https://arxiv.org/abs/2612.10361v1
 
-### AI Agents Can Self-Govern
-- **arXiv** : 2612.07908v1
-- **Date** : 2026-12-04
-- **Auteurs** : Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, Logan Cross
+### Nanolize Code with Agents
+- **arXiv** : 2612.10354v1
+- **Date** : 2026-12-07
+- **Auteurs** : Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang
 - **Score** : 3
-- **Résumé** : AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al....
-- **Lien** : https://arxiv.org/abs/2612.07908v1
+- **Résumé** : Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c...
+- **Lien** : https://arxiv.org/abs/2612.10354v1
 
-### Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
-- **arXiv** : 2612.07896v1
-- **Date** : 2026-12-04
-- **Auteurs** : Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost
+### Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models
+- **arXiv** : 2612.10316v1
+- **Date** : 2026-12-07
+- **Auteurs** : Jia-Kai Dong, Zhao Xu, Tong Xie, Neiv Gupta, Cho-Jui Hsieh
 - **Score** : 3
-- **Résumé** : Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and cau...
-- **Lien** : https://arxiv.org/abs/2612.07896v1
+- **Résumé** : Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing ...
+- **Lien** : https://arxiv.org/abs/2612.10316v1
 
-### PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning
-- **arXiv** : 2612.07869v1
-- **Date** : 2026-12-04
-- **Auteurs** : Sameer Ambekar, Gexin Huang, Myeongkyun Kang, Beidi Zhao, Zu-hua Gao
+### Vision-Language Model-Driven Methodology for Bridge Drawing Parsing and Construction Safety Risk Assessment
+- **arXiv** : 2612.10298v1
+- **Date** : 2026-12-07
+- **Auteurs** : Haoyang Zhang, Xiao Pan, Jian Gu, Boyong Huang
 - **Score** : 3
-- **Résumé** : Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morpholog...
-- **Lien** : https://arxiv.org/abs/2612.07869v1
+- **Résumé** : Construction safety risk assessment for bridge projects often requires engineers to obtain safety-related information from complex engineering drawings before the assessment can be carried out. In current practice, this information is largely extracted manually, making the process time-consuming and...
+- **Lien** : https://arxiv.org/abs/2612.10298v1
 
-### Agent One Technical Report
-- **arXiv** : 2612.07771v1
-- **Date** : 2026-12-04
-- **Auteurs** : Trinidad Monreal, Paula Riba, Hernán Chaves, Diego Fernández Slezak, Mauricio F. Farez
+### Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask
+- **arXiv** : 2612.10285v1
+- **Date** : 2026-12-07
+- **Auteurs** : Prabhav Singh, Elias Stengel-Eskin, Junyi Jessy Li
 - **Score** : 3
-- **Résumé** : Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital scr...
-- **Lien** : https://arxiv.org/abs/2612.07771v1
+- **Résumé** : Agents acting on underspecified tasks must first gather the information they lack. Current agents often fail to gather information adequately, which we hypothesize can be attributed to agents lacking a model of how their current knowledge shapes what is worth learning next to achieve a task's goals....
+- **Lien** : https://arxiv.org/abs/2612.10285v1
 
-### Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis
-- **arXiv** : 2612.07856v1
-- **Date** : 2026-12-04
-- **Auteurs** : Mehmet Tutar, Serdar Ciftci
-- **Score** : 1
-- **Résumé** : Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited demographic information, res...
-- **Lien** : https://arxiv.org/abs/2612.07856v1
+### HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning
+- **arXiv** : 2612.10249v1
+- **Date** : 2026-12-07
+- **Auteurs** : Changya Li, Xiaotong Zhang, Haotian Gao, Feng Zhang, Hongjian Gan
+- **Score** : 3
+- **Résumé** : Parameter-Efficient Fine-Tuning (PEFT) methods adapt large language models to downstream tasks by updating only a small number of parameters. Although LoRA is widely adopted for its simplicity and efficiency, its low-rank constraint may limit the expressive capacity of updates, particularly for comp...
+- **Lien** : https://arxiv.org/abs/2612.10249v1
+
+### Grounding Safety Principles in Task-Specific Constraints
+- **arXiv** : 2612.10243v1
+- **Date** : 2026-12-07
+- **Auteurs** : Xinpeng Shen
+- **Score** : 3
+- **Résumé** : A tool-using agent can follow every rule it writes for a task and still violate the safety principle those rules were meant to preserve. We trace a single requirement from the agent's identification of the object and operation a principle governs, through the constraint it writes, to the action it s...
+- **Lien** : https://arxiv.org/abs/2612.10243v1
+
+### Dynamic Consistent Proportionally Fair Clustering
+- **arXiv** : 2612.10239v1
+- **Date** : 2026-12-07
+- **Auteurs** : Evi Micha, Satish Panda, Vasilis Varsamis
+- **Score** : 3
+- **Résumé** : Proportional fairness has recently emerged as a compelling notion of fairness in centroid-based clustering, ensuring that every sufficiently large group of agents is adequately represented by the selected centers. While prior work has established strong guarantees in static settings, to the best of ...
+- **Lien** : https://arxiv.org/abs/2612.10239v1
 
 <!-- ARXIV_FEED_END -->

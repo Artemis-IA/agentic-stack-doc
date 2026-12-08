@@ -80,7 +80,7 @@ graph LR
 - **Source** : latent.space
 - **Date** : Sun, 06 Dec 2026
 - **Score** : 2
-- **Résumé** : What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou...
+- **Résumé** : What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to tr...
 - **Lien** : https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
 
 ### datasette-llm 0.2a0
@@ -119,12 +119,30 @@ graph LR
 - **Résumé** : December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers....
 - **Lien** : https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
 
-### 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant
-- **Source** : latent.space
-- **Date** : Thu, 03 Dec 2026
+### The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+- **Source** : Simon Willison
+- **Date** : 2026-12-07T23:57
 - **Score** : 1
-- **Résumé** : Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks ...
-- **Lien** : https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/
+- **Résumé** : The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+I've expanded the scope of my advent calendar series to include other...
+- **Lien** : https://simonwillison.net/2026/Dec/7/llm/
+
+### A web app for running live transcription through Cohere Transcribe 2
+- **Source** : Simon Willison
+- **Date** : 2026-12-07T21:46
+- **Score** : 1
+- **Résumé** : Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help b...
+- **Lien** : https://simonwillison.net/2026/Dec/7/transcribe-2/
+
+### datasette-llm 0.3a0
+- **Source** : Simon Willison
+- **Date** : 2026-12-07T07:03
+- **Score** : 1
+- **Résumé** : Release: datasette-llm 0.3a0
+        
+
+Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or b...
+- **Lien** : https://simonwillison.net/2026/Dec/7/datasette-llm-2/
 
 ### LLM UI Smells & How to Avoid Them
 - **Source** : Simon Willison
