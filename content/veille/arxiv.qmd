@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation
-- **arXiv** : 2612.12374v1
+### Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+- **arXiv** : 2612.13673v1
 - **Date** : 2026-12-08
-- **Auteurs** : Hao Zhou, Quanjun Zhang, Jingzhou Chen, Weifeng Sun, Liang Xiao
-- **Score** : 7
-- **Résumé** : Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark f...
-- **Lien** : https://arxiv.org/abs/2612.12374v1
+- **Auteurs** : Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+- **Score** : 10
+- **Résumé** : AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge...
+- **Lien** : https://arxiv.org/abs/2612.13673v1
 
-### Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models
-- **arXiv** : 2612.12373v1
+### Safe Deployment-Time Learning from Untrusted Users
+- **arXiv** : 2612.13633v1
 - **Date** : 2026-12-08
-- **Auteurs** : Guanran Luo, Wentao Qiu, Zhongquan Jian, Meihong Wang, Qingqiang Wu
-- **Score** : 7
-- **Résumé** : Current research on uncertainty quantification (UQ) for large language models (LLMs) suffers from a pervasive evaluation fallacy: equating error-detection accuracy directly with practical utility in downstream systems. In fact, UQ is merely a trigger for subsequent action, not an end in itself; the ...
-- **Lien** : https://arxiv.org/abs/2612.12373v1
+- **Auteurs** : Derda Kaymak, Bing Liu
+- **Score** : 9
+- **Résumé** : An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These ch...
+- **Lien** : https://arxiv.org/abs/2612.13633v1
 
-### When "Agreed" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation
-- **arXiv** : 2612.12333v1
+### AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+- **arXiv** : 2612.13684v1
 - **Date** : 2026-12-08
-- **Auteurs** : Akash Bonagiri, Akanksha Bonagiri, Navtej Gundelli, Krishna Chaitanya Balusu, Setareh Rafatirad
-- **Score** : 7
-- **Résumé** : An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiation benchmark. Semantic option value (SOV) measure...
-- **Lien** : https://arxiv.org/abs/2612.12333v1
-
-### EconSecBench: Benchmarking the Economic Security of LLM Agents
-- **arXiv** : 2612.12320v1
-- **Date** : 2026-12-08
-- **Auteurs** : Samuele Marro, Vittorio Rivabella, Marcello Politi, Samir Salman, Davide Crapis
-- **Score** : 7
-- **Résumé** : Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. W...
-- **Lien** : https://arxiv.org/abs/2612.12320v1
-
-### Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study
-- **arXiv** : 2612.12317v1
-- **Date** : 2026-12-08
-- **Auteurs** : Vishwaksena V. Dingari, Nagendar Gouru, Sai Praveen Chettupalli, Narahara Chari Dingari
-- **Score** : 7
-- **Résumé** : Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab B...
-- **Lien** : https://arxiv.org/abs/2612.12317v1
-
-### MaxSail: Navigating the Sea of Web Information with Agentic Search
-- **arXiv** : 2612.12367v1
-- **Date** : 2026-12-08
-- **Auteurs** : Mone Marina, Yuepeng Sheng, Yibo Liu, Tian Zhao, Xingye Chen
+- **Auteurs** : Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu
 - **Score** : 6
-- **Résumé** : We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning...
-- **Lien** : https://arxiv.org/abs/2612.12367v1
+- **Résumé** : We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t...
+- **Lien** : https://arxiv.org/abs/2612.13684v1
 
-### Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning
-- **arXiv** : 2612.12340v1
+### The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated
+- **arXiv** : 2612.13623v1
 - **Date** : 2026-12-08
-- **Auteurs** : Jonathan Pilault, Atah Nuh Mih, Filip Grigorov, Zhan Su
+- **Auteurs** : David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau
 - **Score** : 6
-- **Résumé** : Linear layers account for much of the parameter count and memory traffic in large language models (LLMs). Pruning and activation sparsity methods reduce these costs, but channel-level masks can disrupt dominant singular directions of the original projection. We propose Residual-Aware Sparsification ...
-- **Lien** : https://arxiv.org/abs/2612.12340v1
+- **Résumé** : Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly pre...
+- **Lien** : https://arxiv.org/abs/2612.13623v1
 
-### AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing
-- **arXiv** : 2612.12289v1
+### Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models
+- **arXiv** : 2612.13589v1
 - **Date** : 2026-12-08
-- **Auteurs** : Jason Chen, Toan Nguyen, Yue Wang, Daniel Seita
+- **Auteurs** : Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu
 - **Score** : 6
-- **Résumé** : Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet extending existing trained policies to a new embodiment typically requires substantial retraining with large-scale motion data and compute. We present AgentMimic, which transfers a tracking policy pretrained on one humano...
-- **Lien** : https://arxiv.org/abs/2612.12289v1
+- **Résumé** : Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable ...
+- **Lien** : https://arxiv.org/abs/2612.13589v1
 
-### TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting
-- **arXiv** : 2612.12285v1
+### Training Language Models to Orchestrate Their Own Exploration
+- **arXiv** : 2612.13552v1
 - **Date** : 2026-12-08
-- **Auteurs** : Zihao Tan, Sijin Yu, Yaodong Wang, Xin Zhang
+- **Auteurs** : Ian Wu, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren
 - **Score** : 6
-- **Résumé** : Large language models have learned broad knowledge and transferable sequence representations through large-scale pretraining. This creates new opportunities for long-term time series forecasting. However, existing methods often use fixed tokenization schemes. These schemes impose rigid temporal grou...
-- **Lien** : https://arxiv.org/abs/2612.12285v1
+- **Résumé** : LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining ap...
+- **Lien** : https://arxiv.org/abs/2612.13552v1
 
-### Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference
-- **arXiv** : 2612.12334v1
+### OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams
+- **arXiv** : 2612.13518v1
 - **Date** : 2026-12-08
-- **Auteurs** : Na Yan, Yansha Deng, Robert Schober
+- **Auteurs** : Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng, Lei Wan, Jon Crowcroft
+- **Score** : 6
+- **Résumé** : Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a conti...
+- **Lien** : https://arxiv.org/abs/2612.13518v1
+
+### Open-ended and auditable chemical discovery with AI agents
+- **arXiv** : 2612.13505v1
+- **Date** : 2026-12-08
+- **Auteurs** : Nicholas T. Runcie, Andrew S. Hackett, Jeremy Robertson, Angela J. Russell, Charlotte M. Deane
+- **Score** : 6
+- **Résumé** : Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an agentic framework f...
+- **Lien** : https://arxiv.org/abs/2612.13505v1
+
+### Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs
+- **arXiv** : 2612.13486v1
+- **Date** : 2026-12-08
+- **Auteurs** : Jing Xu, Hanwei Zhang, Ibrahim Habli
+- **Score** : 6
+- **Résumé** : Large language models (LLMs) often abandon a correct answer once a user asserts a wrong one. How often they do so varies sharply with the subject of the question. Across 57 MMLU subjects and 8 open-weight chat models, the rate at which models give up correct answers ranges from 39.3% to 92.9%. Sycop...
+- **Lien** : https://arxiv.org/abs/2612.13486v1
+
+### Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+- **arXiv** : 2612.13667v1
+- **Date** : 2026-12-08
+- **Auteurs** : Mina Mikhael
+- **Score** : 5
+- **Résumé** : Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i...
+- **Lien** : https://arxiv.org/abs/2612.13667v1
+
+### When Early Offline Evaluation Rejects Better Conversion Models
+- **arXiv** : 2612.13650v1
+- **Date** : 2026-12-08
+- **Auteurs** : Zhe Dong
 - **Score** : 4
-- **Résumé** : Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices to access computation-intensive multimodal reasoning at edge servers, but transmitting dense visual tokens from multiple devices over a shared uplink creates a communication bottleneck under latency constra...
-- **Lien** : https://arxiv.org/abs/2612.12334v1
+- **Résumé** : Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log l...
+- **Lien** : https://arxiv.org/abs/2612.13650v1
 
-### One Agent, Many Teams: Learning Pokémon VGC Doubles from Human Replays
-- **arXiv** : 2612.12357v1
+### Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+- **arXiv** : 2612.13645v1
 - **Date** : 2026-12-08
-- **Auteurs** : Xin Li
-- **Score** : 3
-- **Résumé** : Competitive Pokémon VGC (doubles) is a two-player, partially observable, simultaneous-move stochastic game in which each player also coordinates two units: each side brings four of six Pokémon, fields two, and picks a joint action for both every turn without seeing the opponent's. An irreversible br...
-- **Lien** : https://arxiv.org/abs/2612.12357v1
+- **Auteurs** : Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal
+- **Score** : 4
+- **Résumé** : Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...
+- **Lien** : https://arxiv.org/abs/2612.13645v1
 
-### A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations
-- **arXiv** : 2612.12330v1
+### Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2
+- **arXiv** : 2612.13614v1
 - **Date** : 2026-12-08
-- **Auteurs** : Maureese Williams
-- **Score** : 3
-- **Résumé** : This paper studies a narrow form of self-improvement: can one persistent agent improve the state on which a fixed learning procedure operates (its experience, the models that guide its search, and its primitives) and carry that state across settings with different structure? The agent solves rule-in...
-- **Lien** : https://arxiv.org/abs/2612.12330v1
+- **Auteurs** : Umair Mehmood Imam
+- **Score** : 4
+- **Résumé** : We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, agai...
+- **Lien** : https://arxiv.org/abs/2612.13614v1
 
-### textGrain: Entropy-Calibrated Watermarking for Language Model Text
-- **arXiv** : 2612.12290v1
+### AI4Sci-Bench: End-To-End Science Tasks for AI Agents
+- **arXiv** : 2612.13502v1
 - **Date** : 2026-12-08
-- **Auteurs** : Xiang Li, Garrett Wen, Xiaohong Chen, Qi Long, Jiayu Bai
-- **Score** : 3
-- **Résumé** : Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce textGrain, an unbiased watermarking method that balances detection...
-- **Lien** : https://arxiv.org/abs/2612.12290v1
+- **Auteurs** : Guangze Luo, Weijun Luo, Ying Wang, Rui Duan, Zhi Yu
+- **Score** : 4
+- **Résumé** : We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in lif...
+- **Lien** : https://arxiv.org/abs/2612.13502v1
 
-### DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization
-- **arXiv** : 2612.12287v1
+### OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+- **arXiv** : 2612.13675v1
 - **Date** : 2026-12-08
-- **Auteurs** : Zhiwei Zhang, Jianrong Wang, Kequan Chen, Dengcheng Hu, Jianling Li
+- **Auteurs** : Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li
 - **Score** : 3
-- **Résumé** : Large language models are increasingly adapted to serve as tutor models that provide guidance to students. Existing tutor model training methods often optimize a single pedagogical objective or provide optimization signals for only a limited subset of pedagogical dimensions, which may enhance the ta...
-- **Lien** : https://arxiv.org/abs/2612.12287v1
+- **Résumé** : As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ...
+- **Lien** : https://arxiv.org/abs/2612.13675v1
 
-### ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment
-- **arXiv** : 2612.12286v1
+### FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation
+- **arXiv** : 2612.13637v1
 - **Date** : 2026-12-08
-- **Auteurs** : Pengxinag Cai, Longhan Zhang, Zihao Ye, T. Y. Tsui, Shuzhou Sun
+- **Auteurs** : Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou
 - **Score** : 3
-- **Résumé** : Reaction condition recommendation should construct compact, high-value variable subspaces from expanding candidate sets for more efficient experimental search. However, existing methods trained to recover historical conditions or rank predefined candidates struggle to generalize to unseen reagents u...
-- **Lien** : https://arxiv.org/abs/2612.12286v1
+- **Résumé** : Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operationa...
+- **Lien** : https://arxiv.org/abs/2612.13637v1
 
-### Witnessing Discrepant Multi-Agent Behavior in Wargaming Simulations
-- **arXiv** : 2612.12278v1
+### Blaze: Portable ML Compilation From Plain Loops for Humans and Agents
+- **arXiv** : 2612.13627v1
 - **Date** : 2026-12-08
-- **Auteurs** : Anastasia S. Georgiou, Zachary J. Grey, Dimitris G. Giovanis
+- **Auteurs** : Manjeet Singh
 - **Score** : 3
-- **Résumé** : In multi-agent settings such as wargaming, movement can provide clues about the hidden policies and tactical roles guiding a group's behavior. The challenge is to tell whether differences among the observed trajectories signal distinct behaviors or simply reflect natural variation. We present an int...
-- **Lien** : https://arxiv.org/abs/2612.12278v1
+- **Résumé** : Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordina...
+- **Lien** : https://arxiv.org/abs/2612.13627v1
 
-### MotionAlign: Motion-Guided Spatial Alignment for Human--Robot Calibration
-- **arXiv** : 2612.12243v1
+### Reference-Free Skill-Based Self-Evolution for Professional Work
+- **arXiv** : 2612.13587v1
 - **Date** : 2026-12-08
-- **Auteurs** : Tianyi Wang, Khoa Nguyen, Ashwin Bardhwaj, Zihan Zhou, Jiseop Byeon
+- **Auteurs** : Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng
 - **Score** : 3
-- **Résumé** : Accurate spatial alignment between heterogeneous agents is essential for human--robot collaboration but remains challenging due to asymmetric sensing perspectives, geometric degeneracy, association ambiguity, and independently accumulated localization drift. To address these problems, this paper pro...
-- **Lien** : https://arxiv.org/abs/2612.12243v1
+- **Résumé** : Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, impli...
+- **Lien** : https://arxiv.org/abs/2612.13587v1
 
-### Stress-Testing Plato's Key Across Training Corpora
-- **arXiv** : 2612.12233v1
+### Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings
+- **arXiv** : 2612.13575v1
 - **Date** : 2026-12-08
-- **Auteurs** : Maxwell Fung, Arman Omidvar
+- **Auteurs** : David Tarjan
 - **Score** : 3
-- **Résumé** : The Plato's Key finding supports the Platonic Representation Hypothesis by showing that factual representations can be transferred between language models with a single affine transformation, indicating that different language models converge on similar structures to represent concepts. A counterhyp...
-- **Lien** : https://arxiv.org/abs/2612.12233v1
+- **Résumé** : The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architect...
+- **Lien** : https://arxiv.org/abs/2612.13575v1
 
-### Coding Agents (Don't) Adhere to Process Requirements
-- **arXiv** : 2612.12229v1
+### WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization
+- **arXiv** : 2612.13565v1
 - **Date** : 2026-12-08
-- **Auteurs** : Zipeng Ling, Dayi Lin, Prachi Patel, Summer Davies, Sarah Payne
+- **Auteurs** : Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller, Goran Glavaš
 - **Score** : 3
-- **Résumé** : Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over deve...
-- **Lien** : https://arxiv.org/abs/2612.12229v1
-
-### Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization
-- **arXiv** : 2612.12209v1
-- **Date** : 2026-12-07
-- **Auteurs** : Daehan Yoon, Chulhee Yun
-- **Score** : 3
-- **Résumé** : In-context learning plays a central role in transformer-based large language models, yet its theoretical understanding remains limited. In this work, we study multiclass in-context classification under more realistic settings, including anisotropic class centers and label imbalance, by introducing a...
-- **Lien** : https://arxiv.org/abs/2612.12209v1
+- **Résumé** : We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pre...
+- **Lien** : https://arxiv.org/abs/2612.13565v1
 
 <!-- ARXIV_FEED_END -->
