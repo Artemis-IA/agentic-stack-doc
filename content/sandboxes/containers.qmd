@@ -112,11 +112,29 @@ subprocess.run([
 ## Outils découverts automatiquement
 
 <!-- TOOLS_SANDBOX_START -->
-### [mirage](https://github.com/strukto-ai/mirage)
-A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.
+### [microsandbox](https://github.com/superradcompany/microsandbox)
+🧱 easy, fast, programmable and local-first microVM runtime and library
 
-⭐ 4.0k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-09
-**Tags** : `agent-sandbox`, `agent-tools`, `ai-agents`, `bash`, `claude-code`, `dsh-plugin`, `filesystem`, `fuse`
+⭐ 9.4k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `agents`, `docker`, `golang`, `linux`, `local`, `macos`, `microvm`, `nodejs`
+
+### [smolvm](https://github.com/smol-machines/smolvm)
+An embeddable, portable, branchable virtual machine to safely run Agents locally.
+
+⭐ 7.3k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `agent-sandbox`, `ai-agents`, `code-execution`, `containers`, `crun`, `libkrun`, `llm`, `microvm`
+
+### [arcbox](https://github.com/arcboxlabs/arcbox)
+Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.
+
+⭐ 4.3k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-09
+**Tags** : `ai-agents`, `computer-use`, `containers`, `docker`, `firecracker`, `microvm`, `rust`, `sandbox`
+
+### [microvm.nix](https://github.com/microvm-nix/microvm.nix)
+NixOS MicroVMs
+
+⭐ 3.1k | `Nix` | Licence: MIT | MAJ: 2026-12-10
+**Tags** : `cloud-hypervisor`, `crosvm`, `firecracker`, `flake`, `flakes`, `kvmtool`, `microvm`, `microvms`
 
 ### [aici](https://github.com/microsoft/aici)
 AICI: Prompts as (Wasm) Programs
@@ -124,29 +142,83 @@ AICI: Prompts as (Wasm) Programs
 ⭐ 2.1k | `Rust` | Licence: MIT | MAJ: 2026-12-04
 **Tags** : `ai`, `inference`, `language-model`, `llm`, `llm-framework`, `llm-inference`, `llm-serving`, `llmops`
 
-### [awesome-wasm-runtimes](https://github.com/appcypher/awesome-wasm-runtimes)
-A list of webassemby runtimes
+### [runtime](https://github.com/e2b-dev/runtime)
+The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.
 
-⭐ 1.6k | MAJ: 2026-12-06
-**Tags** : `cranelift`, `engine`, `javascript`, `rust`, `virtual-machine`, `vm`, `wasm`, `wasm-runtime`
+⭐ 1.9k | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `ai-agents`, `code-interpreter`, `consul`, `devtools`, `firecracker`, `gcp`, `go`, `golang`
+
+### [flintlock](https://github.com/liquidmetal-dev/flintlock)
+Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd.
+
+⭐ 1.5k | `Go` | Licence: MPL-2.0 | MAJ: 2026-12-09
+**Tags** : `cni`, `firecracker`, `kvm`, `microvm`, `oci`
+
+### [kuasar](https://github.com/kuasar-io/kuasar)
+A multi-sandbox container runtime that provides cloud-native, all-scenario multiple sandbox container solutions.
+
+⭐ 1.5k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-09
+**Tags** : `cloud-hypervisor`, `cloud-native`, `cncf`, `containerd`, `containers`, `cri`, `docker`, `microvm`
 
 ### [Wllama](https://github.com/ngxson/wllama)
 WebAssembly binding for llama.cpp - Enabling in-browser LLM inference
 
-⭐ 1.4k | `TypeScript` | Licence: MIT | MAJ: 2026-12-09
+⭐ 1.4k | `TypeScript` | Licence: MIT | MAJ: 2026-12-10
 **Tags** : `llama`, `llamacpp`, `llm`, `wasm`, `webassembly`
 
 ### [CUGA](https://github.com/cuga-project/cuga-agent)
 IBM Research's generalist agent harness built on LangGraph. Executes tasks over APIs and the web, with policy and human-in-the-loop controls, multi-agent supervision with remote A2A agents, and age...
 
-⭐ 1.2k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-08
+⭐ 1.2k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-10
 **Tags** : `agentic-ai`, `agents`, `ai-agents`, `coding-agent`, `computer-use`, `enterprise`, `generalist-agent`, `guardrails`
+
+### [mayastor](https://github.com/openebs/mayastor)
+Dynamically provision Stateful Persistent Replicated Cluster-wide Fabric Volumes & Filesystems for Kubernetes that is provisioned from an optimized NVME SPDK backend data storage stack.
+
+⭐ 1.1k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-05
+**Tags** : `containers`, `data-plane`, `k8s`, `kubernetes`, `microvm`, `nvme`, `pvc`, `rust`
+
+### [clawk](https://github.com/clawkwork/clawk)
+Give coding agents a disposable Linux VM, not your laptop
+
+⭐ 1.1k | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-09
+**Tags** : `agent-sandbox`, `ai-agent-sandbox`, `ai-agents`, `claude`, `claude-code`, `codex`, `microvm`, `sandbox`
+
+### [nvx](https://github.com/microsoft/nvx)
+Cross-Platform Micro-VM Sandbox for Agentic Workloads
+
+⭐ 897 | `Rust` | Licence: MIT | MAJ: 2026-12-09
+**Tags** : `agentic-coding`, `agentic-engineering`, `agentic-workflows`, `hyperv`, `hypervisor`, `kvm`, `linux`, `microvm`
 
 ### [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp)
 !HelpCode-ai/anythingmcp MCP server 📇 🏠 ☁️ 🍎 🪟 🐧 - Self-hosted MCP gateway turning REST, SOAP and GraphQL APIs and SQL/NoSQL databases into MCP tools without code, with spec import, pre-built adapt...
 
-⭐ 857 | `TypeScript` | Licence: AGPL-3.0 | MAJ: 2026-12-09
+⭐ 861 | `TypeScript` | Licence: AGPL-3.0 | MAJ: 2026-12-10
 **Tags** : `agent-governance`, `agent-harness`, `ai-governance`, `audit-log`, `code-execution`, `company-brain`, `enterprise-ai`, `enterprise-search`
+
+### [coop](https://github.com/trailofbits/coop)
+Isolated VM environment for running Claude Code and Codex
+
+⭐ 850 | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `claude-code`, `cli`, `codex`, `firecracker`, `kvm`, `lima`, `microvm`, `rust`
+
+### [smolBSD](https://github.com/NetBSDfr/smolBSD)
+smolBSD is a tiny BSD UNIX (NetBSD) system creation tool, primarily aimed at building modern, lightweight, fast micro VMs
+
+⭐ 738 | `Shell` | Licence: BSD-2-Clause | MAJ: 2026-12-10
+**Tags** : `bsd`, `microvm`, `netbsd`, `qemu`
+
+### [kido](https://github.com/kido-sh/kido)
+Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux
+
+⭐ 548 | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `apple-silicon`, `arm64`, `containers`, `darwin`, `kvm`, `macos`, `microvm`, `oci`
+
+### [pve-microvm](https://github.com/rcarmo/pve-microvm)
+Firecracker-like microVMs for Proxmox VE — KVM isolation, under 200 ms boot.
+
+⭐ 476 | `Shell` | Licence: Apache-2.0 | MAJ: 2026-12-10
+**Tags** : `homelab`, `microvm`, `proxmox`, `sandboxing`
 
 ### [Localix CLI](https://github.com/localixai/localix-cli)
 Coding agent and agent runtime for the terminal, CI and scripts, written in Rust, on any model: a ChatGPT sign-in, OpenRouter, your own key or a local model (Ollama, LM Studio, llama.cpp). One bina...
@@ -154,82 +226,10 @@ Coding agent and agent runtime for the terminal, CI and scripts, written in Rust
 ⭐ 372 | `Rust` | Licence: MIT | MAJ: 2026-12-09
 **Tags** : `agent-runtime`, `agentic-ai`, `agentic-coding`, `ai-agent`, `ai-cli`, `ai-coding-agent`, `ci`, `cli`
 
-### [Greywall](https://github.com/GreyhavenHQ/greywall)
-Deny-by-default command sandbox for AI coding agents with filesystem isolation, network control via transparent proxy, built-in profiles for agents like Claude Code or OpenCode, and learning mode f...
+### [nehemiah](https://github.com/boringcomputers/nehemiah)
+On-demand Linux computers you can hand to an AI — real Firecracker microVMs with a browser, terminal, coding agents, and an AI that drives them.
 
-⭐ 320 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-06
-**Tags** : `agents`, `ai-security`, `claude-code`, `developer-tools`, `greyproxy`, `landlock`, `linux`, `llm`
-
-### [Ailoy](https://github.com/brekkylab/ailoy)
-Open-source agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM sandbox to install software, run code and keep files.
-
-⭐ 303 | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-09
-**Tags** : `agent`, `agent-builder`, `agentic-ai`, `ai-agents`, `computer-use-agent`, `gpu`, `gpu-acceleration`, `gpu-passthrough`
-
-### [chasm](https://github.com/CharlieTap/chasm)
-A WebAssembly runtime built on Kotlin Multiplatform
-
-⭐ 248 | `WebAssembly` | Licence: Apache-2.0 | MAJ: 2026-11-21
-**Tags** : `android`, `ios`, `kotlin-multiplatform`, `virtual-machine`, `wasm`, `wasm-runtime`, `webassembly`
-
-### [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX)
-!ajitpratap0/GoSQLX MCP server 🏎️ ☁️ 🏠 - SQL validation, formatting, parsing, linting, security scanning and metadata extraction across multiple SQL dialects.
-
-⭐ 127 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-09
-**Tags** : `ast`, `cli`, `go`, `golang`, `lsp`, `mcp-server`, `mysql`, `parser`
-
-### [Sandbox SDK](https://github.com/opencoredev/sandbox-sdk)
-One TypeScript API for running agent code in sandboxes. Write it once and run it on E2B, Daytona, Vercel Sandbox, Docker and more. !GitHub Repo stars
-
-⭐ 123 | `TypeScript` | Licence: MIT | MAJ: 2026-12-08
-**Tags** : `ai`, `ai-agents`, `ai-sdk`, `code-execution`, `code-interpreter`, `daytona`, `e2b`, `open`
-
-### [26zl/cybersec-toolkit](https://github.com/26zl/cybersec-toolkit)
-!26zl/cybersec-toolkit MCP server 🐍 🏠 🐧 - Install a large security toolset and discover and run it through an authorization-gated server for CTF, pentesting, bug bounty and DFIR.
-
-⭐ 119 | `Python` | Licence: MIT | MAJ: 2026-12-07
-**Tags** : `agent-skills`, `ai-agent`, `blue-team`, `bug-bounty`, `claude-code`, `ctf-tools`, `cybersecurity`, `dfir`
-
-### [fixed-width/glass](https://github.com/fixed-width/glass)
-!fixed-width/glass MCP server 🦀 🏠 🍎 🪟 🐧 - Drive native GUI apps under development: launch, screenshot, read the accessibility tree, inject input, tail logs and diff frames on desktop, Android and iOS.
-
-⭐ 33 | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-01
-**Tags** : `ai`, `android`, `cross-platform`, `developer-tools`, `gui`, `gui-application`, `ios`, `linux`
-
-### [hileamlakB/PRIMS](https://github.com/hileamlakB/PRIMS)
-🐍 🏠 - Python runtime interpreter that executes submitted code in an isolated environment.
-
-⭐ 31 | `Python` | Licence: MIT | MAJ: 2026-12-03
-**Tags** : `agents`, `docker`, `fastmcp`, `llm`, `mcp`, `mcp-server`, `open-source`, `python`
-
-### [OthmaneBlial/term_mcp_deepseek](https://github.com/OthmaneBlial/term_mcp_deepseek)
-🐍 🏠 - Approval-first local terminal control: policy-based command planning and approval, DeepSeek as an advisor, and signed execution receipts.
-
-⭐ 17 | `Python` | Licence: MIT | MAJ: 2026-11-19
-**Tags** : `ai-agents`, `approval-workflow`, `audit-log`, `command-execution`, `deepseek`, `developer-tools`, `json-rpc`, `local-first`
-
-### [Sowiedu/Edict](https://github.com/Sowiedu/Edict)
-!Sowiedu/Edict MCP server 📇 🏠 - Agent-oriented programming language: agents emit a JSON AST that the compiler validates, type- and effect-checks, verifies with Z3/SMT and compiles to WASM.
-
-⭐ 14 | `JavaScript` | Licence: MIT | MAJ: 2026-11-19
-**Tags** : `ai`, `ai-agents`, `compiler`, `effect-system`, `formal-verification`, `json-ast`, `llm`, `mcp`
-
-### [kumarganduri/legwork](https://github.com/kumarganduri/legwork)
-!kumarganduri/legwork MCP server 🐍 🏠 🍎 🐧 - Your AI finds an open-source tool on GitHub and Legwork installs it as an MCP tool in a sandbox: only the folders you grant, read-only, no network unless ...
-
-⭐ 5 | `Python` | Licence: MIT | MAJ: 2026-11-15
-**Tags** : `ai-agents`, `claude-code`, `developer-tools`, `llm`, `mcp`, `model-context-protocol`, `sandbox`, `supply-chain-security`
-
-### [The-40-Thieves/codecalc](https://github.com/The-40-Thieves/codecalc)
-!The-40-Thieves/codecalc MCP server 🐍 🏠 🍎 🪟 🐧 - Code and logic calculator with an offline core: run code, exact symbolic math, SMT/logic and complexity analysis, with optional gVisor/AppContainer s...
-
-⭐ 5 | `Python` | Licence: Apache-2.0 | MAJ: 2026-11-05
-**Tags** : `ai-agents`, `calculator`, `code-execution`, `mcp`, `mcp-server`, `model-context-protocol`, `python`, `rust`
-
-### [dcadolph/slop-chop](https://github.com/dcadolph/slop-chop)
-!dcadolph/slop-chop MCP server 🏎️ 🏠 🍎 🪟 🐧 - Deterministic linter for AI writing tells. Offline by default, with an optional model pass if you want one.
-
-⭐ 5 | `Go` | Licence: MIT | MAJ: 2026-11-02
-**Tags** : `ai`, `ai-detection`, `chatgpt`, `cli`, `github-action`, `github-actions`, `golang`, `linter`
+⭐ 352 | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-07
+**Tags** : `ai-agents`, `computer-use`, `firecracker`, `golang`, `mcp`, `microvm`, `sandbox`, `svelte`
 
 <!-- TOOLS_SANDBOX_END -->

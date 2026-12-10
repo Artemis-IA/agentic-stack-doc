@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
-- **arXiv** : 2612.13673v1
-- **Date** : 2026-12-08
-- **Auteurs** : Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+### cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents
+- **arXiv** : 2612.15388v1
+- **Date** : 2026-12-09
+- **Auteurs** : Shiwali Mohan, Nate Derbinsky
+- **Score** : 13
+- **Résumé** : Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI...
+- **Lien** : https://arxiv.org/abs/2612.15388v1
+
+### From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail
+- **arXiv** : 2612.15411v1
+- **Date** : 2026-12-09
+- **Auteurs** : Sourish Dey
+- **Score** : 12
+- **Résumé** : Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as "which lever should I pull, and by how much?" cannot be answered reliably from historical...
+- **Lien** : https://arxiv.org/abs/2612.15411v1
+
+### Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+- **arXiv** : 2612.15352v1
+- **Date** : 2026-12-09
+- **Auteurs** : Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
 - **Score** : 10
-- **Résumé** : AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge...
-- **Lien** : https://arxiv.org/abs/2612.13673v1
+- **Résumé** : Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address thi...
+- **Lien** : https://arxiv.org/abs/2612.15352v1
 
-### Safe Deployment-Time Learning from Untrusted Users
-- **arXiv** : 2612.13633v1
-- **Date** : 2026-12-08
-- **Auteurs** : Derda Kaymak, Bing Liu
+### Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups
+- **arXiv** : 2612.15369v1
+- **Date** : 2026-12-09
+- **Auteurs** : Di Zhu, Zihan Chen, Lei Nico Zheng
 - **Score** : 9
-- **Résumé** : An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These ch...
-- **Lien** : https://arxiv.org/abs/2612.13633v1
+- **Résumé** : Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer label...
+- **Lien** : https://arxiv.org/abs/2612.15369v1
 
-### AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
-- **arXiv** : 2612.13684v1
-- **Date** : 2026-12-08
-- **Auteurs** : Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu
+### DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
+- **arXiv** : 2612.15364v1
+- **Date** : 2026-12-09
+- **Auteurs** : Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera, Mitul Bhavesh Sheth, Vinod P
+- **Score** : 9
+- **Résumé** : Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or ass...
+- **Lien** : https://arxiv.org/abs/2612.15364v1
+
+### Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
+- **arXiv** : 2612.15329v1
+- **Date** : 2026-12-09
+- **Auteurs** : Martin Bichler, Philip Hierhager, Kassian Köck, Fabian Pieroth
+- **Score** : 9
+- **Résumé** : Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose th...
+- **Lien** : https://arxiv.org/abs/2612.15329v1
+
+### Coding Agents Can Hide and Restore Facts in Model Weights
+- **arXiv** : 2612.15395v1
+- **Date** : 2026-12-09
+- **Auteurs** : Avinash Goutham Aluguvelly
+- **Score** : 8
+- **Résumé** : Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma,...
+- **Lien** : https://arxiv.org/abs/2612.15395v1
+
+### AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+- **arXiv** : 2612.15487v1
+- **Date** : 2026-12-09
+- **Auteurs** : Congrong Xu, Siyuan Bian, Jun Gao
+- **Score** : 7
+- **Résumé** : Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...
+- **Lien** : https://arxiv.org/abs/2612.15487v1
+
+### Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
+- **arXiv** : 2612.15434v1
+- **Date** : 2026-12-09
+- **Auteurs** : Max Reischl, Alexander Feurer
+- **Score** : 7
+- **Résumé** : Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five provide...
+- **Lien** : https://arxiv.org/abs/2612.15434v1
+
+### On the science of autonomous research and discovery I
+- **arXiv** : 2612.15488v1
+- **Date** : 2026-12-09
+- **Auteurs** : Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi
 - **Score** : 6
-- **Résumé** : We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t...
-- **Lien** : https://arxiv.org/abs/2612.13684v1
+- **Résumé** : We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...
+- **Lien** : https://arxiv.org/abs/2612.15488v1
 
-### The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated
-- **arXiv** : 2612.13623v1
-- **Date** : 2026-12-08
-- **Auteurs** : David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau
+### Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+- **arXiv** : 2612.15470v1
+- **Date** : 2026-12-09
+- **Auteurs** : Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li
 - **Score** : 6
-- **Résumé** : Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly pre...
-- **Lien** : https://arxiv.org/abs/2612.13623v1
+- **Résumé** : Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra...
+- **Lien** : https://arxiv.org/abs/2612.15470v1
 
-### Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models
-- **arXiv** : 2612.13589v1
-- **Date** : 2026-12-08
-- **Auteurs** : Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu
+### Training LLMs to Guide Research by Studying AI Research Papers
+- **arXiv** : 2612.15445v1
+- **Date** : 2026-12-09
+- **Auteurs** : Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar
 - **Score** : 6
-- **Résumé** : Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable ...
-- **Lien** : https://arxiv.org/abs/2612.13589v1
+- **Résumé** : Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi...
+- **Lien** : https://arxiv.org/abs/2612.15445v1
 
-### Training Language Models to Orchestrate Their Own Exploration
-- **arXiv** : 2612.13552v1
-- **Date** : 2026-12-08
-- **Auteurs** : Ian Wu, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren
+### An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection
+- **arXiv** : 2612.15425v1
+- **Date** : 2026-12-09
+- **Auteurs** : Alaa Daoud, Hiba Alqasir, Corentin Bunel, Maxime Gueriau
 - **Score** : 6
-- **Résumé** : LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining ap...
-- **Lien** : https://arxiv.org/abs/2612.13552v1
+- **Résumé** : Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and reca...
+- **Lien** : https://arxiv.org/abs/2612.15425v1
 
-### OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams
-- **arXiv** : 2612.13518v1
-- **Date** : 2026-12-08
-- **Auteurs** : Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng, Lei Wan, Jon Crowcroft
+### A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning
+- **arXiv** : 2612.15417v1
+- **Date** : 2026-12-09
+- **Auteurs** : Yixuan Wang, Yujie Tang, Guannan He
 - **Score** : 6
-- **Résumé** : Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a conti...
-- **Lien** : https://arxiv.org/abs/2612.13518v1
+- **Résumé** : Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions. Large language models (LLMs) offer a natural-language interface for such queries, but connecting their token-based computation to numer...
+- **Lien** : https://arxiv.org/abs/2612.15417v1
 
-### Open-ended and auditable chemical discovery with AI agents
-- **arXiv** : 2612.13505v1
-- **Date** : 2026-12-08
-- **Auteurs** : Nicholas T. Runcie, Andrew S. Hackett, Jeremy Robertson, Angela J. Russell, Charlotte M. Deane
+### MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing
+- **arXiv** : 2612.15402v1
+- **Date** : 2026-12-09
+- **Auteurs** : Ruoxi Liu, Philipp Koehn
 - **Score** : 6
-- **Résumé** : Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an agentic framework f...
-- **Lien** : https://arxiv.org/abs/2612.13505v1
+- **Résumé** : Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and diffe...
+- **Lien** : https://arxiv.org/abs/2612.15402v1
 
-### Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs
-- **arXiv** : 2612.13486v1
-- **Date** : 2026-12-08
-- **Auteurs** : Jing Xu, Hanwei Zhang, Ibrahim Habli
+### SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs
+- **arXiv** : 2612.15396v1
+- **Date** : 2026-12-09
+- **Auteurs** : Luis Vasquez-Reina
 - **Score** : 6
-- **Résumé** : Large language models (LLMs) often abandon a correct answer once a user asserts a wrong one. How often they do so varies sharply with the subject of the question. Across 57 MMLU subjects and 8 open-weight chat models, the rate at which models give up correct answers ranges from 39.3% to 92.9%. Sycop...
-- **Lien** : https://arxiv.org/abs/2612.13486v1
+- **Résumé** : Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model i...
+- **Lien** : https://arxiv.org/abs/2612.15396v1
 
-### Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
-- **arXiv** : 2612.13667v1
-- **Date** : 2026-12-08
-- **Auteurs** : Mina Mikhael
-- **Score** : 5
-- **Résumé** : Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i...
-- **Lien** : https://arxiv.org/abs/2612.13667v1
+### FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs
+- **arXiv** : 2612.15379v1
+- **Date** : 2026-12-09
+- **Auteurs** : Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das
+- **Score** : 6
+- **Résumé** : The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memo...
+- **Lien** : https://arxiv.org/abs/2612.15379v1
 
-### When Early Offline Evaluation Rejects Better Conversion Models
-- **arXiv** : 2612.13650v1
-- **Date** : 2026-12-08
-- **Auteurs** : Zhe Dong
+### C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis
+- **arXiv** : 2612.15338v1
+- **Date** : 2026-12-09
+- **Auteurs** : Shenglang Zhang, Xiang Ding, Zhongjian Qiao, Yaoyu Chang, Junxi Huang
+- **Score** : 6
+- **Résumé** : Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific t...
+- **Lien** : https://arxiv.org/abs/2612.15338v1
+
+### Multiplicity Amnesia and Paralysis in LLM Data Agents
+- **arXiv** : 2612.15333v1
+- **Date** : 2026-12-09
+- **Auteurs** : Peter S. Eldridge, Mateusz Faltyn, Minh Nguyen
+- **Score** : 6
+- **Résumé** : LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (...
+- **Lien** : https://arxiv.org/abs/2612.15333v1
+
+### Can Language Models Learn from Failures Alone at Test Time?
+- **arXiv** : 2612.15433v1
+- **Date** : 2026-12-09
+- **Auteurs** : Songtao Wang, Quang Hieu Pham, Xi Ye
 - **Score** : 4
-- **Résumé** : Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log l...
-- **Lien** : https://arxiv.org/abs/2612.13650v1
-
-### Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
-- **arXiv** : 2612.13645v1
-- **Date** : 2026-12-08
-- **Auteurs** : Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal
-- **Score** : 4
-- **Résumé** : Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability ...
-- **Lien** : https://arxiv.org/abs/2612.13645v1
-
-### Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2
-- **arXiv** : 2612.13614v1
-- **Date** : 2026-12-08
-- **Auteurs** : Umair Mehmood Imam
-- **Score** : 4
-- **Résumé** : We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, agai...
-- **Lien** : https://arxiv.org/abs/2612.13614v1
-
-### AI4Sci-Bench: End-To-End Science Tasks for AI Agents
-- **arXiv** : 2612.13502v1
-- **Date** : 2026-12-08
-- **Auteurs** : Guangze Luo, Weijun Luo, Ying Wang, Rui Duan, Zhi Yu
-- **Score** : 4
-- **Résumé** : We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in lif...
-- **Lien** : https://arxiv.org/abs/2612.13502v1
-
-### OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
-- **arXiv** : 2612.13675v1
-- **Date** : 2026-12-08
-- **Auteurs** : Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li
-- **Score** : 3
-- **Résumé** : As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ...
-- **Lien** : https://arxiv.org/abs/2612.13675v1
-
-### FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation
-- **arXiv** : 2612.13637v1
-- **Date** : 2026-12-08
-- **Auteurs** : Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou
-- **Score** : 3
-- **Résumé** : Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operationa...
-- **Lien** : https://arxiv.org/abs/2612.13637v1
-
-### Blaze: Portable ML Compilation From Plain Loops for Humans and Agents
-- **arXiv** : 2612.13627v1
-- **Date** : 2026-12-08
-- **Auteurs** : Manjeet Singh
-- **Score** : 3
-- **Résumé** : Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordina...
-- **Lien** : https://arxiv.org/abs/2612.13627v1
-
-### Reference-Free Skill-Based Self-Evolution for Professional Work
-- **arXiv** : 2612.13587v1
-- **Date** : 2026-12-08
-- **Auteurs** : Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng
-- **Score** : 3
-- **Résumé** : Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, impli...
-- **Lien** : https://arxiv.org/abs/2612.13587v1
-
-### Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings
-- **arXiv** : 2612.13575v1
-- **Date** : 2026-12-08
-- **Auteurs** : David Tarjan
-- **Score** : 3
-- **Résumé** : The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architect...
-- **Lien** : https://arxiv.org/abs/2612.13575v1
-
-### WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization
-- **arXiv** : 2612.13565v1
-- **Date** : 2026-12-08
-- **Auteurs** : Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller, Goran Glavaš
-- **Score** : 3
-- **Résumé** : We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pre...
-- **Lien** : https://arxiv.org/abs/2612.13565v1
+- **Résumé** : Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with ...
+- **Lien** : https://arxiv.org/abs/2612.15433v1
 
 <!-- ARXIV_FEED_END -->
