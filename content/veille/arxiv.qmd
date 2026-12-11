@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents
-- **arXiv** : 2612.15388v1
-- **Date** : 2026-12-09
-- **Auteurs** : Shiwali Mohan, Nate Derbinsky
-- **Score** : 13
-- **Résumé** : Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI...
-- **Lien** : https://arxiv.org/abs/2612.15388v1
+### MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+- **arXiv** : 2612.17347v1
+- **Date** : 2026-12-10
+- **Auteurs** : Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel
+- **Score** : 16
+- **Résumé** : Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...
+- **Lien** : https://arxiv.org/abs/2612.17347v1
 
-### From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail
-- **arXiv** : 2612.15411v1
-- **Date** : 2026-12-09
-- **Auteurs** : Sourish Dey
-- **Score** : 12
-- **Résumé** : Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as "which lever should I pull, and by how much?" cannot be answered reliably from historical...
-- **Lien** : https://arxiv.org/abs/2612.15411v1
-
-### Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
-- **arXiv** : 2612.15352v1
-- **Date** : 2026-12-09
-- **Auteurs** : Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
+### The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+- **arXiv** : 2612.17223v1
+- **Date** : 2026-12-10
+- **Auteurs** : Fred Defokue, Clément Hongler
 - **Score** : 10
-- **Résumé** : Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address thi...
-- **Lien** : https://arxiv.org/abs/2612.15352v1
+- **Résumé** : Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to foo...
+- **Lien** : https://arxiv.org/abs/2612.17223v1
 
-### Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups
-- **arXiv** : 2612.15369v1
-- **Date** : 2026-12-09
-- **Auteurs** : Di Zhu, Zihan Chen, Lei Nico Zheng
-- **Score** : 9
-- **Résumé** : Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer label...
-- **Lien** : https://arxiv.org/abs/2612.15369v1
-
-### DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
-- **arXiv** : 2612.15364v1
-- **Date** : 2026-12-09
-- **Auteurs** : Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera, Mitul Bhavesh Sheth, Vinod P
-- **Score** : 9
-- **Résumé** : Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or ass...
-- **Lien** : https://arxiv.org/abs/2612.15364v1
-
-### Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
-- **arXiv** : 2612.15329v1
-- **Date** : 2026-12-09
-- **Auteurs** : Martin Bichler, Philip Hierhager, Kassian Köck, Fabian Pieroth
-- **Score** : 9
-- **Résumé** : Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose th...
-- **Lien** : https://arxiv.org/abs/2612.15329v1
-
-### Coding Agents Can Hide and Restore Facts in Model Weights
-- **arXiv** : 2612.15395v1
-- **Date** : 2026-12-09
-- **Auteurs** : Avinash Goutham Aluguvelly
+### Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+- **arXiv** : 2612.17333v1
+- **Date** : 2026-12-10
+- **Auteurs** : Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang
 - **Score** : 8
-- **Résumé** : Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma,...
-- **Lien** : https://arxiv.org/abs/2612.15395v1
+- **Résumé** : AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...
+- **Lien** : https://arxiv.org/abs/2612.17333v1
 
-### AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
-- **arXiv** : 2612.15487v1
-- **Date** : 2026-12-09
-- **Auteurs** : Congrong Xu, Siyuan Bian, Jun Gao
+### Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
+- **arXiv** : 2612.17189v1
+- **Date** : 2026-12-10
+- **Auteurs** : Miyeon Kim, Yoonseo Chung, Richeng Xuan, Soo Kyung Kim, Hyunsoo Cho
 - **Score** : 7
-- **Résumé** : Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...
-- **Lien** : https://arxiv.org/abs/2612.15487v1
+- **Résumé** : Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics captu...
+- **Lien** : https://arxiv.org/abs/2612.17189v1
 
-### Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
-- **arXiv** : 2612.15434v1
-- **Date** : 2026-12-09
-- **Auteurs** : Max Reischl, Alexander Feurer
-- **Score** : 7
-- **Résumé** : Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five provide...
-- **Lien** : https://arxiv.org/abs/2612.15434v1
-
-### On the science of autonomous research and discovery I
-- **arXiv** : 2612.15488v1
-- **Date** : 2026-12-09
-- **Auteurs** : Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi
+### Agentic Video Motion Editing with Point Tracks
+- **arXiv** : 2612.17336v1
+- **Date** : 2026-12-10
+- **Auteurs** : Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng
 - **Score** : 6
-- **Résumé** : We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...
-- **Lien** : https://arxiv.org/abs/2612.15488v1
+- **Résumé** : Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...
+- **Lien** : https://arxiv.org/abs/2612.17336v1
 
-### Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
-- **arXiv** : 2612.15470v1
-- **Date** : 2026-12-09
-- **Auteurs** : Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li
+### ATLAS: Agentic ASR Tuning for Research Labor Scaling
+- **arXiv** : 2612.17287v1
+- **Date** : 2026-12-10
+- **Auteurs** : Masao Someki, Samuele Cornell, Kuang-Da Wang, Shinji Watanabe
 - **Score** : 6
-- **Résumé** : Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra...
-- **Lien** : https://arxiv.org/abs/2612.15470v1
+- **Résumé** : Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-...
+- **Lien** : https://arxiv.org/abs/2612.17287v1
 
-### Training LLMs to Guide Research by Studying AI Research Papers
-- **arXiv** : 2612.15445v1
-- **Date** : 2026-12-09
-- **Auteurs** : Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar
+### FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+- **arXiv** : 2612.17241v1
+- **Date** : 2026-12-10
+- **Auteurs** : Yi-Chia Chen, Kha Vu Chan, Manh Nguyen, Geremie Yeo, Jacob Morrison
 - **Score** : 6
-- **Résumé** : Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi...
-- **Lien** : https://arxiv.org/abs/2612.15445v1
+- **Résumé** : We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assess...
+- **Lien** : https://arxiv.org/abs/2612.17241v1
 
-### An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection
-- **arXiv** : 2612.15425v1
-- **Date** : 2026-12-09
-- **Auteurs** : Alaa Daoud, Hiba Alqasir, Corentin Bunel, Maxime Gueriau
+### Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
+- **arXiv** : 2612.17231v1
+- **Date** : 2026-12-10
+- **Auteurs** : Akshat Pandey, Aryan Jain, Sarwari Mallela, Mohith Kotiya
 - **Score** : 6
-- **Résumé** : Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and reca...
-- **Lien** : https://arxiv.org/abs/2612.15425v1
+- **Résumé** : Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods...
+- **Lien** : https://arxiv.org/abs/2612.17231v1
 
-### A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning
-- **arXiv** : 2612.15417v1
-- **Date** : 2026-12-09
-- **Auteurs** : Yixuan Wang, Yujie Tang, Guannan He
+### AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
+- **arXiv** : 2612.17228v1
+- **Date** : 2026-12-10
+- **Auteurs** : Yueli He, Haotai Weng, Aavyan Kapoor, Eugene Wu, Nairen Cao
 - **Score** : 6
-- **Résumé** : Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions. Large language models (LLMs) offer a natural-language interface for such queries, but connecting their token-based computation to numer...
-- **Lien** : https://arxiv.org/abs/2612.15417v1
+- **Résumé** : Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecti...
+- **Lien** : https://arxiv.org/abs/2612.17228v1
 
-### MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing
-- **arXiv** : 2612.15402v1
-- **Date** : 2026-12-09
-- **Auteurs** : Ruoxi Liu, Philipp Koehn
+### From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
+- **arXiv** : 2612.17179v1
+- **Date** : 2026-12-10
+- **Auteurs** : Cristian Gutierrez-Gomez, Arnau Ayguade, Bernat Homs, Emanuele Parisi, Razine Moundir Ghorab
 - **Score** : 6
-- **Résumé** : Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and diffe...
-- **Lien** : https://arxiv.org/abs/2612.15402v1
+- **Résumé** : Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leavi...
+- **Lien** : https://arxiv.org/abs/2612.17179v1
 
-### SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs
-- **arXiv** : 2612.15396v1
-- **Date** : 2026-12-09
-- **Auteurs** : Luis Vasquez-Reina
+### ASSAY: Testing Harness Edits Where the Agent Fails
+- **arXiv** : 2612.17171v1
+- **Date** : 2026-12-10
+- **Auteurs** : Yang Meng, Jiachun Li, Qizheng Zhang, Zhenya Liu, Zhuokai Zhao
 - **Score** : 6
-- **Résumé** : Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model i...
-- **Lien** : https://arxiv.org/abs/2612.15396v1
+- **Résumé** : Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the ru...
+- **Lien** : https://arxiv.org/abs/2612.17171v1
 
-### FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs
-- **arXiv** : 2612.15379v1
-- **Date** : 2026-12-09
-- **Auteurs** : Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das
-- **Score** : 6
-- **Résumé** : The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memo...
-- **Lien** : https://arxiv.org/abs/2612.15379v1
-
-### C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis
-- **arXiv** : 2612.15338v1
-- **Date** : 2026-12-09
-- **Auteurs** : Shenglang Zhang, Xiang Ding, Zhongjian Qiao, Yaoyu Chang, Junxi Huang
-- **Score** : 6
-- **Résumé** : Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific t...
-- **Lien** : https://arxiv.org/abs/2612.15338v1
-
-### Multiplicity Amnesia and Paralysis in LLM Data Agents
-- **arXiv** : 2612.15333v1
-- **Date** : 2026-12-09
-- **Auteurs** : Peter S. Eldridge, Mateusz Faltyn, Minh Nguyen
-- **Score** : 6
-- **Résumé** : LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (...
-- **Lien** : https://arxiv.org/abs/2612.15333v1
-
-### Can Language Models Learn from Failures Alone at Test Time?
-- **arXiv** : 2612.15433v1
-- **Date** : 2026-12-09
-- **Auteurs** : Songtao Wang, Quang Hieu Pham, Xi Ye
+### Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+- **arXiv** : 2612.17326v1
+- **Date** : 2026-12-10
+- **Auteurs** : Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, Pattie Maes
 - **Score** : 4
-- **Résumé** : Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with ...
-- **Lien** : https://arxiv.org/abs/2612.15433v1
+- **Résumé** : Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, an...
+- **Lien** : https://arxiv.org/abs/2612.17326v1
+
+### Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
+- **arXiv** : 2612.17256v1
+- **Date** : 2026-12-10
+- **Auteurs** : Tatiana Bielakova
+- **Score** : 4
+- **Résumé** : Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across task...
+- **Lien** : https://arxiv.org/abs/2612.17256v1
+
+### Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering
+- **arXiv** : 2612.17191v1
+- **Date** : 2026-12-10
+- **Auteurs** : Nasser Alkhulaifi
+- **Score** : 4
+- **Résumé** : We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour. Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing lo...
+- **Lien** : https://arxiv.org/abs/2612.17191v1
+
+### PhysHow: Grounding Procedural Knowledge into Physical Experience
+- **arXiv** : 2612.17324v1
+- **Date** : 2026-12-10
+- **Auteurs** : Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou
+- **Score** : 3
+- **Résumé** : Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to "rinse the test tube," but not that water enters only beneath the running spout or that a filled tube spills wh...
+- **Lien** : https://arxiv.org/abs/2612.17324v1
+
+### How AI Agents Refactor, and How We Perceive It
+- **arXiv** : 2612.17282v1
+- **Date** : 2026-12-10
+- **Auteurs** : Eman Abdullah AlOmar, Vaansh Virral Sanghrajka, Xing Qian, Anthony Peruma, Mohamed Wiem Mkaouer
+- **Score** : 3
+- **Résumé** : Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers artic...
+- **Lien** : https://arxiv.org/abs/2612.17282v1
+
+### Intervened partial replay for multi-turn agent trajectory repair
+- **arXiv** : 2612.17271v1
+- **Date** : 2026-12-10
+- **Auteurs** : Hanav Modasiya, R. Patrick Xian, Ahmed Alaa, Reza Abbasi-Asl
+- **Score** : 3
+- **Résumé** : The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long h...
+- **Lien** : https://arxiv.org/abs/2612.17271v1
+
+### Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models
+- **arXiv** : 2612.17197v1
+- **Date** : 2026-12-10
+- **Auteurs** : Cristian Rodriguez Albagli, Brianna Mitchell, Mugdha Daftardar, Hardik Kolisetty
+- **Score** : 3
+- **Résumé** : Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper prese...
+- **Lien** : https://arxiv.org/abs/2612.17197v1
+
+### Calibrated on Average, Biased for the Class: Peer-Informed Recalibration of Knowledge-Tracing Forecasts
+- **arXiv** : 2612.17188v1
+- **Date** : 2026-12-10
+- **Auteurs** :  Diaoxuan,  He, Enqi Dai, Zeyu Lei
+- **Score** : 3
+- **Résumé** : Knowledge-tracing models are called calibrated when their forecasts match outcomes over all responses pooled. We show that this hides errors that classmates share. For six model families on two platforms, forecasts that are calibrated in the pool are too high for some classes and too low for others:...
+- **Lien** : https://arxiv.org/abs/2612.17188v1
+
+### End-to-End Minimax Limits for Calibrated Cold-Start Prediction from Sparse Low-Rank Histories
+- **arXiv** : 2612.17167v1
+- **Date** : 2026-12-10
+- **Auteurs** : Juan Xia
+- **Score** : 3
+- **Résumé** : We study the statistical limits of cold-start intervention prediction: after observing noisy outcomes on a reference population of subjects and interventions, one must predict the outcome of a new intervention whose parameter has no reference-system history and only partial calibration coverage, on ...
+- **Lien** : https://arxiv.org/abs/2612.17167v1
 
 <!-- ARXIV_FEED_END -->
