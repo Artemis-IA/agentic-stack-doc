@@ -84,6 +84,13 @@ graph LR
 datasette-llama-server is a brand new plugin for Data...
 - **Lien** : https://simonwillison.net/2026/Dec/9/running-local-llms/
 
+### [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode
+- **Source** : latent.space
+- **Date** : Sat, 12 Dec 2026
+- **Score** : 2
+- **Résumé** : December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case....
+- **Lien** : https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
+
 ### ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
 - **Source** : latent.space
 - **Date** : Tue, 08 Dec 2026
@@ -91,12 +98,16 @@ datasette-llama-server is a brand new plugin for Data...
 - **Résumé** : What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p...
 - **Lien** : https://latent.space/p/apify/
 
-### NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
-- **Source** : latent.space
-- **Date** : Sun, 06 Dec 2026
+### GPT-6.3 Astra
+- **Source** : Simon Willison
+- **Date** : 2026-12-11T22:30
 - **Score** : 2
-- **Résumé** : What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to tr...
-- **Lien** : https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+- **Résumé** : GPT-6.3 Astra
+Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.
+OpenAI's self-reported benchmarks are strong:
+
+On Terminal-Bench 4.1, GPT‑6.3 Astra...
+- **Lien** : https://simonwillison.net/2026/Dec/11/gpt-63-astra/
 
 ### Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate
 - **Source** : Last Week in AI
@@ -147,6 +158,24 @@ datasette-llama-server is a brand new plugin for Data...
 - **Résumé** : A new wave of AI search tools enables labs to go back in internet time and train agents to forecast....
 - **Lien** : https://latent.space/p/time-travel/
 
+### Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
+- **Source** : Simon Willison
+- **Date** : 2026-12-11T23:52
+- **Score** : 1
+- **Résumé** : Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
+The datasette-graphql plugin adds a GraphQL endpoint to Dataset...
+- **Lien** : https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+
+### datasette-graphql 3.2a0
+- **Source** : Simon Willison
+- **Date** : 2026-12-11T21:16
+- **Score** : 1
+- **Résumé** : Release: datasette-graphql 3.2a0
+        
+
+Optional integration with Datasette Agent. If you install datasette-graphql along...
+- **Lien** : https://simonwillison.net/2026/Dec/11/datasette-graphql/
+
 ### Quoting Claude Model 4
 - **Source** : Simon Willison
 - **Date** : 2026-12-10T07:35
@@ -161,14 +190,6 @@ datasette-llama-server is a brand new plugin for Data...
 - **Résumé** : Release: datasette-llama-server-mac 1.1.1a0
         A cheeky little plugin that bundles the latest complied macOS binary of llama-server from <a href="https://github.com...
 - **Lien** : https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
-
-### datasette-llama-server 0.1a0
-- **Source** : Simon Willison
-- **Date** : 2026-12-09T22:49
-- **Score** : 1
-- **Résumé** : Release: datasette-llama-server 0.1a0
-        The llama-server binary from the <a href="https://githu...
-- **Lien** : https://simonwillison.net/2026/Dec/9/datasette-llama-server/
 
 ### QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU
 - **Source** : Hugging Face Blog
@@ -232,19 +253,5 @@ datasette-llama-server is a brand new plugin for Data...
 - **Score** : 1
 - **Résumé** : Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic&#8217;s record IPO swings as N...
 - **Lien** : https://lastweekin.ai/p/last-week-in-ai-349-jensens-back
-
-### Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave
-- **Source** : Last Week in AI
-- **Date** : Wed, 11 Nov 2026
-- **Score** : 1
-- **Résumé** : Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon...
-- **Lien** : https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias
-
-### Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation
-- **Source** : Last Week in AI
-- **Date** : Fri, 09 Oct 2026
-- **Score** : 1
-- **Résumé** : OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!...
-- **Lien** : https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts
 
 <!-- BLOG_FEED_END -->
