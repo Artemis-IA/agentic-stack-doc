@@ -150,6 +150,29 @@ On Terminal-Bench 4.1, GPT‑6.3 Astra...
 - **Résumé** : A new wave of AI search tools enables labs to go back in internet time and train agents to forecast....
 - **Lien** : https://latent.space/p/time-travel/
 
+### Quoting Sarah Drasner
+- **Source** : Simon Willison
+- **Date** : 2026-12-14T23:01
+- **Score** : 1
+- **Résumé** : AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]
+<p...
+- **Lien** : https://simonwillison.net/2026/Dec/14/sarah-drasner/
+
+### shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+- **Source** : Simon Willison
+- **Date** : 2026-12-13T23:45
+- **Score** : 1
+- **Résumé** : shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+Earlier this year I added the shot-scraper video command to my shot-scrap...
+- **Lien** : https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+
+### GPT-6.3 Astra is a beast at video creation and 3D modeling
+- **Source** : Simon Willison
+- **Date** : 2026-12-13T22:16
+- **Score** : 1
+- **Résumé** : It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animati...
+- **Lien** : https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+
 ### Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
 - **Source** : Simon Willison
 - **Date** : 2026-12-11T23:52
@@ -168,12 +191,12 @@ The datasette-graphql plugin adds a GraphQL endpoint to Dataset...
 Optional integration with Datasette Agent. If you install datasette-graphql along...
 - **Lien** : https://simonwillison.net/2026/Dec/11/datasette-graphql/
 
-### Quoting Claude Model 4
-- **Source** : Simon Willison
-- **Date** : 2026-12-10T07:35
+### Programmatic Inference: Compiling Requests into Self-Verifying Programs
+- **Source** : Hugging Face Blog
+- **Date** : Mon, 14 Dec 2026
 - **Score** : 1
-- **Résumé** : If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should no...
-- **Lien** : https://simonwillison.net/2026/Dec/10/claude-model-4/
+- **Résumé** : ...
+- **Lien** : https://huggingface.co/blog/ibm-research/programmatic-inference
 
 ### QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU
 - **Source** : Hugging Face Blog
@@ -182,12 +205,19 @@ Optional integration with Datasette Agent. If you install datasette-graphql alon
 - **Résumé** : ...
 - **Lien** : https://huggingface.co/blog/qvac/transcribepsy2
 
-### Agents That Wake Up: How CUGA Listens, Acts and Reports Back
-- **Source** : Hugging Face Blog
-- **Date** : Wed, 09 Dec 2026
+### Meet Skydive
+- **Source** : OpenAI Blog
+- **Date** : Mon, 14 Dec 2026
 - **Score** : 1
-- **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+- **Résumé** : Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works....
+- **Lien** : https://openai.com/index/meet-skydive
+
+### Is insurance the answer?
+- **Source** : OpenAI Blog
+- **Date** : Mon, 14 Dec 2026
+- **Score** : 1
+- **Résumé** : Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs....
+- **Lien** : https://openai.com/index/is-insurance-the-answer
 
 ### Introducing GPT‑6.3 Astra
 - **Source** : OpenAI Blog
@@ -202,34 +232,6 @@ Optional integration with Datasette Agent. If you install datasette-graphql alon
 - **Score** : 1
 - **Résumé** : Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users....
 - **Lien** : https://openai.com/business/customer-stories/mozilla-firefox-security
-
-### Reconstructing molecular structures with AI
-- **Source** : OpenAI Blog
-- **Date** : Thu, 10 Dec 2026
-- **Score** : 1
-- **Résumé** : OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures....
-- **Lien** : https://openai.com/index/reconstructing-molecular-structures-with-ai
-
-### OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
-- **Source** : OpenAI Blog
-- **Date** : Wed, 09 Dec 2026
-- **Score** : 1
-- **Résumé** : Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm....
-- **Lien** : https://openai.com/index/violence-interventions-in-chatgpt
-
-### How Mazda and OpenAI are rethinking automotive design with Astra
-- **Source** : OpenAI Blog
-- **Date** : Wed, 09 Dec 2026
-- **Score** : 1
-- **Résumé** : Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research....
-- **Lien** : https://openai.com/index/mazda-openai-automotive-design-astra
-
-### How much water and electricity does AI use?
-- **Source** : OpenAI Blog
-- **Date** : Wed, 09 Dec 2026
-- **Score** : 1
-- **Résumé** : New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits....
-- **Lien** : https://openai.com/index/how-much-water-and-electricity-does-ai-use
 
 ### Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings
 - **Source** : Last Week in AI
