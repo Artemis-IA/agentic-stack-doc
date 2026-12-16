@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution
-- **arXiv** : 2612.22756v1
-- **Date** : 2026-12-14
-- **Auteurs** : Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar, Touraj BaniRostam, Samira Talebi
-- **Score** : 12
-- **Résumé** : LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability ...
-- **Lien** : https://arxiv.org/abs/2612.22756v1
+### AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout
+- **arXiv** : 2612.24915v1
+- **Date** : 2026-12-15
+- **Auteurs** : Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li
+- **Score** : 11
+- **Résumé** : Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures under device mismatch. We introduce AMS-LayoutBench, a benchmark for language model agents on 18 fixed analog and mixed-signal netlists in SKY130. We score design rule ...
+- **Lien** : https://arxiv.org/abs/2612.24915v1
 
-### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
-- **arXiv** : 2612.22959v1
-- **Date** : 2026-12-14
-- **Auteurs** : Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu
-- **Score** : 9
-- **Résumé** : Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho...
-- **Lien** : https://arxiv.org/abs/2612.22959v1
+### CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context
+- **arXiv** : 2612.25099v1
+- **Date** : 2026-12-15
+- **Auteurs** : Xuan Zhong Feng, Keying Lyu, Anas H. Alzahrani
+- **Score** : 10
+- **Résumé** : Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs...
+- **Lien** : https://arxiv.org/abs/2612.25099v1
 
-### From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo
-- **arXiv** : 2612.22933v1
-- **Date** : 2026-12-14
-- **Auteurs** : Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park, Tianming Sha
-- **Score** : 9
-- **Résumé** : Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-...
-- **Lien** : https://arxiv.org/abs/2612.22933v1
-
-### LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback
-- **arXiv** : 2612.22787v1
-- **Date** : 2026-12-14
-- **Auteurs** : Zihe Zhao, Yutao Yue
+### Estimating LLM Serving Latency Near and Beyond the Training Data
+- **arXiv** : 2612.25078v1
+- **Date** : 2026-12-15
+- **Auteurs** : Yasmin Moslem, John D. Kelleher
 - **Score** : 7
-- **Résumé** : Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is execute...
-- **Lien** : https://arxiv.org/abs/2612.22787v1
+- **Résumé** : Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and h...
+- **Lien** : https://arxiv.org/abs/2612.25078v1
 
-### Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
-- **arXiv** : 2612.22951v1
-- **Date** : 2026-12-14
-- **Auteurs** : Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu
+### Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory
+- **arXiv** : 2612.25039v1
+- **Date** : 2026-12-15
+- **Auteurs** : Andrew Ryan
+- **Score** : 7
+- **Résumé** : A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against t...
+- **Lien** : https://arxiv.org/abs/2612.25039v1
+
+### ReSight: Agentic Tracking for Referring Video Object Segmentation
+- **arXiv** : 2612.25148v1
+- **Date** : 2026-12-15
+- **Auteurs** : Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi
 - **Score** : 6
-- **Résumé** : We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...
-- **Lien** : https://arxiv.org/abs/2612.22951v1
+- **Résumé** : Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...
+- **Lien** : https://arxiv.org/abs/2612.25148v1
 
-### Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B
-- **arXiv** : 2612.22896v1
-- **Date** : 2026-12-14
-- **Auteurs** : Tarun Kumar Sharma
+### AnchorOpt: Structured Runtime Optimization in Agent Harnesses
+- **arXiv** : 2612.25069v1
+- **Date** : 2026-12-15
+- **Auteurs** : Wei Sun, Tenzin Gyaltsen, Ruofeng Liu, Linh Tran
 - **Score** : 6
-- **Résumé** : Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four ...
-- **Lien** : https://arxiv.org/abs/2612.22896v1
+- **Résumé** : Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies mu...
+- **Lien** : https://arxiv.org/abs/2612.25069v1
 
-### Operator Language Model: a world model of PDEs with the precision of numerical solvers
-- **arXiv** : 2612.22806v1
-- **Date** : 2026-12-14
-- **Auteurs** : Juan Diego Toscano, Qile Jiang, George Em Karniadakis
+### Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs
+- **arXiv** : 2612.25052v1
+- **Date** : 2026-12-15
+- **Auteurs** : Luisa Porzio, Ali Aghazadeh Ardebili, Francesco Gariboldi, Anthony Tricarico, Massimo Stella
 - **Score** : 6
-- **Résumé** : Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a cos...
-- **Lien** : https://arxiv.org/abs/2612.22806v1
+- **Résumé** : Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 L...
+- **Lien** : https://arxiv.org/abs/2612.25052v1
 
-### Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents
-- **arXiv** : 2612.22791v1
-- **Date** : 2026-12-14
-- **Auteurs** : Xiaojun Wu, Cehao Yang, Chengjin Xu, Jia Li, Jian Guo
+### ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models
+- **arXiv** : 2612.24974v1
+- **Date** : 2026-12-15
+- **Auteurs** : Adib Sakhawat, Tahsin Islam, Takia Farhin
 - **Score** : 6
-- **Résumé** : Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask d...
-- **Lien** : https://arxiv.org/abs/2612.22791v1
+- **Résumé** : When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance,...
+- **Lien** : https://arxiv.org/abs/2612.24974v1
 
-### Weight-Space Programming Needs a Standard Library
-- **arXiv** : 2612.22773v1
-- **Date** : 2026-12-14
-- **Auteurs** : Chandrahas Aroori, Kirah Sapong
-- **Score** : 6
-- **Résumé** : Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight forensics, surgical ...
-- **Lien** : https://arxiv.org/abs/2612.22773v1
+### From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics
+- **arXiv** : 2612.25066v1
+- **Date** : 2026-12-15
+- **Auteurs** : Max Rizzuto, Dinah Rabe, Khoa Lam, Benjamin Lange, Shea Brown
+- **Score** : 5
+- **Résumé** : Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full hum...
+- **Lien** : https://arxiv.org/abs/2612.25066v1
 
-### LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages
-- **arXiv** : 2612.22722v1
-- **Date** : 2026-12-14
-- **Auteurs** : Aayush Neupane, Janak Sharma
-- **Score** : 6
-- **Résumé** : Large language models write much worse code in low-resource programming languages, which have little public code to learn from. We ask whether they also lose the ability to judge code in these languages, that is, to tell a correct program from an incorrect one. We test six open models ranging from 2...
-- **Lien** : https://arxiv.org/abs/2612.22722v1
-
-### MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset
-- **arXiv** : 2612.22690v1
-- **Date** : 2026-12-14
-- **Auteurs** : Nitya Narahari, Prerana Somarapu, Ayush Pandey
-- **Score** : 6
-- **Résumé** : Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Way...
-- **Lien** : https://arxiv.org/abs/2612.22690v1
-
-### BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching
-- **arXiv** : 2612.22935v1
-- **Date** : 2026-12-14
-- **Auteurs** : Nengneng Yu, Peiqing Chen, Yuchen You, Sixian Xiong, Yibo Zhao
+### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+- **arXiv** : 2612.25122v1
+- **Date** : 2026-12-15
+- **Auteurs** : Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang
 - **Score** : 4
-- **Résumé** : Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an ...
-- **Lien** : https://arxiv.org/abs/2612.22935v1
+- **Résumé** : Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio...
+- **Lien** : https://arxiv.org/abs/2612.25122v1
 
-### Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors
-- **arXiv** : 2612.22881v1
-- **Date** : 2026-12-14
-- **Auteurs** : Kunjian Wang
+### Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
+- **arXiv** : 2612.25092v1
+- **Date** : 2026-12-15
+- **Auteurs** : Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev, Dmitrii Rovnyago, Vitalii Antipovich
 - **Score** : 4
-- **Résumé** : Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We comp...
-- **Lien** : https://arxiv.org/abs/2612.22881v1
+- **Résumé** : Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary sel...
+- **Lien** : https://arxiv.org/abs/2612.25092v1
 
-### Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories
-- **arXiv** : 2612.22849v1
-- **Date** : 2026-12-14
-- **Auteurs** : Joseph Morante
+### IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing
+- **arXiv** : 2612.25016v1
+- **Date** : 2026-12-15
+- **Auteurs** : Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton
 - **Score** : 4
-- **Résumé** : Coding agents often try a task several times, and a scoring model picks the attempt to keep. We checked those picks against the projects' real test suites on two SWE benchmarks: 35% and 45% of the committed trajectories were silent failures, where the agent said it was done, the scorer agreed, and t...
-- **Lien** : https://arxiv.org/abs/2612.22849v1
+- **Résumé** : Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models oft...
+- **Lien** : https://arxiv.org/abs/2612.25016v1
 
-### ConstructionBench: How Does Collaborative Visual Construction Scale?
-- **arXiv** : 2612.22831v1
-- **Date** : 2026-12-14
-- **Auteurs** : Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths, Zhuang Liu, Karthik Narasimhan
+### Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links
+- **arXiv** : 2612.24993v1
+- **Date** : 2026-12-15
+- **Auteurs** : Kamil Sabbagh, Anastasia Volkova, Bayar Pak, Anastasia Antsiferova, Arina Chumachenko
 - **Score** : 4
-- **Résumé** : Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D...
-- **Lien** : https://arxiv.org/abs/2612.22831v1
+- **Résumé** : Drawing sets are read by following links: a dimension gives the distance between two elements, a code names a door, a callout bubble opens a detail on another sheet. No drawing benchmark scores such links with boxes at both ends. We present one. Links are derived by rules from source files, on a CAD...
+- **Lien** : https://arxiv.org/abs/2612.24993v1
 
-### KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents
-- **arXiv** : 2612.22802v1
-- **Date** : 2026-12-14
-- **Auteurs** : Wenhui Sun, Ming Zhao, Jianhua Lu
-- **Score** : 4
-- **Résumé** : In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footpr...
-- **Lien** : https://arxiv.org/abs/2612.22802v1
-
-### Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR
-- **arXiv** : 2612.22800v1
-- **Date** : 2026-12-14
-- **Auteurs** : Mehreen Hossain Chowdhury, Sumaiya Ahmed Rani, Jannatul Fardus Rakhi, Syed Rifat Raiyan
-- **Score** : 4
-- **Résumé** : We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Con...
-- **Lien** : https://arxiv.org/abs/2612.22800v1
-
-### PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs
-- **arXiv** : 2612.22794v1
-- **Date** : 2026-12-14
-- **Auteurs** : Md Imbesat Hassan Rizvi, Subhabrata Dutta, Xiaodan Zhu, Iryna Gurevych
-- **Score** : 4
-- **Résumé** : Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historical...
-- **Lien** : https://arxiv.org/abs/2612.22794v1
-
-### Provenance Tracing for World Models: Was This Agent Trained in My World Model?
-- **arXiv** : 2612.22953v1
-- **Date** : 2026-12-14
-- **Auteurs** : Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic
+### Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry
+- **arXiv** : 2612.25128v1
+- **Date** : 2026-12-15
+- **Auteurs** : Haochen Luo Qi Liu
 - **Score** : 3
-- **Résumé** : World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the...
-- **Lien** : https://arxiv.org/abs/2612.22953v1
+- **Résumé** : Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-f...
+- **Lien** : https://arxiv.org/abs/2612.25128v1
 
-### Silent Completion: What Language Models Do with Unstated Physical Premises
-- **arXiv** : 2612.22952v1
-- **Date** : 2026-12-14
-- **Auteurs** : Arkan Kautsar, Shibo Jin
+### Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales
+- **arXiv** : 2612.25084v1
+- **Date** : 2026-12-15
+- **Auteurs** : Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam
 - **Score** : 3
-- **Résumé** : Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m...
-- **Lien** : https://arxiv.org/abs/2612.22952v1
+- **Résumé** : Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, ...
+- **Lien** : https://arxiv.org/abs/2612.25084v1
+
+### Measuring AI Abilities to Conceal and Detect Off Task Actions
+- **arXiv** : 2612.25063v1
+- **Date** : 2026-12-15
+- **Auteurs** : Neev Parikh, Bruce W. Lee, Thomas Broadley, Kei Nishimura-Gasparian, Reilly Haskins
+- **Score** : 3
+- **Résumé** : In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monitors are told only the main task and asked to detect off task ...
+- **Lien** : https://arxiv.org/abs/2612.25063v1
+
+### Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation
+- **arXiv** : 2612.25038v1
+- **Date** : 2026-12-15
+- **Auteurs** : Shovan Roy, Lopamudra Praharaj, Maanak Gupta
+- **Score** : 3
+- **Résumé** : Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber atta...
+- **Lien** : https://arxiv.org/abs/2612.25038v1
+
+### Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
+- **arXiv** : 2612.25035v1
+- **Date** : 2026-12-15
+- **Auteurs** : Luca Zhou, Alessandro Zirilli, Donato Crisostomi, Amil Dravid, Emanuele Rodolà
+- **Score** : 3
+- **Résumé** : Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concept...
+- **Lien** : https://arxiv.org/abs/2612.25035v1
+
+### Weight-Space In-Context Reinforcement Learning
+- **arXiv** : 2612.24990v1
+- **Date** : 2026-12-15
+- **Auteurs** : Dan Qiao
+- **Score** : 3
+- **Résumé** : Supervised in-context reinforcement learning (ICRL) agents--such as Algorithm Distillation (AD), Decision-Pretrained Transformers (DPT), and Recurrent Algorithm Distillation (RAD)--invoke a sequence model at every control step, even when consecutive actions rely on the same task information. We ask ...
+- **Lien** : https://arxiv.org/abs/2612.24990v1
+
+### BoRSI: Brain-Oriented Recursive Self-Improvement for Agents
+- **arXiv** : 2612.24958v1
+- **Date** : 2026-12-15
+- **Auteurs** : Yanjing Yang, Lyuye Zhang, Shi Yan, Wenbo Guo, Bohan Liu
+- **Score** : 3
+- **Résumé** : Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement),...
+- **Lien** : https://arxiv.org/abs/2612.24958v1
 
 <!-- ARXIV_FEED_END -->
