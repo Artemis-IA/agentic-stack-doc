@@ -90,16 +90,36 @@ graph LR
 - **Résumé** : What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p...
 - **Lien** : https://latent.space/p/apify/
 
-### GPT-6.3 Astra
+### Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
 - **Source** : Simon Willison
-- **Date** : 2026-12-11T22:30
+- **Date** : 2026-12-15T23:54
 - **Score** : 2
-- **Résumé** : GPT-6.3 Astra
-Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.
-OpenAI's self-reported benchmarks are strong:
+- **Résumé** : Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+Fly.io released Sprites 2.0 today - the upgr...
+- **Lien** : https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
 
-On Terminal-Bench 4.1, GPT‑6.3 Astra...
-- **Lien** : https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+### datasette-agent-sandbox-sprites 0.1a0
+- **Source** : Simon Willison
+- **Date** : 2026-12-15T22:58
+- **Score** : 2
+- **Résumé** : Release: datasette-agent-sandbox-sprites 0.1a0
+        A new plugin for Datasette Agent that lets your agent sessions execute code in a s...
+- **Lien** : https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
+
+### datasette-agent-sandbox 0.1a0
+- **Source** : Simon Willison
+- **Date** : 2026-12-15T22:50
+- **Score** : 2
+- **Résumé** : Release: datasette-agent-sandbox 0.1a0
+        An underlying abstraction that currently powers just datase...
+- **Lien** : https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
+
+### AI use is accelerating. So is the gap between companies.
+- **Source** : OpenAI Blog
+- **Date** : Tue, 15 Dec 2026
+- **Score** : 2
+- **Résumé** : Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027....
+- **Lien** : https://openai.com/index/enterprise-ai-in-2027
 
 ### Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate
 - **Source** : Last Week in AI
@@ -121,6 +141,13 @@ On Terminal-Bench 4.1, GPT‑6.3 Astra...
 - **Score** : 2
 - **Résumé** : Anthropic launches Claude Fable 5.1, OpenAI Is About (already has) to Release Its First AI Model With &#8216;Critical&#8217; Cyber Abilities, OpenAI&#8217;s rogue AI model incident was worse than we t...
 - **Lien** : https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra
+
+### How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
+- **Source** : latent.space
+- **Date** : Tue, 15 Dec 2026
+- **Score** : 1
+- **Résumé** : How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har......
+- **Lien** : https://latent.space/p/harbor/
 
 ### Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special
 - **Source** : latent.space
@@ -173,30 +200,12 @@ Earlier this year I added the shot-scraper video command to my shot-scrap...
 - **Résumé** : It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animati...
 - **Lien** : https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 
-### Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
-- **Source** : Simon Willison
-- **Date** : 2026-12-11T23:52
-- **Score** : 1
-- **Résumé** : Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
-The datasette-graphql plugin adds a GraphQL endpoint to Dataset...
-- **Lien** : https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
-
-### datasette-graphql 3.2a0
-- **Source** : Simon Willison
-- **Date** : 2026-12-11T21:16
-- **Score** : 1
-- **Résumé** : Release: datasette-graphql 3.2a0
-        
-
-Optional integration with Datasette Agent. If you install datasette-graphql along...
-- **Lien** : https://simonwillison.net/2026/Dec/11/datasette-graphql/
-
-### Programmatic Inference: Compiling Requests into Self-Verifying Programs
+### NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
 - **Source** : Hugging Face Blog
-- **Date** : Mon, 14 Dec 2026
+- **Date** : Tue, 15 Dec 2026
 - **Score** : 1
 - **Résumé** : ...
-- **Lien** : https://huggingface.co/blog/ibm-research/programmatic-inference
+- **Lien** : https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
 
 ### QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU
 - **Source** : Hugging Face Blog
@@ -204,6 +213,20 @@ Optional integration with Datasette Agent. If you install datasette-graphql alon
 - **Score** : 1
 - **Résumé** : ...
 - **Lien** : https://huggingface.co/blog/qvac/transcribepsy2
+
+### Dynamic Weird Machine Programming
+- **Source** : OpenAI Blog
+- **Date** : Tue, 15 Dec 2026
+- **Score** : 1
+- **Résumé** : OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought....
+- **Lien** : https://openai.com/index/dynamic-weird-machine-programming
+
+### How Meesho lets AI clear low-risk pull requests
+- **Source** : OpenAI Blog
+- **Date** : Tue, 15 Dec 2026
+- **Score** : 1
+- **Résumé** : Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review....
+- **Lien** : https://openai.com/business/customer-stories/meesho-code-review-codex
 
 ### Meet Skydive
 - **Source** : OpenAI Blog
@@ -219,39 +242,11 @@ Optional integration with Datasette Agent. If you install datasette-graphql alon
 - **Résumé** : Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs....
 - **Lien** : https://openai.com/index/is-insurance-the-answer
 
-### Introducing GPT‑6.3 Astra
+### Ollive AI keeps agents in check with the Decisions API and Codex
 - **Source** : OpenAI Blog
-- **Date** : Fri, 11 Dec 2026
+- **Date** : Mon, 14 Dec 2026
 - **Score** : 1
-- **Résumé** : We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work....
-- **Lien** : https://openai.com/index/introducing-gpt-6-3-astra
-
-### How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
-- **Source** : OpenAI Blog
-- **Date** : Fri, 11 Dec 2026
-- **Score** : 1
-- **Résumé** : Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users....
-- **Lien** : https://openai.com/business/customer-stories/mozilla-firefox-security
-
-### Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings
-- **Source** : Last Week in AI
-- **Date** : Tue, 01 Dec 2026
-- **Score** : 1
-- **Résumé** : Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic&#8217;s record IPO swings as N...
-- **Lien** : https://lastweekin.ai/p/last-week-in-ai-349-jensens-back
-
-### Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave
-- **Source** : Last Week in AI
-- **Date** : Wed, 11 Nov 2026
-- **Score** : 1
-- **Résumé** : Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon...
-- **Lien** : https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias
-
-### Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation
-- **Source** : Last Week in AI
-- **Date** : Fri, 09 Oct 2026
-- **Score** : 1
-- **Résumé** : OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!...
-- **Lien** : https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts
+- **Résumé** : Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes....
+- **Lien** : https://openai.com/business/customer-stories/ollive-ai-decisions-api
 
 <!-- BLOG_FEED_END -->
