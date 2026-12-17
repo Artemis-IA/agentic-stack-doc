@@ -123,7 +123,7 @@ DeepSeek R1 est le premier modèle de raisonnement open weights (RL-trained). Pe
 ### [Firecrawl](https://github.com/firecrawl/firecrawl)
 Web search, scrape and crawl API for AI agents. Turns any website, including JavaScript-heavy pages, into clean LLM-ready markdown or structured JSON, with browser actions (click, scroll, type), PD...
 
-⭐ 221.2k | `TypeScript` | Licence: AGPL-3.0 | MAJ: 2026-12-17
+⭐ 221.4k | `TypeScript` | Licence: AGPL-3.0 | MAJ: 2026-12-17
 **Tags** : `ai`, `ai-agents`, `ai-crawler`, `ai-scraping`, `ai-search`, `crawler`, `data-extraction`, `html-to-markdown`
 
 ### [ollama](https://github.com/ollama/ollama)
@@ -165,26 +165,14 @@ A popular Python/JavaScript library for chaining sequences of language model pro
 ### [llama.cpp](https://github.com/ggerganov/llama.cpp)
 LLM inference in C/C++.
 
-⭐ 139.5k | `C++` | Licence: MIT | MAJ: 2026-12-17
+⭐ 139.6k | `C++` | Licence: MIT | MAJ: 2026-12-17
 **Tags** : `ggml`
-
-### [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
-21 Lessons, Get Started Building with Generative AI
-
-⭐ 125.6k | `Jupyter Notebook` | Licence: MIT | MAJ: 2026-12-17
-**Tags** : `ai`, `azure`, `chatgpt`, `dall-e`, `generative-ai`, `generativeai`, `gpt`, `language-model`
 
 ### [Browser Use](https://github.com/browser-use/browser-use)
 Open-source Python library that lets LLM agents control a browser to navigate, click, type and extract data, on local Chrome or Browser Use cloud browsers. !GitHub Repo stars
 
-⭐ 123.7k | `Python` | Licence: MIT | MAJ: 2026-12-17
+⭐ 123.8k | `Python` | Licence: MIT | MAJ: 2026-12-17
 **Tags** : `ai-agents`, `ai-tools`, `browser-agent`, `browser-automation`, `browser-infrastructure`, `browser-use`, `cdp`, `cloud-browser`
-
-### [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)
-Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
-
-⭐ 110.1k | `Jupyter Notebook` | Licence: NOASSERTION | MAJ: 2026-12-17
-**Tags** : `ai`, `artificial-intelligence`, `attention-mechanism`, `deep-learning`, `finetuning`, `from-scratch`, `generative-ai`, `gpt`
 
 ### [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)
 First open-sourced GPT-4o level model.
@@ -220,22 +208,34 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 ⭐ 85.8k | Licence: Apache-2.0 | MAJ: 2026-12-17
 **Tags** : `course`, `large-language-models`, `llm`, `machine-learning`, `roadmap`
 
-### [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
-🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
-
-⭐ 80.9k | `MDX` | Licence: MIT | MAJ: 2026-12-17
-**Tags** : `agent`, `agents`, `ai-agents`, `chatgpt`, `deep-learning`, `generative-ai`, `language-model`, `llms`
-
 ### [Embedchain](https://github.com/embedchain/embedchain)
 Framework to create ChatGPT like bots over your dataset.
 
 ⭐ 70.6k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-17
 **Tags** : `agentic-memory`, `agentic-memory-system`, `agents`, `ai`, `ai-agents`, `chatgpt`, `genai`, `llm`
 
-### [gpt4free](https://github.com/xtekky/gpt4free)
-The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
+### [upstash/context7](https://github.com/upstash/context7)
+📇 ☁️ - Up-to-date code documentation for LLMs and AI code editors.
 
-⭐ 67.2k | `Python` | Licence: GPL-3.0 | MAJ: 2026-12-17
-**Tags** : `chatbot`, `chatbots`, `chatgpt`, `chatgpt-4`, `chatgpt-api`, `chatgpt-free`, `chatgpt4`, `deepseek`
+⭐ 66.6k | `TypeScript` | Licence: MIT | MAJ: 2026-12-17
+**Tags** : `llm`, `mcp`, `mcp-server`, `vibe-coding`
+
+### [LlamaIndex](https://github.com/run-llama/llama_index)
+provides a central interface to connect your LLM's with external data. !GitHub Repo stars
+
+⭐ 53.3k | `Python` | Licence: MIT | MAJ: 2026-12-17
+**Tags** : `agents`, `application`, `data`, `fine-tuning`, `framework`, `llamaindex`, `llm`, `multi-agents`
+
+### [LlamaIndex](https://github.com/jerryjliu/llama_index)
+A Python library for augmenting LLM apps with data.
+
+⭐ 53.3k | `Python` | Licence: MIT | MAJ: 2026-12-17
+**Tags** : `agents`, `application`, `data`, `fine-tuning`, `framework`, `llamaindex`, `llm`, `multi-agents`
+
+### [DeepSpeed](https://github.com/microsoft/DeepSpeed)
+DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+
+⭐ 43.4k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-17
+**Tags** : `billion-parameters`, `compression`, `data-parallelism`, `deep-learning`, `gpu`, `inference`, `machine-learning`, `mixture-of-experts`
 
 <!-- TOOLS_LLM_END -->
