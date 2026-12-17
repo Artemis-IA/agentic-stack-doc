@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout
-- **arXiv** : 2612.24915v1
-- **Date** : 2026-12-15
-- **Auteurs** : Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li
-- **Score** : 11
-- **Résumé** : Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures under device mismatch. We introduce AMS-LayoutBench, a benchmark for language model agents on 18 fixed analog and mixed-signal netlists in SKY130. We score design rule ...
-- **Lien** : https://arxiv.org/abs/2612.24915v1
+### Semantics over structure - on the importance of Grounding Concept Embeddings
+- **arXiv** : 2612.26993v1
+- **Date** : 2026-12-16
+- **Auteurs** : Davide Cavicchini, Yesun-Erdene Jargalsaikhan, Fausto Giunchiglia, Jacopo Staiano
+- **Score** : 9
+- **Résumé** : Large Language Models (LLMs) acquire world knowledge implicitly through textual patterns, resulting in latent representations that are opaque, difficult to inspect, and challenging to edit. This work investigates whether curated Knowledge Graphs (KGs) can serve as a controlled, editable semantic lay...
+- **Lien** : https://arxiv.org/abs/2612.26993v1
 
-### CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context
-- **arXiv** : 2612.25099v1
-- **Date** : 2026-12-15
-- **Auteurs** : Xuan Zhong Feng, Keying Lyu, Anas H. Alzahrani
-- **Score** : 10
-- **Résumé** : Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs...
-- **Lien** : https://arxiv.org/abs/2612.25099v1
+### SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages
+- **arXiv** : 2612.27083v1
+- **Date** : 2026-12-16
+- **Auteurs** : Avyav Kumar Singh, Alejo López-Ávila, Jose Luis Cantarero Delgado, Carlos Moral-Rubio, Rodrigo Agerri
+- **Score** : 8
+- **Résumé** : Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthetic minimal pairs, L...
+- **Lien** : https://arxiv.org/abs/2612.27083v1
 
-### Estimating LLM Serving Latency Near and Beyond the Training Data
-- **arXiv** : 2612.25078v1
-- **Date** : 2026-12-15
-- **Auteurs** : Yasmin Moslem, John D. Kelleher
+### PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking
+- **arXiv** : 2612.27116v1
+- **Date** : 2026-12-16
+- **Auteurs** : Yupeng Qiu, Han Fang, Ee-Chien Chang
 - **Score** : 7
-- **Résumé** : Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and h...
-- **Lien** : https://arxiv.org/abs/2612.25078v1
+- **Résumé** : Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, ...
+- **Lien** : https://arxiv.org/abs/2612.27116v1
 
-### Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory
-- **arXiv** : 2612.25039v1
-- **Date** : 2026-12-15
-- **Auteurs** : Andrew Ryan
+### CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents
+- **arXiv** : 2612.27096v1
+- **Date** : 2026-12-16
+- **Auteurs** : Giovanni Dettori, Matteo Boffa, Danilo Giordano, Marco Mellia, Than Bui Minh
 - **Score** : 7
-- **Résumé** : A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against t...
-- **Lien** : https://arxiv.org/abs/2612.25039v1
+- **Résumé** : Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles...
+- **Lien** : https://arxiv.org/abs/2612.27096v1
 
-### ReSight: Agentic Tracking for Referring Video Object Segmentation
-- **arXiv** : 2612.25148v1
-- **Date** : 2026-12-15
-- **Auteurs** : Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi
+### BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI
+- **arXiv** : 2612.27086v1
+- **Date** : 2026-12-16
+- **Auteurs** : Qizhen Lan, Hang Zhang, Xiangchen Guan, Jingwei Duan, Yao Zhao
+- **Score** : 7
+- **Résumé** : Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain ...
+- **Lien** : https://arxiv.org/abs/2612.27086v1
+
+### ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs
+- **arXiv** : 2612.27039v1
+- **Date** : 2026-12-16
+- **Auteurs** : Abhishek Tyagi, Bharadwaj Veeravalli, Xuanyao Fong
+- **Score** : 7
+- **Résumé** : Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing sof...
+- **Lien** : https://arxiv.org/abs/2612.27039v1
+
+### Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage
+- **arXiv** : 2612.27016v1
+- **Date** : 2026-12-16
+- **Auteurs** : Manurag Khullar, Tanmay Shetty, Karandeep Singh Bhatti, Zheyuan Ryan Shi
+- **Score** : 7
+- **Résumé** : Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this paraphrase inconsistency is reflected in the models' representation space. We sy...
+- **Lien** : https://arxiv.org/abs/2612.27016v1
+
+### Conformal Prediction Under Calibration Data Leakage in Language Models
+- **arXiv** : 2612.27189v1
+- **Date** : 2026-12-16
+- **Auteurs** : Renjitha Kulavil, Hari Prasad
 - **Score** : 6
-- **Résumé** : Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...
-- **Lien** : https://arxiv.org/abs/2612.25148v1
+- **Résumé** : Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly underst...
+- **Lien** : https://arxiv.org/abs/2612.27189v1
 
-### AnchorOpt: Structured Runtime Optimization in Agent Harnesses
-- **arXiv** : 2612.25069v1
-- **Date** : 2026-12-15
-- **Auteurs** : Wei Sun, Tenzin Gyaltsen, Ruofeng Liu, Linh Tran
+### Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+- **arXiv** : 2612.27167v1
+- **Date** : 2026-12-16
+- **Auteurs** : Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou
 - **Score** : 6
-- **Résumé** : Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies mu...
-- **Lien** : https://arxiv.org/abs/2612.25069v1
+- **Résumé** : Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's intern...
+- **Lien** : https://arxiv.org/abs/2612.27167v1
 
-### Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs
-- **arXiv** : 2612.25052v1
-- **Date** : 2026-12-15
-- **Auteurs** : Luisa Porzio, Ali Aghazadeh Ardebili, Francesco Gariboldi, Anthony Tricarico, Massimo Stella
+### Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels
+- **arXiv** : 2612.27149v1
+- **Date** : 2026-12-16
+- **Auteurs** : Jing Wang, Jie Shen, Amar Sra, Yiming Luo, Qiaomin Xie
 - **Score** : 6
-- **Résumé** : Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 L...
-- **Lien** : https://arxiv.org/abs/2612.25052v1
+- **Résumé** : Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this...
+- **Lien** : https://arxiv.org/abs/2612.27149v1
 
-### ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models
-- **arXiv** : 2612.24974v1
-- **Date** : 2026-12-15
-- **Auteurs** : Adib Sakhawat, Tahsin Islam, Takia Farhin
+### Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech
+- **arXiv** : 2612.27098v1
+- **Date** : 2026-12-16
+- **Auteurs** : Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang
 - **Score** : 6
-- **Résumé** : When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance,...
-- **Lien** : https://arxiv.org/abs/2612.24974v1
+- **Résumé** : Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reaso...
+- **Lien** : https://arxiv.org/abs/2612.27098v1
 
-### From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics
-- **arXiv** : 2612.25066v1
-- **Date** : 2026-12-15
-- **Auteurs** : Max Rizzuto, Dinah Rabe, Khoa Lam, Benjamin Lange, Shea Brown
-- **Score** : 5
-- **Résumé** : Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full hum...
-- **Lien** : https://arxiv.org/abs/2612.25066v1
+### Are we aligned yet?
+- **arXiv** : 2612.27075v1
+- **Date** : 2026-12-16
+- **Auteurs** : Shiyun Dong, Minh Vu Pham, Jie Mei
+- **Score** : 6
+- **Résumé** : Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly....
+- **Lien** : https://arxiv.org/abs/2612.27075v1
 
-### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
-- **arXiv** : 2612.25122v1
-- **Date** : 2026-12-15
-- **Auteurs** : Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang
+### TrialCopilot: An agentic AI system for target trial emulation using real-world data
+- **arXiv** : 2612.27064v1
+- **Date** : 2026-12-16
+- **Auteurs** : Jonas Schröder, Jonas Schweisthal, Philip Heesen, Martin Bendszus, Stefan Feuerriegel
+- **Score** : 6
+- **Résumé** : Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, translating a clinical question into a rigorous target trial emulation (TTE) remains a complex and reso...
+- **Lien** : https://arxiv.org/abs/2612.27064v1
+
+### Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+- **arXiv** : 2612.27056v1
+- **Date** : 2026-12-16
+- **Auteurs** : Milan Ganai, Jadelynn Dao, Finley R. Holt, Anushka Verma, John Irvin Alora
+- **Score** : 6
+- **Résumé** : As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically grounded guarantees but struggle to accommodate implicit, context-dependent, and dynamically evolving h...
+- **Lien** : https://arxiv.org/abs/2612.27056v1
+
+### Sampling a Language Model by Perturbing Its Weights
+- **arXiv** : 2612.27227v1
+- **Date** : 2026-12-16
+- **Auteurs** : Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen
 - **Score** : 4
-- **Résumé** : Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio...
-- **Lien** : https://arxiv.org/abs/2612.25122v1
+- **Résumé** : Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra...
+- **Lien** : https://arxiv.org/abs/2612.27227v1
 
-### Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
-- **arXiv** : 2612.25092v1
-- **Date** : 2026-12-15
-- **Auteurs** : Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev, Dmitrii Rovnyago, Vitalii Antipovich
+### Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability
+- **arXiv** : 2612.27143v1
+- **Date** : 2026-12-16
+- **Auteurs** : Mauricio Gonzalez-Soto
 - **Score** : 4
-- **Résumé** : Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary sel...
-- **Lien** : https://arxiv.org/abs/2612.25092v1
+- **Résumé** : In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirement...
+- **Lien** : https://arxiv.org/abs/2612.27143v1
 
-### IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing
-- **arXiv** : 2612.25016v1
-- **Date** : 2026-12-15
-- **Auteurs** : Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton
+### Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering
+- **arXiv** : 2612.27085v1
+- **Date** : 2026-12-16
+- **Auteurs** : Dai Ba Nguyen, Tin Van Huynh, Kiet Van Nguyen, Ngan Luu-Thuy Nguyen
 - **Score** : 4
-- **Résumé** : Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models oft...
-- **Lien** : https://arxiv.org/abs/2612.25016v1
+- **Résumé** : Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded questi...
+- **Lien** : https://arxiv.org/abs/2612.27085v1
 
-### Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links
-- **arXiv** : 2612.24993v1
-- **Date** : 2026-12-15
-- **Auteurs** : Kamil Sabbagh, Anastasia Volkova, Bayar Pak, Anastasia Antsiferova, Arina Chumachenko
-- **Score** : 4
-- **Résumé** : Drawing sets are read by following links: a dimension gives the distance between two elements, a code names a door, a callout bubble opens a detail on another sheet. No drawing benchmark scores such links with boxes at both ends. We present one. Links are derived by rules from source files, on a CAD...
-- **Lien** : https://arxiv.org/abs/2612.24993v1
-
-### Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry
-- **arXiv** : 2612.25128v1
-- **Date** : 2026-12-15
-- **Auteurs** : Haochen Luo Qi Liu
+### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+- **arXiv** : 2612.27211v1
+- **Date** : 2026-12-16
+- **Auteurs** : Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao
 - **Score** : 3
-- **Résumé** : Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-f...
-- **Lien** : https://arxiv.org/abs/2612.25128v1
+- **Résumé** : AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi...
+- **Lien** : https://arxiv.org/abs/2612.27211v1
 
-### Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales
-- **arXiv** : 2612.25084v1
-- **Date** : 2026-12-15
-- **Auteurs** : Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam
+### NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex
+- **arXiv** : 2612.27110v1
+- **Date** : 2026-12-16
+- **Auteurs** : Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk
 - **Score** : 3
-- **Résumé** : Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, ...
-- **Lien** : https://arxiv.org/abs/2612.25084v1
+- **Résumé** : Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large lang...
+- **Lien** : https://arxiv.org/abs/2612.27110v1
 
-### Measuring AI Abilities to Conceal and Detect Off Task Actions
-- **arXiv** : 2612.25063v1
-- **Date** : 2026-12-15
-- **Auteurs** : Neev Parikh, Bruce W. Lee, Thomas Broadley, Kei Nishimura-Gasparian, Reilly Haskins
+### Exploring Natural Language Interfaces for Storage Systems
+- **arXiv** : 2612.27088v1
+- **Date** : 2026-12-16
+- **Auteurs** : Yanzhao Wu, Raju Rangaswami
 - **Score** : 3
-- **Résumé** : In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monitors are told only the main task and asked to detect off task ...
-- **Lien** : https://arxiv.org/abs/2612.25063v1
-
-### Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation
-- **arXiv** : 2612.25038v1
-- **Date** : 2026-12-15
-- **Auteurs** : Shovan Roy, Lopamudra Praharaj, Maanak Gupta
-- **Score** : 3
-- **Résumé** : Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber atta...
-- **Lien** : https://arxiv.org/abs/2612.25038v1
-
-### Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
-- **arXiv** : 2612.25035v1
-- **Date** : 2026-12-15
-- **Auteurs** : Luca Zhou, Alessandro Zirilli, Donato Crisostomi, Amil Dravid, Emanuele Rodolà
-- **Score** : 3
-- **Résumé** : Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concept...
-- **Lien** : https://arxiv.org/abs/2612.25035v1
-
-### Weight-Space In-Context Reinforcement Learning
-- **arXiv** : 2612.24990v1
-- **Date** : 2026-12-15
-- **Auteurs** : Dan Qiao
-- **Score** : 3
-- **Résumé** : Supervised in-context reinforcement learning (ICRL) agents--such as Algorithm Distillation (AD), Decision-Pretrained Transformers (DPT), and Recurrent Algorithm Distillation (RAD)--invoke a sequence model at every control step, even when consecutive actions rely on the same task information. We ask ...
-- **Lien** : https://arxiv.org/abs/2612.24990v1
-
-### BoRSI: Brain-Oriented Recursive Self-Improvement for Agents
-- **arXiv** : 2612.24958v1
-- **Date** : 2026-12-15
-- **Auteurs** : Yanjing Yang, Lyuye Zhang, Shi Yan, Wenbo Guo, Bohan Liu
-- **Score** : 3
-- **Résumé** : Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement),...
-- **Lien** : https://arxiv.org/abs/2612.24958v1
+- **Résumé** : Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly mediates user interactions, users implicitly rely on natural language requests to store and manage information. However, systematic studies are lacking on whether n...
+- **Lien** : https://arxiv.org/abs/2612.27088v1
 
 <!-- ARXIV_FEED_END -->
