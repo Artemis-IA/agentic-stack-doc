@@ -118,30 +118,30 @@ Open-source AI agent framework that turns LLMs into persistent, proactive person
 ### [hermes-agent](https://github.com/NousResearch/hermes-agent)
 The agent that grows with you
 
-⭐ 274.1k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-18
+⭐ 274.2k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-18
 **Tags** : `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`
 
 ### [OpenCode](https://github.com/anomalyco/opencode)
 The AI coding agent built for the terminal. !GitHub Repo stars
 
-⭐ 234.1k | `Rust` | Licence: MIT | MAJ: 2026-12-18
+⭐ 234.2k | `Rust` | Licence: MIT | MAJ: 2026-12-18
 
 ### [Paperclip](https://github.com/paperclipai/paperclip)
 Open-source platform to run coding agents as managed workers with tasks, approvals, budgets, and workspaces. !GitHub Repo stars
 
-⭐ 122.8k | `TypeScript` | Licence: MIT | MAJ: 2026-12-18
+⭐ 122.9k | `TypeScript` | Licence: MIT | MAJ: 2026-12-18
 **Tags** : `acpx`, `agent-orchestration`, `agent-skills`, `agentic-ai`, `ai-agents`, `ai-engineering`, `ai-governance`, `ai-tools`
 
 ### [career-ops](https://github.com/career-ops-hq/career-ops)
 AI job search agent for AI coding CLIs that scans company career pages, scores each job against your CV, tailors an ATS-friendly resume and tracks applications; you review and send every applicatio...
 
-⭐ 89.3k | `JavaScript` | Licence: MIT | MAJ: 2026-12-18
+⭐ 89.4k | `JavaScript` | Licence: MIT | MAJ: 2026-12-18
 **Tags** : `agent-skills`, `ai-agent`, `ai-job-search`, `ats`, `career-ops`, `claude-code`, `claude-code-plugin`, `claude-plugin`
 
 ### [Hindsight](https://github.com/vectorize-io/hindsight)
 State-of-the-art long-term memory for AI agents by Vectorize. !GitHub Repo stars
 
-⭐ 74.7k | `Python` | Licence: MIT | MAJ: 2026-12-18
+⭐ 74.8k | `Python` | Licence: MIT | MAJ: 2026-12-18
 **Tags** : `agentic-ai`, `agents`, `ai-memory`, `memory`
 
 ### [Cline](https://github.com/cline/cline)
@@ -179,8 +179,8 @@ Cutting-edge framework for orchestrating role-playing, autonomous AI agents. !Gi
 ⭐ 62.0k | `Python` | Licence: MIT | MAJ: 2026-12-18
 **Tags** : `agents`, `ai`, `ai-agents`, `aiagentframework`, `llms`
 
-### [autogen](https://github.com/microsoft/autogen)
-A programming framework for agentic AI
+### [Autogen](https://github.com/microsoft/autogen)
+Enable Next-Gen Large Language Model Applications. !GitHub Repo stars
 
 ⭐ 62.0k | `Python` | Licence: CC-BY-4.0 | MAJ: 2026-12-18
 **Tags** : `agentic`, `agentic-agi`, `agents`, `ai`, `autogen`, `autogen-ecosystem`, `chatgpt`, `framework`
@@ -192,7 +192,7 @@ An open-source hybrid code reviewer combining deterministic rules with an LLM ag
 **Tags** : `agent`, `agent-skills`, `code-review`, `code-review-assistant`, `harness`, `repository-level-context`
 
 ### [nanobot](https://github.com/HKUDS/nanobot)
-Ultra-lightweight personal AI assistant framework (~4,000 lines of Python). Supports MCP, 9+ chat channels, and extensible skills system. !GitHub Repo stars
+Your lightweight open-source personal agent.
 
 ⭐ 50.9k | `Python` | Licence: MIT | MAJ: 2026-12-18
 **Tags** : `agent-framework`, `ai-agent`, `ai-agents`, `chatbot`, `chatops`, `discord-bot`, `llm-agents`, `llms`
@@ -214,6 +214,12 @@ Build, run, and manage agent platforms. !GitHub Repo stars
 
 ⭐ 43.5k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-18
 **Tags** : `agents`, `ai`, `ai-agents`, `developer-tools`, `python`
+
+### [BettaFish](https://github.com/666ghj/BettaFish)
+微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
+
+⭐ 42.9k | `Python` | MAJ: 2026-12-18
+**Tags** : `agent-framework`, `data-analysis`, `deep-research`, `deep-search`, `llms`, `multi-agent-system`, `nlp`, `public-opinion-analysis`
 
 ### [DSPy](https://github.com/stanfordnlp/dspy)
 The framework for programming—not prompting—foundation models !GitHub Repo stars
@@ -241,6 +247,18 @@ ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration
 
 ⭐ 33.4k | MAJ: 2026-12-18
 
+### [conductor](https://github.com/conductor-oss/conductor)
+Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.
+
+⭐ 32.6k | `Java` | Licence: Apache-2.0 | MAJ: 2026-12-18
+**Tags** : `agent-framework`, `agent-orchestration`, `agentic-workflow`, `distributed-systems`, `durable-execution`, `java`, `javascript`, `microservice-orchestration`
+
+### [Storm](https://github.com/stanford-oval/storm)
+An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. !GitHub Repo stars
+
+⭐ 32.1k | `Python` | Licence: MIT | MAJ: 2026-12-18
+**Tags** : `agentic-rag`, `deep-research`, `emnlp2024`, `knowledge-curation`, `large-language-models`, `naacl`, `nlp`, `report-generation`
+
 ### [smolagents](https://github.com/huggingface/smolagents)
 Open-source Python library designed to make it extremely easy to build and run agents using just a few lines of code. !GitHub Repo stars
 
@@ -260,23 +278,6 @@ Educational framework exploring ergonomic, lightweight multi-agent orchestration
 ### [localGPT](https://github.com/PromtEngineer/localGPT)
 Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.
 
-⭐ 22.2k | `Python` | Licence: MIT | MAJ: 2026-12-17
-
-### [RocketRide](https://github.com/rocketride-org/rocketride-server)
-AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-builders building durable AI at production scale. MIT licensed, with Python and TypeScript SDKs and a built-in M...
-
-⭐ 19.8k | `Python` | Licence: MIT | MAJ: 2026-12-18
-**Tags** : `agent-framework`, `agent-harness`, `agent-orchestration`, `agentic-ai`, `ai-agents`, `ai-observability`, `cpp`, `document-processing`
-
-### [devika](https://github.com/stitionai/devika)
-Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin.
-
-⭐ 19.5k | `Python` | Licence: MIT | MAJ: 2026-12-17
-
-### [camel](https://github.com/camel-ai/camel)
-🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org
-
-⭐ 18.1k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-18
-**Tags** : `agent`, `ai-societies`, `artificial-intelligence`, `communicative-ai`, `cooperative-ai`, `deep-learning`, `large-language-models`, `multi-agent-systems`
+⭐ 22.2k | `Python` | Licence: MIT | MAJ: 2026-12-18
 
 <!-- TOOLS_FRAMEWORK_END -->
