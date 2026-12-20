@@ -113,12 +113,6 @@ Windsurf utilise les prompts/outputs pour le training sans opt-out clair. Le ZDR
 ## Outils découverts automatiquement
 
 <!-- TOOLS_HARNESS_PROP_START -->
-### [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
-A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affilia...
-
-⭐ 60.4k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-20
-**Tags** : `agent-skills`, `agentic-code`, `agentic-coding`, `ai-workflow-optimization`, `ai-workflows`, `anthropic`, `anthropic-claude`, `awesome`
-
 ### [gpt-engineer](https://github.com/AntonOsika/gpt-engineer)
 CLI platform to experiment with codegen. Precursor to: https://lovable.dev
 
@@ -128,7 +122,7 @@ CLI platform to experiment with codegen. Precursor to: https://lovable.dev
 ### [oh-my-pi](https://github.com/can1357/oh-my-pi)
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 
-⭐ 41.5k | `TypeScript` | Licence: MIT | MAJ: 2026-12-20
+⭐ 41.6k | `TypeScript` | Licence: MIT | MAJ: 2026-12-20
 **Tags** : `ai-agent`, `ai-coding-agent`, `anthropic`, `bun`, `claude`, `cli`, `coding-assistant`, `llm`
 
 ### [Codewhale](https://github.com/codewhale-hq/Codewhale)
@@ -143,23 +137,11 @@ A reliable coding agent for complex software engineering tasks.
 ⭐ 35.9k | `Go` | Licence: MIT | MAJ: 2026-12-20
 **Tags** : `agent`, `agent-framework`, `ai-agent`, `ai-coding`, `cli`, `coding-agent`, `deepseek`, `developer-tools`
 
-### [tabby](https://github.com/TabbyML/tabby)
-Self-hosted AI coding assistant
-
-⭐ 33.9k | `Rust` | Licence: NOASSERTION | MAJ: 2026-12-20
-**Tags** : `ai`, `codegen`, `coding-assistant`, `coding-language`, `developer-experience`, `developer-tools`, `gen-ai`, `ide`
-
 ### [gpt-pilot](https://github.com/Pythagora-io/gpt-pilot)
 The first real AI developer
 
 ⭐ 33.6k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-20
 **Tags** : `ai`, `codegen`, `coding-assistant`, `developer-tools`, `gpt-4`, `research-project`
-
-### [code-review-graph](https://github.com/tirth8205/code-review-graph)
-Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-rep...
-
-⭐ 33.2k | `Python` | Licence: MIT | MAJ: 2026-12-20
-**Tags** : `ai-coding`, `claude`, `claude-code`, `code-review`, `graphrag`, `incremental`, `knowledge-graph`, `llm`
 
 ### [oraios/serena](https://github.com/oraios/serena)
 🐍 🏠 - Coding agent that uses language servers for symbolic code operations.
@@ -167,53 +149,17 @@ Local-first code intelligence graph for MCP and CLI. Builds a persistent map of 
 ⭐ 32.4k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-20
 **Tags** : `agent`, `ai`, `ai-coding`, `claude`, `claude-code`, `codex`, `ide`, `jetbrains`
 
-### [Archon](https://github.com/coleam00/Archon)
-The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
-
-⭐ 24.2k | `TypeScript` | Licence: MIT | MAJ: 2026-12-20
-**Tags** : `ai`, `automation`, `bun`, `claude`, `cli`, `coding-assistant`, `developer-tools`, `typescript`
-
-### [pr-agent](https://github.com/The-PR-Agent/pr-agent)
-🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
-
-⭐ 17.2k | `Python` | Licence: MIT | MAJ: 2026-12-20
-**Tags** : `ai`, `anthropic`, `code-review`, `coding-assistant`, `devtools`, `ollama`, `openai`, `pull-request`
-
 ### [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
 Open-source (Apache-2.0) desktop app for macOS, Windows and Linux where an orchestrator agent splits work across 38 coding-agent harnesses (Claude Code, Codex, Cursor and more), each in its own git...
 
 ⭐ 16.0k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-20
 **Tags** : `agent-fleet`, `agent-ide`, `agent-orchestration`, `agent-swarm`, `agentic-coding`, `ai-agents`, `ai-coding`, `claude-code`
 
-### [freebuff](https://github.com/CodebuffAI/freebuff)
-Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
+### [OpenBitFun](https://github.com/openBitFun/OpenBitFun)
+OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond ...
 
-⭐ 14.9k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-20
-**Tags** : `ai-agent`, `ai-coding-agent`, `app-builder`, `autonomous-agents`, `cli`, `code-generation`, `coding-agent`, `deepseek`
-
-### [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
-The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
-
-⭐ 7.7k | `Python` | Licence: CC-BY-SA-4.0 | MAJ: 2026-12-20
-**Tags** : `agentic-coding`, `ai-assistant`, `ai-coding`, `ai-pair-programming`, `ai-security`, `anthropic`, `best-practices`, `claude`
-
-### [p2p.kiwi](https://github.com/dont-be-evil-company/p2p.kiwi)
-p2p.kiwi 🥝, Cross-Platform screen 🖥️ sharing 📡 made simple ⚡.
-
-⭐ 6.6k | `TypeScript` | Licence: MIT | MAJ: 2026-12-18
-**Tags** : `cross-platform`, `multi-cursor`, `p2p`, `pair-programming`, `pairing`, `peer-to-peer`, `screensharing`
-
-### [vibe-vibe](https://github.com/datawhalechina/vibe-vibe)
-AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与...
-
-⭐ 6.3k | `Dockerfile` | MAJ: 2026-12-20
-**Tags** : `agent`, `agentic-ai`, `ai`, `coding-assistant`, `programming`, `vibe-coding`, `vibecoding`
-
-### [byterover-cli](https://github.com/campfirein/byterover-cli)
-ByteRover CLI (brv) - The portable memory layer for autonomous coding agents (formerly Cipher)
-
-⭐ 4.9k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-19
-**Tags** : `agent`, `ai`, `autonomous-agents`, `cli`, `coding-assistant`, `context-memory`, `developer-tools`, `knowledge-management`
+⭐ 4.8k | `Rust` | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `agent-teams`, `agentic`, `agentic-os`, `agentic-runtime`, `ai-coding`, `ai-ide`, `ai-sdk`, `bitfun`
 
 ### [OpenBitFun](https://github.com/GCWing/OpenBitFun)
 Open-source desktop agent with a Rust runtime for real repositories, browser, terminal, and desktop execution, extensible through MCP, Skills, and custom agents. !GitHub Repo stars
@@ -221,16 +167,70 @@ Open-source desktop agent with a Rust runtime for real repositories, browser, te
 ⭐ 4.8k | `Rust` | Licence: MIT | MAJ: 2026-12-20
 **Tags** : `agent-teams`, `agentic`, `agentic-os`, `agentic-runtime`, `ai-coding`, `ai-ide`, `ai-sdk`, `bitfun`
 
-### [awesome-devteam](https://github.com/leehosung/awesome-devteam)
-좋은 개발팀을 만드는데 도움이 되는 자료
-
-⭐ 3.4k | Licence: MIT | MAJ: 2026-12-17
-**Tags** : `cto`, `devteam`, `pair-programming`
-
 ### [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)
 !aoci-spec/aoci-code MCP server 🏎️ 🏠 🍎 🪟 🐧 - Local-first MCP server and CLI that keeps a persistent, Git-versioned index of the whole codebase and database schema, written by the coding agent and f...
 
 ⭐ 3.3k | `Go` | Licence: NOASSERTION | MAJ: 2026-12-19
 **Tags** : `agent-memory`, `agents-md`, `ai-coding`, `ai-context`, `claude-code`, `code-indexing`, `code-intelligence`, `codex`
+
+### [Nanocoder](https://github.com/Nano-Collective/nanocoder)
+Local-first CLI coding agent built with React and Ink. !GitHub Repo stars
+
+⭐ 2.6k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-19
+**Tags** : `ai`, `ai-agents`, `ai-coding`, `coding-agents`, `llm`, `llm-inference`, `ollama`, `openai`
+
+### [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools)
+A curated list of AI-powered coding tools
+
+⭐ 2.4k | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `ai-code-generation`, `ai-code-generator`, `ai-coding`, `ai-coding-assistant`, `ai-coding-tools`, `ai-developer`, `ai-developer-tools`, `ai-development`
+
+### [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager)
+📇 ☁️ 🏠 - Task management for coding agents with task memory, self-reflection and dependency management.
+
+⭐ 2.2k | `JavaScript` | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `agent`, `ai`, `codeagent`, `coding-assistant`, `cursor-ai`, `cursorai`, `mcp`, `mcp-server`
+
+### [CodeAF](https://github.com/Agent-Field/CodeAF)
+Open-source software factory for coding with open models, written in Go. Work is split into tasks that run in parallel in separate copies of the repo, get checked, and merge when they pass; one win...
+
+⭐ 972 | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-20
+**Tags** : `agent-fleet`, `agent-harness`, `agentfield`, `agentic-coding`, `ai`, `ai-coding`, `ai-coding-agents`, `cli-agent`
+
+### [awesome-vibe-coding](https://github.com/awesome-vibe-coding/awesome-vibe-coding)
+A hand-picked collection of tools and resources for Vibe Coding
+
+⭐ 917 | `HTML` | Licence: CC0-1.0 | MAJ: 2026-12-19
+**Tags** : `ai`, `ai-agents`, `ai-app-builder`, `ai-ide`, `ai-tools`, `awesome-ai`, `awesome-ai-tools`, `awesome-list`
+
+### [riponcm/projectmem](https://github.com/riponcm/projectmem)
+!projectmem MCP server 🐍 🏠 🍎 🪟 🐧 - Local-first memory for coding agents: records issues, failed attempts, fixes and decisions, re-injects them and warns at git commit before a repeated mistake.
+
+⭐ 900 | `Python` | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `agent-memory`, `agentic-ai`, `agenticmemory`, `ai-agents`, `ai-memory`, `ai-tools`, `claude-code`, `coding-agents-memory`
+
+### [mu](https://github.com/qybaihe/mu)
+Coding agent built on Pi, with a CLI and a desktop app, where a small, fast judge model (Jev, a local judge or any LLM) makes the routine calls at more than 30 decision points, such as which chunks...
+
+⭐ 631 | `TypeScript` | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `agent-harness`, `ai-agent`, `ai-coding`, `cli`, `coding-agent`, `context-engineering`, `desktop-app`, `developer-tools`
+
+### [theia-ide](https://github.com/eclipse-theia/theia-ide)
+The Theia IDE: an open-source, AI-native IDE for desktop and browser, built on the Theia Platform and Theia AI. Bring your own key for any LLM, with MCP, Agent Skills, Claude Code and GitHub Copilo...
+
+⭐ 622 | `TypeScript` | Licence: MIT | MAJ: 2026-12-18
+**Tags** : `agent-skills`, `ai-agents`, `ai-coding-assistant`, `ai-ide`, `ai-native`, `byok`, `claude-code`, `coding-agent`
+
+### [mco](https://github.com/mco-org/mco)
+CLI-first orchestration for AI coding agents: run selected agents and models in parallel, compare raw answers, and coordinate review or implementation workflows.
+
+⭐ 574 | `Python` | Licence: MIT | MAJ: 2026-12-15
+**Tags** : `ai-agents`, `ai-ide`, `claude`, `cli`, `code-review`, `codex`, `copilot`, `cursor`
+
+### [MemoSync](https://github.com/SLEEPYBQ/MemoSync)
+Local workbench for Claude Code, Codex, Pi and OpenCode that puts agent memory under user review: memory changes wait for approval, you pick what each turn uses, replies cite the memories they use,...
+
+⭐ 490 | `TypeScript` | Licence: MIT | MAJ: 2026-12-20
+**Tags** : `agent-memory`, `agentic-coding`, `ai-agents`, `ai-coding`, `claude`, `claude-code`, `codex`, `coding-agents`
 
 <!-- TOOLS_HARNESS_PROP_END -->
