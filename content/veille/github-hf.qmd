@@ -60,7 +60,7 @@ Le script `scripts/veille_hf.py` surveille :
 <!-- GITHUB_FEED_START -->
 ### rea
 - **GitHub** : morluto/rea
-- **Stars** : 506,326
+- **Stars** : 506,774
 - **Langage** : TypeScript
 - **Licence** : MIT
 - **Description** : Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -68,7 +68,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### hermes-agent
 - **GitHub** : NousResearch/hermes-agent
-- **Stars** : 275,072
+- **Stars** : 275,206
 - **Langage** : Python
 - **Licence** : NOASSERTION
 - **Description** : The agent that grows with you
@@ -76,7 +76,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### firecrawl
 - **GitHub** : firecrawl/firecrawl
-- **Stars** : 222,562
+- **Stars** : 222,735
 - **Langage** : TypeScript
 - **Licence** : AGPL-3.0
 - **Description** : Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
@@ -84,7 +84,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### n8n
 - **GitHub** : n8n-io/n8n
-- **Stars** : 214,845
+- **Stars** : 214,879
 - **Langage** : TypeScript
 - **Licence** : NOASSERTION
 - **Description** : Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
@@ -92,7 +92,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### ollama
 - **GitHub** : ollama/ollama
-- **Stars** : 190,934
+- **Stars** : 190,969
 - **Langage** : Go
 - **Licence** : MIT
 - **Description** : Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
@@ -100,7 +100,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### AutoGPT
 - **GitHub** : Significant-Gravitas/AutoGPT
-- **Stars** : 188,658
+- **Stars** : 188,664
 - **Langage** : Python
 - **Licence** : NOASSERTION
 - **Description** : AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
@@ -108,31 +108,31 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### transformers
 - **GitHub** : huggingface/transformers
-- **Stars** : 170,088
+- **Stars** : 170,099
 - **Langage** : Python
 - **Licence** : Apache-2.0
 - **Description** : 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 - **Lien** : https://github.com/huggingface/transformers
 
-### dify
-- **GitHub** : langgenius/dify
-- **Stars** : 163,452
-- **Langage** : Python
-- **Licence** : NOASSERTION
-- **Description** : Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-- **Lien** : https://github.com/langgenius/dify
-
 ### graphify
 - **GitHub** : Graphify-Labs/graphify
-- **Stars** : 163,437
+- **Stars** : 163,608
 - **Langage** : Python
 - **Licence** : Apache-2.0
 - **Description** : Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 - **Lien** : https://github.com/Graphify-Labs/graphify
 
+### dify
+- **GitHub** : langgenius/dify
+- **Stars** : 163,476
+- **Langage** : Python
+- **Licence** : NOASSERTION
+- **Description** : Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- **Lien** : https://github.com/langgenius/dify
+
 ### cc-switch
 - **GitHub** : farion1231/cc-switch
-- **Stars** : 162,936
+- **Stars** : 162,981
 - **Langage** : Rust
 - **Licence** : MIT
 - **Description** : A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
@@ -140,7 +140,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### langchain
 - **GitHub** : langchain-ai/langchain
-- **Stars** : 151,026
+- **Stars** : 151,040
 - **Langage** : Python
 - **Licence** : MIT
 - **Description** : The agent engineering platform.
@@ -148,7 +148,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### MoneyPrinterTurbo
 - **GitHub** : harry0703/MoneyPrinterTurbo
-- **Stars** : 150,106
+- **Stars** : 150,160
 - **Langage** : Python
 - **Licence** : MIT
 - **Description** : 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
@@ -156,7 +156,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### awesome-llm-apps
 - **GitHub** : Shubhamsaboo/awesome-llm-apps
-- **Stars** : 148,755
+- **Stars** : 148,804
 - **Langage** : Python
 - **Licence** : Apache-2.0
 - **Description** : 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
@@ -164,7 +164,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### caveman
 - **GitHub** : JuliusBrussee/caveman
-- **Stars** : 127,988
+- **Stars** : 128,060
 - **Langage** : Go
 - **Licence** : Apache-2.0
 - **Description** : why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
@@ -172,7 +172,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### TradingAgents
 - **GitHub** : TauricResearch/TradingAgents
-- **Stars** : 126,943
+- **Stars** : 126,982
 - **Langage** : TypeScript
 - **Licence** : Apache-2.0
 - **Description** : TradingAgents: Towards Agentic Finance Research
@@ -180,7 +180,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### browser-use
 - **GitHub** : browser-use/browser-use
-- **Stars** : 124,034
+- **Stars** : 124,061
 - **Langage** : Python
 - **Licence** : MIT
 - **Description** : Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
@@ -188,7 +188,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### claude-mem
 - **GitHub** : thedotmack/claude-mem
-- **Stars** : 123,682
+- **Stars** : 123,730
 - **Langage** : TypeScript
 - **Licence** : Apache-2.0
 - **Description** : Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
@@ -196,7 +196,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### paperclip
 - **GitHub** : paperclipai/paperclip
-- **Stars** : 123,460
+- **Stars** : 123,544
 - **Langage** : TypeScript
 - **Licence** : MIT
 - **Description** : The open-source app everyone uses to manage agents at work
@@ -204,7 +204,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### Agent-Reach
 - **GitHub** : Panniantong/Agent-Reach
-- **Stars** : 122,642
+- **Stars** : 122,744
 - **Langage** : Python
 - **Licence** : MIT
 - **Description** : Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
@@ -212,7 +212,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### hyperframes
 - **GitHub** : heygen-com/hyperframes
-- **Stars** : 111,376
+- **Stars** : 111,563
 - **Langage** : TypeScript
 - **Licence** : Apache-2.0
 - **Description** : Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
@@ -220,7 +220,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### Scrapling
 - **GitHub** : D4Vinci/Scrapling
-- **Stars** : 110,150
+- **Stars** : 110,183
 - **Langage** : Python
 - **Licence** : BSD-3-Clause
 - **Description** : 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
@@ -228,7 +228,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### RuView
 - **GitHub** : ruvnet/RuView
-- **Stars** : 107,995
+- **Stars** : 108,335
 - **Langage** : Rust
 - **Licence** : MIT
 - **Description** : π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -236,7 +236,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### vllm
 - **GitHub** : vllm-project/vllm
-- **Stars** : 99,259
+- **Stars** : 99,290
 - **Langage** : Python
 - **Licence** : Apache-2.0
 - **Description** : A high-throughput and memory-efficient inference and serving engine for LLMs
@@ -244,7 +244,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### OpenHands
 - **GitHub** : OpenHands/OpenHands
-- **Stars** : 96,001
+- **Stars** : 96,044
 - **Langage** : TypeScript
 - **Licence** : MIT
 - **Description** : 🙌 OpenHands: AI-Driven Development
@@ -252,7 +252,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### worldmonitor
 - **GitHub** : koala73/worldmonitor
-- **Stars** : 95,913
+- **Stars** : 95,956
 - **Langage** : TypeScript
 - **Licence** : AGPL-3.0
 - **Description** : Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
@@ -260,7 +260,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### ragflow
 - **GitHub** : infiniflow/ragflow
-- **Stars** : 95,757
+- **Stars** : 95,766
 - **Langage** : Go
 - **Licence** : Apache-2.0
 - **Description** : RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
@@ -268,7 +268,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### OmniRoute
 - **GitHub** : cheaper-inference/OmniRoute
-- **Stars** : 95,374
+- **Stars** : 95,478
 - **Langage** : TypeScript
 - **Licence** : MIT
 - **Description** : ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
@@ -276,7 +276,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### PaddleOCR
 - **GitHub** : PaddlePaddle/PaddleOCR
-- **Stars** : 94,777
+- **Stars** : 94,795
 - **Langage** : Python
 - **Licence** : Apache-2.0
 - **Description** : Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
@@ -284,7 +284,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### rtk
 - **GitHub** : rtk-ai/rtk
-- **Stars** : 90,584
+- **Stars** : 90,639
 - **Langage** : Rust
 - **Licence** : Apache-2.0
 - **Description** : CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
@@ -292,7 +292,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### hello-agents
 - **GitHub** : datawhalechina/hello-agents
-- **Stars** : 90,450
+- **Stars** : 90,512
 - **Langage** : Python
 - **Licence** : NOASSERTION
 - **Description** : 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
@@ -311,25 +311,25 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### meta-llama/Llama-3.1-8B-Instruct
 - **Downloads** : 3,453,697
-- **Likes** : 8475
+- **Likes** : 8481
 - **Tags** : transformers, safetensors, llama, text-generation, facebook
 - **Lien** : https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
 
 ### meta-llama/Meta-Llama-3-8B-Instruct
 - **Downloads** : 539,026
-- **Likes** : 7772
+- **Likes** : 7817
 - **Tags** : transformers, safetensors, llama, text-generation, facebook
 - **Lien** : https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
 
 ### meta-llama/Meta-Llama-3-8B
 - **Downloads** : 102,042
-- **Likes** : 6773
+- **Likes** : 6774
 - **Tags** : transformers, safetensors, llama, text-generation, facebook
 - **Lien** : https://huggingface.co/meta-llama/Meta-Llama-3-8B
 
 ### deepseek-ai/DeepSeek-V4.1-Flash-1017
 - **Downloads** : 457,052
-- **Likes** : 6109
+- **Likes** : 6107
 - **Tags** : transformers, safetensors, deepseek_v41, text-generation, image-text-to-text
 - **Lien** : https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
 
@@ -341,19 +341,19 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### openai/gpt-oss-120b
 - **Downloads** : 1,606,480
-- **Likes** : 5535
+- **Likes** : 5538
 - **Tags** : transformers, safetensors, gpt_oss, text-generation, vllm
 - **Lien** : https://huggingface.co/openai/gpt-oss-120b
 
 ### openai/gpt-oss-20b
 - **Downloads** : 5,103,392
-- **Likes** : 5354
+- **Likes** : 5356
 - **Tags** : transformers, safetensors, gpt_oss, text-generation, vllm
 - **Lien** : https://huggingface.co/openai/gpt-oss-20b
 
 ### deepseek-ai/DeepSeek-V4.1-Flash
 - **Downloads** : 524,506
-- **Likes** : 5192
+- **Likes** : 5209
 - **Tags** : transformers, safetensors, deepseek_v41, text-generation, image-text-to-text
 - **Lien** : https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
 
@@ -365,7 +365,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### facebook/bart-large-cnn
 - **Downloads** : 988,225
-- **Likes** : 1658
+- **Likes** : 1657
 - **Tags** : transformers, pytorch, tf, jax, rust
 - **Lien** : https://huggingface.co/facebook/bart-large-cnn
 
@@ -401,7 +401,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### google-t5/t5-base
 - **Downloads** : 1,620,198
-- **Likes** : 804
+- **Likes** : 803
 - **Tags** : transformers, pytorch, tf, jax, rust
 - **Lien** : https://huggingface.co/google-t5/t5-base
 
@@ -413,7 +413,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### google-t5/t5-small
 - **Downloads** : 15,607,717
-- **Likes** : 636
+- **Likes** : 635
 - **Tags** : transformers, pytorch, tf, jax, rust
 - **Lien** : https://huggingface.co/google-t5/t5-small
 
@@ -431,7 +431,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### microsoft/phi-2
 - **Downloads** : 130,705
-- **Likes** : 3482
+- **Likes** : 3481
 - **Tags** : transformers, safetensors, phi, text-generation, nlp
 - **Lien** : https://huggingface.co/microsoft/phi-2
 
@@ -449,7 +449,7 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### microsoft/phi-4
 - **Downloads** : 268,299
-- **Likes** : 2343
+- **Likes** : 2344
 - **Tags** : transformers, safetensors, phi3, text-generation, phi
 - **Lien** : https://huggingface.co/microsoft/phi-4
 
@@ -485,13 +485,13 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### nvidia/personaplex-7b-v1
 - **Downloads** : 297,141
-- **Likes** : 3093
+- **Likes** : 3094
 - **Tags** : moshi, safetensors, personaplex, speech-to-speech, agent
 - **Lien** : https://huggingface.co/nvidia/personaplex-7b-v1
 
 ### Nanbeige/Nanbeige4.3-3B
 - **Downloads** : 23,144
-- **Likes** : 1761
+- **Likes** : 1782
 - **Tags** : transformers, safetensors, nanbeige, text-generation, llm
 - **Lien** : https://huggingface.co/Nanbeige/Nanbeige4.3-3B
 
@@ -545,25 +545,25 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### Qwen/Qwen3.8-27B
 - **Downloads** : 3,380,983
-- **Likes** : 21615
+- **Likes** : 21611
 - **Tags** : transformers, safetensors, qwen3_5, image-text-to-text, conversational
 - **Lien** : https://huggingface.co/Qwen/Qwen3.8-27B
 
 ### moonshotai/Kimi-K3
 - **Downloads** : 341,262
-- **Likes** : 11911
+- **Likes** : 11910
 - **Tags** : transformers, safetensors, kimi_k3, feature-extraction, compressed-tensors
 - **Lien** : https://huggingface.co/moonshotai/Kimi-K3
 
 ### Qwen/Qwen3.8-Flash-Next
 - **Downloads** : 226,879
-- **Likes** : 7540
+- **Likes** : 7541
 - **Tags** : transformers, safetensors, qwen4_exp, image-text-to-text, conversational
 - **Lien** : https://huggingface.co/Qwen/Qwen3.8-Flash-Next
 
 ### unsloth/Qwen3.8-27B-GGUF
 - **Downloads** : 8,878,534
-- **Likes** : 6248
+- **Likes** : 6251
 - **Tags** : gguf, qwen3_5, unsloth, qwen, base_model:Qwen/Qwen3.8-27B
 - **Lien** : https://huggingface.co/unsloth/Qwen3.8-27B-GGUF
 
@@ -571,52 +571,52 @@ Le script `scripts/veille_hf.py` surveille :
 
 ### fka/prompts.chat
 - **Downloads** : 29,729
-- **Likes** : 9970
+- **Likes** : 9985
 - **Lien** : https://huggingface.co/datasets/fka/prompts.chat
 
 ### HuggingFaceFW/fineweb
 - **Downloads** : 496,681
-- **Likes** : 3905
+- **Likes** : 3924
 - **Lien** : https://huggingface.co/datasets/HuggingFaceFW/fineweb
 
 ### nvidia/simready-assets
 - **Downloads** : 2,532,579
-- **Likes** : 2508
+- **Likes** : 2523
 - **Lien** : https://huggingface.co/datasets/nvidia/simready-assets
 
 ### Anthropic/hh-rlhf
 - **Downloads** : 75,087
-- **Likes** : 2147
+- **Likes** : 2165
 - **Lien** : https://huggingface.co/datasets/Anthropic/hh-rlhf
 
 ### wikimedia/wikipedia
 - **Downloads** : 657,218
-- **Likes** : 1971
+- **Likes** : 1986
 - **Lien** : https://huggingface.co/datasets/wikimedia/wikipedia
 
 ### openai/gsm8k
 - **Downloads** : 1,969,482
-- **Likes** : 1943
+- **Likes** : 1959
 - **Lien** : https://huggingface.co/datasets/openai/gsm8k
 
 ### roneneldan/TinyStories
 - **Downloads** : 412,160
-- **Likes** : 1741
+- **Likes** : 1742
 - **Lien** : https://huggingface.co/datasets/roneneldan/TinyStories
 
 ### ILSVRC/imagenet-1k
 - **Downloads** : 98,954
-- **Likes** : 1714
+- **Likes** : 1728
 - **Lien** : https://huggingface.co/datasets/ILSVRC/imagenet-1k
 
 ### nvidia/PhysicalAI-Autonomous-Vehicles
 - **Downloads** : 281,441
-- **Likes** : 1688
+- **Likes** : 1702
 - **Lien** : https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles
 
 ### OpenAssistant/oasst1
 - **Downloads** : 139,576
-- **Likes** : 1643
+- **Likes** : 1644
 - **Lien** : https://huggingface.co/datasets/OpenAssistant/oasst1
 
 <!-- HF_FEED_END -->

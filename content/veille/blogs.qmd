@@ -83,13 +83,12 @@ graph LR
 - **Résumé** : ...
 - **Lien** : https://huggingface.co/blog/qwen4-harness-adapters
 
-### llm-openai-via-codex 0.1a1
-- **Source** : Simon Willison
-- **Date** : 2026-12-18T07:10
+### From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
+- **Source** : Hugging Face Blog
+- **Date** : Mon, 21 Dec 2026
 - **Score** : 2
-- **Résumé** : Release: llm-openai-via-codex 0.1a1
-        I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models th...
-- **Lien** : https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
+- **Résumé** : ...
+- **Lien** : https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
 ### Adding segmentation and text-free pointing to vLLM for Molmo 3
 - **Source** : Hugging Face Blog
@@ -97,13 +96,6 @@ graph LR
 - **Score** : 2
 - **Résumé** : ...
 - **Lien** : https://huggingface.co/blog/allenai/molmo3-vllm
-
-### How a small wealth firm puts ChatGPT, Codex, and dots to work
-- **Source** : OpenAI Blog
-- **Date** : Fri, 18 Dec 2026
-- **Score** : 2
-- **Résumé** : Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems....
-- **Lien** : https://openai.com/business/customer-stories/abundance-wealth-counselors
 
 ### Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate
 - **Source** : Last Week in AI
@@ -125,6 +117,13 @@ graph LR
 - **Score** : 2
 - **Résumé** : Anthropic launches Claude Fable 5.1, OpenAI Is About (already has) to Release Its First AI Model With &#8216;Critical&#8217; Cyber Abilities, OpenAI&#8217;s rogue AI model incident was worse than we t...
 - **Lien** : https://lastweekin.ai/p/lwiai-podcast-256-fable-51-astra
+
+### How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
+- **Source** : latent.space
+- **Date** : Mon, 21 Dec 2026
+- **Score** : 1
+- **Résumé** : How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans...
+- **Lien** : https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/
 
 ### The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology
 - **Source** : latent.space
@@ -168,19 +167,35 @@ graph LR
 - **Résumé** : What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At...
 - **Lien** : https://latent.space/p/dyno/
 
-### [AINews] GPT-6.3 Unshreds Paper and Shreds Minds
-- **Source** : latent.space
-- **Date** : Wed, 16 Dec 2026
+### Datasette Files (Datasette Advent Day 21)
+- **Source** : Simon Willison
+- **Date** : 2026-12-21T20:27
 - **Score** : 1
-- **Résumé** : December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?...
-- **Lien** : https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/
+- **Résumé** : Datasette Files (Datasette Advent Day 21)
+datasette-files is a plugin that adds file storage and management to Datasette.
+File content is stored...
+- **Lien** : https://simonwillison.net/2026/Dec/21/datasette-files/
 
-### How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
-- **Source** : latent.space
-- **Date** : Tue, 15 Dec 2026
+### GPT-Ada helps physicists make progress on decades-old problems
+- **Source** : OpenAI Blog
+- **Date** : Mon, 21 Dec 2026
 - **Score** : 1
-- **Résumé** : How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har......
-- **Lien** : https://latent.space/p/harbor/
+- **Résumé** : In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time....
+- **Lien** : https://openai.com/index/gpt-ada-physics
+
+### The next generation of game development
+- **Source** : OpenAI Blog
+- **Date** : Mon, 21 Dec 2026
+- **Score** : 1
+- **Résumé** : OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch....
+- **Lien** : https://openai.com/index/next-generation-game-development
+
+### Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+- **Source** : OpenAI Blog
+- **Date** : Mon, 21 Dec 2026
+- **Score** : 1
+- **Résumé** : Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red....
+- **Lien** : https://openai.com/index/introducing-gpt-6-2-cyber
 
 ### Staying in the loop: Measuring human oversight of agent-mediated AI research
 - **Source** : OpenAI Blog
@@ -203,13 +218,6 @@ graph LR
 - **Résumé** : GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time....
 - **Lien** : https://openai.com/index/introducing-gpt-live-1-2
 
-### Qodo reviews code 1.5x as fast with 50% fewer tokens
-- **Source** : OpenAI Blog
-- **Date** : Fri, 18 Dec 2026
-- **Score** : 1
-- **Résumé** : GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%....
-- **Lien** : https://openai.com/business/customer-stories/qodo
-
 ### Market beyond your means
 - **Source** : OpenAI Blog
 - **Date** : Fri, 18 Dec 2026
@@ -217,26 +225,19 @@ graph LR
 - **Résumé** : Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin....
 - **Lien** : https://openai.com/index/market-beyond-your-means
 
+### Qodo reviews code 1.5x as fast with 50% fewer tokens
+- **Source** : OpenAI Blog
+- **Date** : Fri, 18 Dec 2026
+- **Score** : 1
+- **Résumé** : GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%....
+- **Lien** : https://openai.com/business/customer-stories/qodo
+
 ### From better models to faster inference with Etched
 - **Source** : OpenAI Blog
 - **Date** : Fri, 18 Dec 2026
 - **Score** : 1
 - **Résumé** : OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling....
 - **Lien** : https://openai.com/index/faster-inference-with-etched
-
-### Global post-election report
-- **Source** : OpenAI Blog
-- **Date** : Thu, 17 Dec 2026
-- **Score** : 1
-- **Résumé** : OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems....
-- **Lien** : https://openai.com/index/global-post-election-report
-
-### PerfectTed is making AI everyone’s advantage
-- **Source** : OpenAI Blog
-- **Date** : Thu, 17 Dec 2026
-- **Score** : 1
-- **Résumé** : Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand....
-- **Lien** : https://openai.com/business/customer-stories/perfectted
 
 ### Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings
 - **Source** : Last Week in AI
