@@ -131,8 +131,8 @@ Build AI Agents, Visually
 ⭐ 55.6k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-25
 **Tags** : `agentic-ai`, `agentic-workflow`, `agents`, `artificial-intelligence`, `chatbot`, `chatgpt`, `javascript`, `langchain`
 
-### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
-!DeusData/codebase-memory-mcp MCP server 🌊 🏠 🍎 🪟 🐧 - Indexes a repo into a persistent local knowledge graph of functions, classes, call chains, HTTP routes and cross-service links, using tree-sitte...
+### [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
 ⭐ 50.4k | `C` | Licence: MIT | MAJ: 2026-12-25
 **Tags** : `aider`, `ast`, `claude-code`, `code-analysis`, `code-intelligence`, `codex`, `cursor`, `cypher`
@@ -172,6 +172,12 @@ Markdown knowledge graph for you and your AI agents — editor LSP plus CLI and 
 
 ⭐ 1.9k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-23
 **Tags** : `ai-agents`, `ai-memory`, `antygravity`, `cli`, `codex`, `knowledge-graph`, `knowledge-management`, `language-server`
+
+### [SearchCLI](https://github.com/volcengine/SearchCLI)
+Open CLI for integrating AI search, recommendation, and conversational retrieval into agent systems and business systems
+
+⭐ 1.2k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-23
+**Tags** : `agent-tools`, `ai-agents`, `ai-search`, `ai-search-engine`, `automation`, `cli`, `command-line-tool`, `conversational-search`
 
 ### [RepoAgent](https://github.com/OpenBMB/RepoAgent)
 An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly !GitHub Repo stars
@@ -218,7 +224,7 @@ an open source RAG evaluation framework that does not require golden answers, an
 ### [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag)
 !lyonzin/knowledge-rag MCP server 🐍 🏠 🍎 🪟 🐧 - Offline RAG for Claude Code with hybrid BM25 and semantic search, cross-encoder reranking, Markdown-aware chunking and query expansion.
 
-⭐ 319 | `Python` | Licence: MIT | MAJ: 2026-12-20
+⭐ 320 | `Python` | Licence: MIT | MAJ: 2026-12-25
 **Tags** : `antigravity`, `bm25`, `chromadb`, `claude-code`, `codex`, `cross-encoder`, `cursor`, `fastembed`
 
 ### [sachitrafa/YourMemory](https://github.com/sachitrafa/YourMemory)
@@ -236,13 +242,7 @@ an open source RAG evaluation framework that does not require golden answers, an
 ### [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp)
 !nikolai-vysotskyi/trace-mcp MCP server 📇 🏠 🍎 🪟 🐧 - Framework-aware code intelligence via a cross-language dependency graph: routes, ORM relations, DI trees, impact analysis, call graphs and refact...
 
-⭐ 214 | `TypeScript` | Licence: MIT | MAJ: 2026-12-25
+⭐ 216 | `TypeScript` | Licence: MIT | MAJ: 2026-12-25
 **Tags** : `ai-agents`, `claude`, `claude-ai`, `claude-code`, `claude-code-plugin`, `claude-code-skill`, `claude-desktop`, `claude-skills`
-
-### [alibaizhanov/mengram](https://github.com/alibaizhanov/mengram)
-!mengram MCP server 🐍 ☁️ 🏠 🍎 🪟 🐧 - Agent memory with semantic, episodic and procedural types, a knowledge graph, Claude Code auto-save/recall hooks, smart triggers and multi-user isolation.
-
-⭐ 211 | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-23
-**Tags** : `agent-memory`, `ai-agents`, `ai-memory`, `claude-desktop`, `cognitive-architecture`, `cohere`, `cursor-ai`, `episodic-memory`
 
 <!-- TOOLS_RAG_END -->
