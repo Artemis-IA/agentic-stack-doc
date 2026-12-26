@@ -128,37 +128,37 @@ graph LR
 ### [Flowise](https://github.com/FlowiseAI/Flowise)
 Build AI Agents, Visually
 
-⭐ 55.6k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-25
+⭐ 55.6k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-26
 **Tags** : `agentic-ai`, `agentic-workflow`, `agents`, `artificial-intelligence`, `chatbot`, `chatgpt`, `javascript`, `langchain`
 
-### [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
-Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+!DeusData/codebase-memory-mcp MCP server 🌊 🏠 🍎 🪟 🐧 - Indexes a repo into a persistent local knowledge graph of functions, classes, call chains, HTTP routes and cross-service links, using tree-sitte...
 
-⭐ 50.4k | `C` | Licence: MIT | MAJ: 2026-12-25
+⭐ 50.4k | `C` | Licence: MIT | MAJ: 2026-12-26
 **Tags** : `aider`, `ast`, `claude-code`, `code-analysis`, `code-intelligence`, `codex`, `cursor`, `cypher`
 
 ### [XERJ](https://github.com/xerj-org/xerj)
 Search engine for AI agents in one Rust binary. Indexes local code, docs, specs and logs, returns cited passages via BM25, vector and hybrid search, and keeps agent memory; local stdio MCP server i...
 
-⭐ 28.0k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-25
+⭐ 28.0k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-26
 **Tags** : `agent-memory`, `ai-agents`, `bm25`, `claude-code`, `cli`, `code-search`, `cursor`, `database`
 
 ### [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
 Open source AutoML tool for RAG. Optimize the RAG answer quality automatically. From generation evaluation datset to deploying optimized RAG pipeline.
 
-⭐ 6.1k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-25
+⭐ 6.1k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-26
 **Tags** : `agentic-rag`, `ai-agents`, `claude-code`, `document-parser`, `embeddings`, `file-search`, `finder-alternative`, `fine-tuning`
 
 ### [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies)
 !open-ontologies MCP server 🦀 🏠 - Ontology engineering for OWL, RDF and SPARQL: validate, query, diff, lint, version and govern knowledge graphs on an Oxigraph triple store.
 
-⭐ 3.6k | `Rust` | Licence: MIT | MAJ: 2026-12-25
+⭐ 3.6k | `Rust` | Licence: MIT | MAJ: 2026-12-26
 **Tags** : `ai-native`, `description-logics`, `formal-verification`, `infrastructure-as-code`, `isabelle-language`, `knowledge-graph`, `lean`, `lean4`
 
 ### [EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)
 EvoAgentX is building a Self-Evolving Ecosystem of AI Agents, it will give you automated framework for evaluating and evolving agentic workflows. !GitHub Repo stars
 
-⭐ 3.5k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-23
+⭐ 3.5k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-26
 **Tags** : `agent`, `ai`, `ai-agents`, `llms`, `memory`, `multi-agent-systems`, `natural-language-processing`, `rag`
 
 ### [Agentset](https://github.com/agentset-ai/agentset)
@@ -170,14 +170,8 @@ Open-source production-ready RAG platform with built-in agentic reasoning, hybri
 ### [IWE](https://github.com/iwe-org/iwe)
 Markdown knowledge graph for you and your AI agents — editor LSP plus CLI and MCP server so agents can search, retrieve, and refactor plain-text notes. !GitHub Repo stars
 
-⭐ 1.9k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-23
+⭐ 1.9k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-26
 **Tags** : `ai-agents`, `ai-memory`, `antygravity`, `cli`, `codex`, `knowledge-graph`, `knowledge-management`, `language-server`
-
-### [SearchCLI](https://github.com/volcengine/SearchCLI)
-Open CLI for integrating AI search, recommendation, and conversational retrieval into agent systems and business systems
-
-⭐ 1.2k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-23
-**Tags** : `agent-tools`, `ai-agents`, `ai-search`, `ai-search-engine`, `automation`, `cli`, `command-line-tool`, `conversational-search`
 
 ### [RepoAgent](https://github.com/OpenBMB/RepoAgent)
 An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly !GitHub Repo stars
@@ -197,17 +191,17 @@ Open-source governed shared memory for AI agent fleets with cross-agent recall, 
 ⭐ 534 | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-17
 **Tags** : `ai`, `ai-agents`, `claude-code`, `cli`, `code-intelligence`, `code-search`, `cursor`, `developer-tools`
 
+### [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag)
+📇 🏠 - Local document search: semantic search over PDF, DOCX, TXT and Markdown files with LanceDB vector storage and local embeddings.
+
+⭐ 451 | `TypeScript` | Licence: MIT | MAJ: 2026-12-26
+**Tags** : `agent-skills`, `cli-tool`, `developer-tools`, `hybrid-search`, `local-first`, `local-rag`, `mcp`, `mcp-server`
+
 ### [MindSQL](https://github.com/Mindinventory/MindSQL)
 A python package for Txt-to-SQL with self hosting functionalities and RESTful APIs compatible with proprietary as well as open source LLM.
 
 ⭐ 450 | `Python` | Licence: GPL-3.0 | MAJ: 2026-12-09
 **Tags** : `chatbot`, `gemini`, `langchain`, `rag`, `retrival-augmented`, `text-to-sql`
-
-### [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag)
-📇 🏠 - Local document search: semantic search over PDF, DOCX, TXT and Markdown files with LanceDB vector storage and local embeddings.
-
-⭐ 450 | `TypeScript` | Licence: MIT | MAJ: 2026-12-25
-**Tags** : `agent-skills`, `cli-tool`, `developer-tools`, `hybrid-search`, `local-first`, `local-rag`, `mcp`, `mcp-server`
 
 ### [Open-RAG-Eval](https://github.com/vectara/open-rag-eval)
 an open source RAG evaluation framework that does not require golden answers, and can be used to evaluate performance of RAG tools connected to an AI Agent (Agentic RAG)
@@ -242,7 +236,13 @@ an open source RAG evaluation framework that does not require golden answers, an
 ### [nikolai-vysotskyi/trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp)
 !nikolai-vysotskyi/trace-mcp MCP server 📇 🏠 🍎 🪟 🐧 - Framework-aware code intelligence via a cross-language dependency graph: routes, ORM relations, DI trees, impact analysis, call graphs and refact...
 
-⭐ 216 | `TypeScript` | Licence: MIT | MAJ: 2026-12-25
+⭐ 217 | `TypeScript` | Licence: MIT | MAJ: 2026-12-26
 **Tags** : `ai-agents`, `claude`, `claude-ai`, `claude-code`, `claude-code-plugin`, `claude-code-skill`, `claude-desktop`, `claude-skills`
+
+### [alibaizhanov/mengram](https://github.com/alibaizhanov/mengram)
+!mengram MCP server 🐍 ☁️ 🏠 🍎 🪟 🐧 - Agent memory with semantic, episodic and procedural types, a knowledge graph, Claude Code auto-save/recall hooks, smart triggers and multi-user isolation.
+
+⭐ 211 | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-23
+**Tags** : `agent-memory`, `ai-agents`, `ai-memory`, `claude-desktop`, `cognitive-architecture`, `cohere`, `cursor-ai`, `episodic-memory`
 
 <!-- TOOLS_RAG_END -->
