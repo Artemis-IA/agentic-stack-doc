@@ -54,164 +54,164 @@ Cette section est automatiquement mise à jour par le script `scripts/veille_arx
 :::
 
 <!-- ARXIV_FEED_START -->
-### Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments
-- **arXiv** : 2612.45209v1
-- **Date** : 2026-12-28
-- **Auteurs** : Gopi Balasingam
-- **Score** : 12
-- **Résumé** : Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Weproposeanarchitectureinwhichthemodelneverperformsregulateddeterministic work: it proposes a plan of registe...
-- **Lien** : https://arxiv.org/abs/2612.45209v1
+### Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
+- **arXiv** : 2612.47121v1
+- **Date** : 2026-12-29
+- **Auteurs** : Akshit Srivastava, Pin-Yu Chen
+- **Score** : 10
+- **Résumé** : Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained cen...
+- **Lien** : https://arxiv.org/abs/2612.47121v1
 
-### LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming
-- **arXiv** : 2612.45266v1
-- **Date** : 2026-12-28
-- **Auteurs** : Azizjon Kobilov, Peizhuo Yu, Jianglin Lan
-- **Score** : 9
-- **Résumé** : Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic progra...
-- **Lien** : https://arxiv.org/abs/2612.45266v1
+### TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution
+- **arXiv** : 2612.46986v1
+- **Date** : 2026-12-29
+- **Auteurs** : Fulun Ye, Jiongchi Yu, Kai Huang, Xiao Peng, Haoran Wang
+- **Score** : 10
+- **Résumé** : Textual user interfaces (TUIs) have become an increasingly important interaction layer in modern developer workflows, especially as large language model (LLM)-based coding agents operate through terminal-native interfaces. Yet TUI reliability remains underexplored. Unlike conventional command-line i...
+- **Lien** : https://arxiv.org/abs/2612.46986v1
 
-### Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages
-- **arXiv** : 2612.45210v1
-- **Date** : 2026-12-28
-- **Auteurs** : Raviraj Joshi
+### EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots
+- **arXiv** : 2612.47105v1
+- **Date** : 2026-12-29
+- **Auteurs** : Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin
 - **Score** : 8
-- **Résumé** : Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and close...
-- **Lien** : https://arxiv.org/abs/2612.45210v1
+- **Résumé** : Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these b...
+- **Lien** : https://arxiv.org/abs/2612.47105v1
 
-### EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences
-- **arXiv** : 2612.45258v1
-- **Date** : 2026-12-28
-- **Auteurs** : Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, Yibo Tan
+### Rethinking Evaluation Awareness in LLMs: What are we Measuring?
+- **arXiv** : 2612.47083v1
+- **Date** : 2026-12-29
+- **Auteurs** : Darpan Aswal
+- **Score** : 8
+- **Résumé** : Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks ca...
+- **Lien** : https://arxiv.org/abs/2612.47083v1
+
+### DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
+- **arXiv** : 2612.47046v1
+- **Date** : 2026-12-29
+- **Auteurs** : Pei Ke, Jingye Wang, Maolin Sun, Lan Wang, Haitao Peng
+- **Score** : 8
+- **Résumé** : Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking,...
+- **Lien** : https://arxiv.org/abs/2612.47046v1
+
+### Trojan Workers in Decentralized LLM Inference
+- **arXiv** : 2612.47153v1
+- **Date** : 2026-12-29
+- **Auteurs** : Niccolò Ronchetti
 - **Score** : 7
-- **Résumé** : Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about...
-- **Lien** : https://arxiv.org/abs/2612.45258v1
+- **Résumé** : Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interio...
+- **Lien** : https://arxiv.org/abs/2612.47153v1
 
-### RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded
-- **arXiv** : 2612.45376v1
-- **Date** : 2026-12-28
-- **Auteurs** : Ely Sheikh
+### Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation
+- **arXiv** : 2612.47078v1
+- **Date** : 2026-12-29
+- **Auteurs** : Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle
 - **Score** : 6
-- **Résumé** : Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses in...
-- **Lien** : https://arxiv.org/abs/2612.45376v1
+- **Résumé** : A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the...
+- **Lien** : https://arxiv.org/abs/2612.47078v1
 
-### SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs
-- **arXiv** : 2612.45349v1
-- **Date** : 2026-12-28
-- **Auteurs** : Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre, Jaqueline Vasconcelos Braga, Claudio Reis Rodrigues
+### Hidden in the Picture: Can Agents Secretly Communicate Through Images?
+- **arXiv** : 2612.46990v1
+- **Date** : 2026-12-29
+- **Auteurs** : Rohit Saxena, Pasquale Minervini
 - **Score** : 6
-- **Résumé** : Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit,...
-- **Lien** : https://arxiv.org/abs/2612.45349v1
+- **Résumé** : Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings o...
+- **Lien** : https://arxiv.org/abs/2612.46990v1
 
-### Constant Share: Compute-Optimal Recursive Self-Improvement
-- **arXiv** : 2612.45343v1
-- **Date** : 2026-12-28
-- **Auteurs** : Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad, Sheng He
-- **Score** : 6
-- **Résumé** : Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to...
-- **Lien** : https://arxiv.org/abs/2612.45343v1
-
-### Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
-- **arXiv** : 2612.45306v1
-- **Date** : 2026-12-28
-- **Auteurs** : Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan
-- **Score** : 6
-- **Résumé** : LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence i...
-- **Lien** : https://arxiv.org/abs/2612.45306v1
-
-### Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs
-- **arXiv** : 2612.45291v1
-- **Date** : 2026-12-28
-- **Auteurs** : Ivaxi Sheth, Padmanabh Pande, Diana Maria Avram, Hugo D Lopes, Mugurel-Ionut Andreica
-- **Score** : 6
-- **Résumé** : Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilizat...
-- **Lien** : https://arxiv.org/abs/2612.45291v1
-
-### Decorum: Rule Evolution in Multi-Agent Forums
-- **arXiv** : 2612.45269v1
-- **Date** : 2026-12-28
-- **Auteurs** : Anthony Baez, Max Holschneider, Tawab Safi
-- **Score** : 6
-- **Résumé** : Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational st...
-- **Lien** : https://arxiv.org/abs/2612.45269v1
-
-### SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala
-- **arXiv** : 2612.45263v1
-- **Date** : 2026-12-28
-- **Auteurs** : Chamara Vishwajith, Kalupahana Liyanage Kushan Sudheera, Dineth Jayakody
-- **Score** : 6
-- **Résumé** : Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a Sinhala corpus using a compute-aware sizing heuristic. We compare it, under a ma...
-- **Lien** : https://arxiv.org/abs/2612.45263v1
-
-### OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents
-- **arXiv** : 2612.45239v1
-- **Date** : 2026-12-28
-- **Auteurs** : Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yonghan Jiang, Ruilong Wu
-- **Score** : 6
-- **Résumé** : Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow a...
-- **Lien** : https://arxiv.org/abs/2612.45239v1
-
-### Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
-- **arXiv** : 2612.45238v1
-- **Date** : 2026-12-28
-- **Auteurs** : Yijia Fan, Jing Yang, Mingyu Liu, Kaitong Cai, Jian Wang
-- **Score** : 6
-- **Résumé** : Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of ...
-- **Lien** : https://arxiv.org/abs/2612.45238v1
-
-### SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation
-- **arXiv** : 2612.45237v1
-- **Date** : 2026-12-28
-- **Auteurs** : Peijie Wang, Ming-Liang Zhang, Yinggao Wang, Jun Cao, Zhong-Zhi Li
-- **Score** : 6
-- **Résumé** : Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce. Existing data-generation methods focus primarily on plane geometry,...
-- **Lien** : https://arxiv.org/abs/2612.45237v1
-
-### SteMy: Designing Agentic AI to Support Biology Lab Workflows
-- **arXiv** : 2612.45214v1
-- **Date** : 2026-12-28
-- **Auteurs** : Enson Zheng, Yifei Qi, Winston La, Camryn Blum, Olivia Jezior
-- **Score** : 6
-- **Résumé** : Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear. Through 10 months of embedded observation and co-design with eight stem cell researchers, we identifi...
-- **Lien** : https://arxiv.org/abs/2612.45214v1
-
-### Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM
-- **arXiv** : 2612.45199v1
-- **Date** : 2026-12-28
-- **Auteurs** : Edwin Kairu, Noah Shumba
-- **Score** : 6
-- **Résumé** : Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system buil...
-- **Lien** : https://arxiv.org/abs/2612.45199v1
-
-### ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents
-- **arXiv** : 2612.45193v1
-- **Date** : 2026-12-28
-- **Auteurs** : Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, Junda Chen
-- **Score** : 6
-- **Résumé** : Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it remains unclear what open-weight models need from a harness. We present ORA, an open and modular robot-u...
-- **Lien** : https://arxiv.org/abs/2612.45193v1
-
-### FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines
-- **arXiv** : 2612.45300v1
-- **Date** : 2026-12-28
-- **Auteurs** : Yifei Wu, Luping Wang, Jiyu Luo, Weigao Chen, Haoran Geng
-- **Score** : 5
-- **Résumé** : Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching ...
-- **Lien** : https://arxiv.org/abs/2612.45300v1
-
-### LexA: Scaling Language Model Adaptation Beyond GPU Memory
-- **arXiv** : 2612.45385v1
-- **Date** : 2026-12-28
-- **Auteurs** : Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin
+### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+- **arXiv** : 2612.47164v1
+- **Date** : 2026-12-29
+- **Auteurs** : Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim
 - **Score** : 4
-- **Résumé** : Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac...
-- **Lien** : https://arxiv.org/abs/2612.45385v1
+- **Résumé** : Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,...
+- **Lien** : https://arxiv.org/abs/2612.47164v1
 
-### Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models
-- **arXiv** : 2612.45380v1
-- **Date** : 2026-12-28
-- **Auteurs** : Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, Azmine Toushik Wasi
+### Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding
+- **arXiv** : 2612.47059v1
+- **Date** : 2026-12-29
+- **Auteurs** : Jikai Wang, Mingliang Zhang, Haolin Chu, Zixv Jiang, Tianyu Liu
 - **Score** : 4
-- **Résumé** : Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points...
-- **Lien** : https://arxiv.org/abs/2612.45380v1
+- **Résumé** : Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, wh...
+- **Lien** : https://arxiv.org/abs/2612.47059v1
+
+### ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090
+- **arXiv** : 2612.47041v1
+- **Date** : 2026-12-29
+- **Auteurs** : Chafik Moucharaf, Ashish Gupta, Prayush Adhikari
+- **Score** : 4
+- **Résumé** : Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7%...
+- **Lien** : https://arxiv.org/abs/2612.47041v1
+
+### RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience
+- **arXiv** : 2612.46964v1
+- **Date** : 2026-12-29
+- **Auteurs** : Mengjie Ren, Guozhao Mo, Xingyu Li, Jie Lou
+- **Score** : 4
+- **Résumé** : Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn ...
+- **Lien** : https://arxiv.org/abs/2612.46964v1
+
+### Grounding Video Understanding in 4D Motion Evidence
+- **arXiv** : 2612.47136v1
+- **Date** : 2026-12-29
+- **Auteurs** : Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao
+- **Score** : 3
+- **Résumé** : Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...
+- **Lien** : https://arxiv.org/abs/2612.47136v1
+
+### Subsidized Fair Division with Market Values
+- **arXiv** : 2612.47109v1
+- **Date** : 2026-12-29
+- **Auteurs** : Keshav Ranjan, Mohammad Azharuddin Sanpui, Prajakta Nimbhorkar
+- **Score** : 3
+- **Résumé** : Simultaneously fair allocations when agents have subjective valuations, as well as each good has a separate market value, identical across all agents, have been studied by Barman, Ebadian, Latifian, and Shah (AAAI 2025). We introduce monetary payments (i.e. subsidies) into their model and call it th...
+- **Lien** : https://arxiv.org/abs/2612.47109v1
+
+### Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
+- **arXiv** : 2612.47103v1
+- **Date** : 2026-12-29
+- **Auteurs** : Yu Geng, Li Liu, William K. Cheung
+- **Score** : 3
+- **Résumé** : Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through e...
+- **Lien** : https://arxiv.org/abs/2612.47103v1
+
+### Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture
+- **arXiv** : 2612.47086v1
+- **Date** : 2026-12-29
+- **Auteurs** : Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang
+- **Score** : 3
+- **Résumé** : Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the...
+- **Lien** : https://arxiv.org/abs/2612.47086v1
+
+### Discovering Efficient Formulas from Code World Models
+- **arXiv** : 2612.47064v1
+- **Date** : 2026-12-29
+- **Auteurs** : Kai Ruan, Hao Sun
+- **Score** : 3
+- **Résumé** : Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simula...
+- **Lien** : https://arxiv.org/abs/2612.47064v1
+
+### Clew: Using Predicted Flag Effects to Reduce Code Size
+- **arXiv** : 2612.47047v1
+- **Date** : 2026-12-29
+- **Auteurs** : Reza Sajjadinasab, Xiteng Yao, Sanjay Arora, Ulrich Drepper, Martin Herbordt
+- **Score** : 3
+- **Résumé** : Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code s...
+- **Lien** : https://arxiv.org/abs/2612.47047v1
+
+### LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models
+- **arXiv** : 2612.47034v1
+- **Date** : 2026-12-29
+- **Auteurs** : Chamara Vishwajith, Viranga Weerabandara, Kavindu Rathnayaka, Dheera Warnakulasuriya
+- **Score** : 3
+- **Résumé** : Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI/CD pipelines, on-premise audits, or regulated environments. We fine-tune four general-purpose instr...
+- **Lien** : https://arxiv.org/abs/2612.47034v1
+
+### Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution
+- **arXiv** : 2612.47016v1
+- **Date** : 2026-12-29
+- **Auteurs** : Haomin Luo, Ersha Li
+- **Score** : 3
+- **Résumé** : Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, r...
+- **Lien** : https://arxiv.org/abs/2612.47016v1
 
 <!-- ARXIV_FEED_END -->
