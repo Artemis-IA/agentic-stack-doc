@@ -112,76 +112,70 @@ subprocess.run([
 ## Outils découverts automatiquement
 
 <!-- TOOLS_SANDBOX_START -->
-### [daytona](https://github.com/daytonaio/daytona)
-Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
-
-⭐ 71.0k | MAJ: 2026-12-31
-**Tags** : `agentic-workflow`, `ai`, `ai-agents`, `ai-runtime`, `ai-sandboxes`, `code-execution`, `code-interpreter`, `developer-tools`
-
 ### [firecracker](https://github.com/firecracker-microvm/firecracker)
 Secure and fast microVMs for serverless computing.
 
-⭐ 38.8k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 38.9k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `containers`, `minimalist`, `open-source`, `oversubscription`, `rust`, `sandbox`, `serverless`, `virtual-machine`
 
 ### [teable](https://github.com/teableio/teable)
 ✨ AI Spreadsheet for Business
 
-⭐ 22.2k | `TypeScript` | Licence: NOASSERTION | MAJ: 2026-12-31
+⭐ 22.2k | `TypeScript` | Licence: NOASSERTION | MAJ: 2027-01-01
 **Tags** : `ai-agent`, `airtable`, `airtable-alternative`, `app-builder`, `database`, `internal-tool`, `low-code`, `no-code`
 
 ### [gvisor](https://github.com/gvisor/gvisor)
 Application Kernel for Containers
 
-⭐ 20.5k | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 20.5k | `Go` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `cncf`, `containers`, `docker`, `kernel`, `kubernetes`, `linux`, `oci`, `sandbox`
 
 ### [wasmtime](https://github.com/bytecodealliance/wasmtime)
 A lightweight WebAssembly runtime that is fast, secure, and standards-compliant
 
-⭐ 19.1k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 19.1k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `aot`, `cranelift`, `jit`, `lightweight`, `portable`, `runtime`, `rust`, `sandbox`
 
 ### [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
 Secure, Fast, and Extensible Sandbox runtime for AI agents.
 
-⭐ 18.7k | `Go` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 18.7k | `Go` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `aaif`, `ai`, `ai-agent`, `ai-infra`, `kubernetes`, `sandbox`
 
 ### [memU](https://github.com/NevaMind-AI/memU)
 Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more.
 
-⭐ 14.7k | `Python` | Licence: NOASSERTION | MAJ: 2026-12-31
+⭐ 14.7k | `Python` | Licence: NOASSERTION | MAJ: 2027-01-01
 **Tags** : `agent-memory`, `ai-agents`, `ai-memory`, `claude-skills`, `harness`, `long-term-memory`, `loop-engineering`, `mcp`
 
 ### [CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
 Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
-⭐ 13.8k | `Go` | Licence: NOASSERTION | MAJ: 2026-12-31
+⭐ 13.8k | `Go` | Licence: NOASSERTION | MAJ: 2027-01-01
 **Tags** : `agents`, `container`, `sandbox`
 
 ### [omnigent](https://github.com/omnigent-ai/omnigent)
 Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, an...
 
-⭐ 12.0k | `Python` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 12.0k | `Python` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `agent-framework`, `agent-governance`, `agent-orchestration`, `agents`, `ai`, `ai-agent`, `ai-agents`, `claude-code`
 
 ### [monty](https://github.com/pydantic/monty)
 A secure Python sandbox, written in Rust, for code written by AI.
 
-⭐ 10.5k | `Rust` | Licence: MIT | MAJ: 2026-12-31
+⭐ 10.6k | `Rust` | Licence: MIT | MAJ: 2027-01-01
 **Tags** : `python`, `rust`, `sandbox`, `sandboxing`
 
 ### [astrid](https://github.com/astrid-runtime/astrid)
 Astrid is a portable, capability-secure operating system for composable software.
 
-⭐ 10.3k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-30
+⭐ 10.3k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `agent-runtime`, `ai-agents`, `capability-security`, `llm`, `mcp`, `microkernel`, `rust`, `sandbox`
 
 ### [microsandbox](https://github.com/superradcompany/microsandbox)
 🧱 local and cloud microVM for AI agents
 
-⭐ 9.7k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 9.7k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `agent-sandbox`, `agents`, `ai-agents`, `cloud`, `docker`, `golang`, `linux`, `local`
 
 ### [openbrowser](https://github.com/ntegrals/openbrowser)
@@ -199,37 +193,43 @@ Sandbox for developing and testing UI components in isolation
 ### [OpenTTD](https://github.com/OpenTTD/OpenTTD)
 OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe
 
-⭐ 8.7k | `C++` | Licence: NOASSERTION | MAJ: 2026-12-31
+⭐ 8.7k | `C++` | Licence: NOASSERTION | MAJ: 2027-01-01
 **Tags** : `game`, `isometric`, `openttd`, `sandbox`, `simulation`
 
 ### [wasm3](https://github.com/wasm3/wasm3)
 🚀 A fast WebAssembly interpreter and the most universal WASM runtime
 
-⭐ 8.1k | `C` | Licence: MIT | MAJ: 2026-12-31
+⭐ 8.1k | `C` | Licence: MIT | MAJ: 2027-01-01
 **Tags** : `containers`, `cosmopolitan`, `devops`, `edge-computing`, `embedded`, `iot`, `sandbox`, `scripting`
 
 ### [smolvm](https://github.com/smol-machines/smolvm)
 An embeddable, portable, branchable virtual machine to safely run Agents locally.
 
-⭐ 7.5k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-31
+⭐ 7.5k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
 **Tags** : `agent-sandbox`, `ai-agents`, `code-execution`, `containers`, `crun`, `libkrun`, `llm`, `microvm`
 
-### [sandstorm](https://github.com/deeplethe/sandstorm)
-Run thousands of AI agent sandboxes on the cheapest machines.
+### [microvm.nix](https://github.com/microvm-nix/microvm.nix)
+NixOS MicroVMs
 
-⭐ 6.1k | `Rust` | Licence: Apache-2.0 | MAJ: 2026-12-31
-**Tags** : `agent-infrastructure`, `ai-agents`, `checkpoint-restore`, `code-execution`, `gvisor`, `rust`, `sandbox`, `self-hosted`
+⭐ 3.2k | `Nix` | Licence: MIT | MAJ: 2027-01-01
+**Tags** : `cloud-hypervisor`, `crosvm`, `firecracker`, `flake`, `flakes`, `kvmtool`, `microvm`, `microvms`
 
-### [judge0](https://github.com/judge0/judge0)
-Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.
+### [arcbox](https://github.com/arcboxlabs/arcbox)
+Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.
 
-⭐ 4.6k | `HTML` | Licence: GPL-3.0 | MAJ: 2026-12-31
-**Tags** : `ai-agent-tools`, `ai-agents`, `ai-tools`, `code-execution`, `code-executor`, `code-runner`, `competitive-programming`, `online-compiler`
+⭐ 2.6k | `Rust` | Licence: Apache-2.0 | MAJ: 2027-01-01
+**Tags** : `ai-agents`, `computer-use`, `containers`, `docker`, `firecracker`, `microvm`, `rust`, `sandbox`
 
-### [mirage](https://github.com/strukto-ai/mirage)
-A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.
+### [runtime](https://github.com/e2b-dev/runtime)
+The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.
 
-⭐ 4.1k | `TypeScript` | Licence: Apache-2.0 | MAJ: 2026-12-31
-**Tags** : `agent-sandbox`, `agent-tools`, `ai-agents`, `bash`, `claude-code`, `dsh-plugin`, `filesystem`, `fuse`
+⭐ 2.0k | `Go` | Licence: Apache-2.0 | MAJ: 2027-01-01
+**Tags** : `ai-agents`, `code-interpreter`, `consul`, `devtools`, `firecracker`, `gcp`, `go`, `golang`
+
+### [flintlock](https://github.com/liquidmetal-dev/flintlock)
+Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd.
+
+⭐ 1.6k | `Go` | Licence: MPL-2.0 | MAJ: 2026-12-29
+**Tags** : `cni`, `firecracker`, `kvm`, `microvm`, `oci`
 
 <!-- TOOLS_SANDBOX_END -->
